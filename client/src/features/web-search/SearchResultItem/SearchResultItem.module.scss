@@ -1,0 +1,31 @@
+@use '../../../styles/mixins' as *;
+
+.result {
+  padding: var(--space-2);
+  border-radius: var(--radius-large);
+  // A long address without spaces must not make the page wider than a phone.
+  overflow-wrap: anywhere;
+
+  &:hover {
+    background: var(--color-background-hover);
+  }
+}
+
+.title {
+  @include heading(1.5rem, calc(1.275rem + 0.3vw));
+}
+
+.link {
+  text-decoration: none;
+
+  @include focus-ring;
+
+  &:hover {
+    color: var(--color-brand-dark);
+  }
+}
+
+.description {
+  margin: 0 0 var(--space-3);
+  color: var(--color-text-muted);
+}

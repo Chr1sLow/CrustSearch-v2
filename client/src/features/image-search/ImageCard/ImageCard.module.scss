@@ -1,0 +1,21 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  min-width: 250px;
+  max-width: min(550px, 100%);
+  min-height: 100px;
+  max-height: 300px;
+  margin: 0 10px 5px 0;
+
+  &:hover {
+    background: var(--color-background-hover);
+  }
+}
+
+.image {
+  min-width: 250px;
+  max-width: min(500px, 100%);
+  min-height: 100px;
+  max-height: 200px;
+  vertical-align: middle;
+}

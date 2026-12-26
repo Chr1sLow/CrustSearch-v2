@@ -10,3 +10,6 @@ search.db-*
 
 # Node (for the React frontend)
 node_modules/
+
+# Production build of the frontend
+dist/

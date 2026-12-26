@@ -1,0 +1,35 @@
+// Change the look of the whole site here. Components only use these variables.
+:root {
+  --color-brand: #5f43b2;
+  --color-brand-dark: #5e095e;
+  --color-on-brand: #fff;
+  --color-current: rebeccapurple;
+
+  --color-background: #fff;
+  --color-background-hover: #fefdfd;
+  --color-control-hover: #e9ecef;
+  --color-text: #212529;
+  --color-text-muted: rgb(33 37 41 / 75%);
+  --color-link-quiet: rgb(0 0 0 / 65%);
+  --color-disabled: #b1aebb;
+
+  --color-border: #dee2e6;
+  --color-border-focus: #86b7fe;
+  --color-button-border: #6c757d;
+  --color-focus: #dab1da;
+  --color-focus-glow: rgb(13 110 253 / 25%);
+
+  --radius-small: 0.25rem;
+  --radius-medium: 5px;
+  --radius-large: 10px;
+  --radius-pill: 25px;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-5: 3rem;
+
+  --font-body:
+    system-ui, -apple-system, 'Segoe UI', roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', arial, sans-serif,
+    'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+}

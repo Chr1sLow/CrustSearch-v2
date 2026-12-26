@@ -1,0 +1,54 @@
+@use './tokens';
+@use './mixins' as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+
+a {
+  color: var(--color-brand);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+// The centered column that holds every page.
+#root {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 0.75rem;
+
+  @include from('sm') {
+    max-width: 540px;
+  }
+
+  @include from('md') {
+    max-width: 720px;
+  }
+
+  @include from('lg') {
+    max-width: 960px;
+  }
+
+  @include from('xl') {
+    max-width: 1140px;
+  }
+
+  @include from('xxl') {
+    max-width: 1320px;
+  }
+}

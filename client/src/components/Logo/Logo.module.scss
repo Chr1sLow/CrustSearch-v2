@@ -1,0 +1,15 @@
+@use '../../styles/mixins' as *;
+
+.large {
+  @include heading(48px);
+}
+
+.small {
+  @include heading(1.75rem, calc(1.3rem + 0.6vw));
+}
+
+.link {
+  text-decoration: none;
+
+  @include focus-ring;
+}

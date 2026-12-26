@@ -1,0 +1,45 @@
+@use 'sass:map';
+
+// Compile-time helpers only. Colors, spacing and radii are CSS variables in tokens.scss.
+
+$breakpoints: (
+  'sm': 576px,
+  'md': 768px,
+  'lg': 992px,
+  'xl': 1200px,
+  'xxl': 1400px,
+);
+
+/// Styles for screens at least this wide.
+@mixin from($name) {
+  @media (min-width: #{map.get($breakpoints, $name)}) {
+    @content;
+  }
+}
+
+/// A heading that shrinks a little on small screens.
+@mixin heading($size, $small-size: $size) {
+  margin: 0 0 var(--space-2);
+  font-size: $small-size;
+  font-weight: 500;
+  line-height: 1.2;
+
+  @include from('xl') {
+    font-size: $size;
+  }
+}
+
+@mixin focus-ring {
+  &:focus-visible {
+    outline: 3px solid var(--color-focus);
+  }
+}
+
+@mixin visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

@@ -1,0 +1,33 @@
+@use '../../styles/mixins' as *;
+
+.tabs {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: var(--space-2) 0;
+
+  @include from('lg') {
+    flex-direction: row;
+  }
+}
+
+.tab {
+  padding: var(--space-2) 0;
+  color: var(--color-link-quiet);
+  text-decoration: none;
+
+  @include focus-ring;
+
+  @include from('lg') {
+    padding: var(--space-2);
+  }
+
+  &:hover {
+    color: var(--color-brand-dark);
+  }
+
+  &[aria-current='page'] {
+    color: var(--color-current);
+    font-weight: bold;
+  }
+}

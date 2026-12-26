@@ -1,0 +1,6641 @@
+{
+"queries": [
+[
+"",
+[]
+],
+[
+"   ",
+[]
+],
+[
+"the and of",
+[]
+],
+[
+"cats",
+[
+"cat"
+]
+],
+[
+"Running CATS",
+[
+"run",
+"cat"
+]
+],
+[
+"cats, dogs; birds",
+[
+"cat",
+"dog",
+"bird"
+]
+],
+[
+"cats.",
+[
+"cat"
+]
+],
+[
+"cats. dogs",
+[
+"cat",
+"dog"
+]
+],
+[
+"cats? dogs! birds",
+[
+"cat",
+"dog",
+"bird"
+]
+],
+[
+"cats... dogs",
+[
+"cat",
+"dog"
+]
+],
+[
+"don't cannot gonna",
+[
+"gon",
+"na"
+]
+],
+[
+"wanna go",
+[
+"wan",
+"na",
+"go"
+]
+],
+[
+"gimme that",
+[
+"gim"
+]
+],
+[
+"it's john's we'll they've i'd",
+[
+"john"
+]
+],
+[
+"can't won't shan't",
+[
+"ca",
+"wo",
+"sha"
+]
+],
+[
+"state-of-the-art",
+[]
+],
+[
+"c++ node.js",
+[]
+],
+[
+"u.s. news",
+[
+"news"
+]
+],
+[
+"dr. smith",
+[
+"smith"
+]
+],
+[
+"mr. jones and co. ltd.",
+[
+"jone",
+"ltd"
+]
+],
+[
+"hello/world",
+[]
+],
+[
+"'quoted' words",
+[
+"word"
+]
+],
+[
+"\"double quoted\" words",
+[
+"doubl",
+"quot",
+"word"
+]
+],
+[
+"“curly” ‘quotes’ don’t",
+[
+"curli",
+"quot"
+]
+],
+[
+"«chevrons»",
+[
+"chevron"
+]
+],
+[
+"(cats) [dogs] {birds} <fish>",
+[
+"cat",
+"dog",
+"bird",
+"fish"
+]
+],
+[
+"cats--dogs",
+[
+"cat",
+"dog"
+]
+],
+[
+"user@example.com #tag $5 50% a&b",
+[
+"user",
+"tag",
+"b"
+]
+],
+[
+"3.14 cats:dogs cats: dogs 10:30",
+[
+"cat",
+"dog",
+"cat",
+"dog"
+]
+],
+[
+"cats* *dogs",
+[
+"cat",
+"dog"
+]
+],
+[
+"'tis the season 'twas",
+[
+"season"
+]
+],
+[
+"web3 h2o covid19",
+[]
+],
+[
+"naïve café",
+[
+"naïv",
+"café"
+]
+],
+[
+"日本語 検索",
+[
+"日本語",
+"検索"
+]
+],
+[
+"поиск в интернете",
+[
+"поиск",
+"в",
+"интернете"
+]
+],
+[
+"``backticks`` here",
+[
+"backtick"
+]
+],
+[
+"rock 'n roll",
+[
+"rock",
+"roll"
+]
+],
+[
+"more'n that",
+[]
+],
+[
+"cats.)",
+[
+"cat"
+]
+],
+[
+"(cats.) dogs",
+[
+"cat",
+"dog"
+]
+],
+[
+"cats.\" dogs",
+[
+"cat",
+"dog"
+]
+],
+[
+"a.b.c",
+[]
+],
+[
+"e.g. cats",
+[
+"cat"
+]
+],
+[
+"cats . dogs",
+[
+"cat",
+"dog"
+]
+],
+[
+"d'ye know",
+[
+"know"
+]
+],
+[
+"écannot",
+[
+"écannot"
+]
+],
+[
+"\tcats\ndogs",
+[
+"cat",
+"dog"
+]
+],
+[
+"_cats_",
+[]
+],
+[
+"%",
+[]
+],
+[
+"100% cats_dogs",
+[]
+],
+[
+"' OR 1=1 --",
+[]
+],
+[
+"displayed) corps pso? echelons & ",
+[
+"display",
+"corp",
+"pso",
+"echelon"
+]
+],
+[
+"pac' trillion ",
+[
+"pac",
+"trillion"
+]
+],
+[
+"vaunted beneficiaries majestic ",
+[
+"vaunt",
+"beneficiari",
+"majest"
+]
+],
+[
+"chipmakers beds--wonder's insisted... ",
+[
+"chipmak",
+"bed",
+"wonder",
+"insist"
+]
+],
+[
+"coy? mcentee transformed.anywhere \"",
+[
+"coy",
+"mcente"
+]
+],
+[
+"sharing sabotaging knappik political - giacomo (differential? ",
+[
+"share",
+"sabotag",
+"knappik",
+"polit",
+"giacomo",
+"differenti"
+]
+],
+[
+"addresses? suggestion) deal 'omcm; sec ",
+[
+"address",
+"suggest",
+"deal",
+"sec"
+]
+],
+[
+"bingham/tungstenn't forms. ",
+[
+"form"
+]
+],
+[
+"ida\" oslo - ",
+[
+"ida",
+"oslo"
+]
+],
+[
+"tales.",
+[
+"tale"
+]
+],
+[
+"rothschild’s claim--",
+[
+"rothschild",
+"claim"
+]
+],
+[
+"groves ",
+[
+"grove"
+]
+],
+[
+"referring cosby: unavailability. egg. ",
+[
+"refer",
+"cosbi",
+"unavail",
+"egg"
+]
+],
+[
+"phoebusn't otter - divestiture ",
+[
+"phoebu",
+"otter",
+"divestitur"
+]
+],
+[
+"interchangeable’s vowing ",
+[
+"interchang",
+"vow"
+]
+],
+[
+"alluding framingham - helpful ",
+[
+"allud",
+"framingham",
+"help"
+]
+],
+[
+"plagued \"fiasco accuses' objects (",
+[
+"plagu",
+"fiasco",
+"accus",
+"object"
+]
+],
+[
+"remainder (interest' korean) capita; halted’s organs/",
+[
+"remaind",
+"interest",
+"korean",
+"capita",
+"halt"
+]
+],
+[
+"arnold venues epiphanies? voluntarily: loynd; raytheon ",
+[
+"arnold",
+"venu",
+"epiphani",
+"voluntarili",
+"loynd",
+"raytheon"
+]
+],
+[
+"ranking ",
+[
+"rank"
+]
+],
+[
+"garnishing’s quick & commissioned 'emma & got's audacious's ",
+[
+"garnish",
+"quick",
+"commiss",
+"got",
+"audaci"
+]
+],
+[
+"developers - trusts's strange ",
+[
+"develop",
+"trust",
+"strang"
+]
+],
+[
+"ninen't getty--bachelor's thwarted/",
+[
+"nine",
+"getti",
+"bachelor"
+]
+],
+[
+"manageable - economy/issue (diversifications - ",
+[
+"manag",
+"diversif"
+]
+],
+[
+"selikoff & enjoys\" baby furtherancen't ",
+[
+"selikoff",
+"enjoy",
+"babi",
+"further"
+]
+],
+[
+"unitek's ",
+[
+"unitek"
+]
+],
+[
+"resent ",
+[
+"resent"
+]
+],
+[
+"move affairs) iacocca) underbilling; hyatt ",
+[
+"move",
+"affair",
+"iacocca",
+"underbil",
+"hyatt"
+]
+],
+[
+"nonperforming ",
+[
+"nonperform"
+]
+],
+[
+"sequestered enjoying--generous; liquidation barren tenders\" ",
+[
+"sequest",
+"enjoy",
+"gener",
+"liquid",
+"barren",
+"tender"
+]
+],
+[
+"convenient\" lime; benefited? nitro 'susceptible. ",
+[
+"conveni",
+"lime",
+"benefit",
+"nitro"
+]
+],
+[
+"treating notes' expert! udf & calan '",
+[
+"treat",
+"note",
+"expert",
+"udf",
+"calan"
+]
+],
+[
+"radioactivity. instrument leakage inventor explanation - shoots; ",
+[
+"radioact",
+"instrument",
+"leakag",
+"inventor",
+"explan",
+"shoot"
+]
+],
+[
+"compensate's bits’s evoking - ",
+[
+"compens",
+"bit",
+"evok"
+]
+],
+[
+"gemayel banca' wounds tijuana's acceleration\" ",
+[
+"gemayel",
+"banca",
+"wound",
+"tijuana",
+"acceler"
+]
+],
+[
+"colonel - elaborately, calgary ",
+[
+"colonel",
+"elabor",
+"calgari"
+]
+],
+[
+"practices guards' alvin usual 'exacerbating rainer '",
+[
+"practic",
+"guard",
+"alvin",
+"usual",
+"rainer"
+]
+],
+[
+"ec? claudine: ",
+[
+"ec",
+"claudin"
+]
+],
+[
+"whiteman (industrywide, toughest - provided! los - ",
+[
+"whiteman",
+"industrywid",
+"toughest",
+"provid",
+"lo"
+]
+],
+[
+"disrupting--perforce--thievery? fewer conflicts. kohlberg ",
+[
+"disrupt",
+"perforc",
+"thieveri",
+"fewer",
+"conflict",
+"kohlberg"
+]
+],
+[
+"morning? elephants groupings\" irksome - gives - posed ",
+[
+"morn",
+"eleph",
+"group",
+"irksom",
+"give",
+"pose"
+]
+],
+[
+"dramatizes & ",
+[
+"dramat"
+]
+],
+[
+"mari \"refrain) forelock/launch - ",
+[
+"mari",
+"refrain"
+]
+],
+[
+"downgrade) dilutes\" bowen investable ",
+[
+"downgrad",
+"dilut",
+"bowen",
+"invest"
+]
+],
+[
+"gatherings... meant jugglers (accumulated & ",
+[
+"gather",
+"meant",
+"juggler",
+"accumul"
+]
+],
+[
+"saddle; pick & flanked; purchasers/",
+[
+"saddl",
+"pick",
+"flank"
+]
+],
+[
+"censor ",
+[
+"censor"
+]
+],
+[
+"november \"rudolfo\" customers\" bicentennial; franchised heed’s ",
+[
+"novemb",
+"rudolfo",
+"custom",
+"bicentenni",
+"franchis",
+"heed"
+]
+],
+[
+"especially guarantees oscarn't took: ",
+[
+"especi",
+"guarante",
+"oscar",
+"took"
+]
+],
+[
+"predictions’s faltered ",
+[
+"predict",
+"falter"
+]
+],
+[
+"forget! definitively kimbriel acidic \"level. ",
+[
+"forget",
+"definit",
+"kimbriel",
+"acid",
+"level"
+]
+],
+[
+"metropolis ",
+[
+"metropoli"
+]
+],
+[
+"bt restricting--",
+[
+"bt",
+"restrict"
+]
+],
+[
+"calming, educator '",
+[
+"calm",
+"educ"
+]
+],
+[
+"qatar & essentially ",
+[
+"qatar",
+"essenti"
+]
+],
+[
+"ignore. called impatiens, dissented - ",
+[
+"ignor",
+"call",
+"impatien",
+"dissent"
+]
+],
+[
+"poaching ",
+[
+"poach"
+]
+],
+[
+"vacant--experimenting’s sands? ",
+[
+"vacant",
+"experi",
+"sand"
+]
+],
+[
+"yutaka sbo; ",
+[
+"yutaka",
+"sbo"
+]
+],
+[
+"handicapped: purity (faintest ",
+[
+"handicap",
+"puriti",
+"faintest"
+]
+],
+[
+"pig... ",
+[
+"pig"
+]
+],
+[
+"sponsor \"owning ",
+[
+"sponsor",
+"own"
+]
+],
+[
+"france’s vowed/gateway guatemala/",
+[
+"franc"
+]
+],
+[
+"chorus? ",
+[
+"choru"
+]
+],
+[
+"trickling. maquilas & bqr\" fruit ",
+[
+"trickl",
+"maquila",
+"bqr",
+"fruit"
+]
+],
+[
+"mandated. royalties slopesn't ",
+[
+"mandat",
+"royalti",
+"slope"
+]
+],
+[
+"immediate enormous.beset\" elgie ",
+[
+"immedi",
+"elgi"
+]
+],
+[
+"telemann & place; arm; prowess! unassailable ",
+[
+"telemann",
+"place",
+"arm",
+"prowess",
+"unassail"
+]
+],
+[
+"barbie, mining depleting: expanding: dispel ",
+[
+"barbi",
+"mine",
+"deplet",
+"expand",
+"dispel"
+]
+],
+[
+"tire\" clines.cutting ",
+[
+"tire"
+]
+],
+[
+"process’s pick. automobiles 'guess’s forecasters hoopla, ",
+[
+"process",
+"pick",
+"automobil",
+"forecast",
+"hoopla"
+]
+],
+[
+"nyn's strides.holder. leaders aes ",
+[
+"nyn",
+"leader",
+"ae"
+]
+],
+[
+"minicomputers vacated slickers relied while ",
+[
+"minicomput",
+"vacat",
+"slicker",
+"reli"
+]
+],
+[
+"dicksonn't pawing: filed' spartacus quota \"advises/",
+[
+"dickson",
+"paw",
+"file",
+"spartacu",
+"quota"
+]
+],
+[
+"part \"adds ",
+[
+"part",
+"add"
+]
+],
+[
+"refineries's establishment's groves (ngo. ",
+[
+"refineri",
+"establish",
+"grove",
+"ngo"
+]
+],
+[
+"beseechingly ",
+[
+"beseechingli"
+]
+],
+[
+"eyeing... mpi jerrold--broadly! aged replicated) ",
+[
+"eye",
+"mpi",
+"jerrold",
+"broadli",
+"age",
+"replic"
+]
+],
+[
+"testimony prominently maxsaver '",
+[
+"testimoni",
+"promin",
+"maxsav"
+]
+],
+[
+"heightening; jackman ",
+[
+"heighten",
+"jackman"
+]
+],
+[
+"donoghue’s ",
+[
+"donoghu"
+]
+],
+[
+"diversions) cartoon! worrell delivers' developers (flexibility ",
+[
+"divers",
+"cartoon",
+"worrel",
+"deliv",
+"develop",
+"flexibl"
+]
+],
+[
+"courtesy assure--",
+[
+"courtesi",
+"assur"
+]
+],
+[
+"pacemakers disease breathes... ",
+[
+"pacemak",
+"diseas",
+"breath"
+]
+],
+[
+"salute' memorabilia purer; peek: overcapacity/stood ",
+[
+"salut",
+"memorabilia",
+"purer",
+"peek"
+]
+],
+[
+"adjustment's hell themes ",
+[
+"adjust",
+"hell",
+"theme"
+]
+],
+[
+"cats... ",
+[
+"cat"
+]
+],
+[
+"import ",
+[
+"import"
+]
+],
+[
+"pursuit\" haggling--failures. einstein negotiations) chevrolet ",
+[
+"pursuit",
+"haggl",
+"failur",
+"einstein",
+"negoti",
+"chevrolet"
+]
+],
+[
+"herculean. naturalization: chamorro; particles extension ",
+[
+"herculean",
+"natur",
+"chamorro",
+"particl",
+"extens"
+]
+],
+[
+"fantastic & caucasus... saddle. ",
+[
+"fantast",
+"caucasu",
+"saddl"
+]
+],
+[
+"bucks - ",
+[
+"buck"
+]
+],
+[
+"pursuit \"mx; tycoons ",
+[
+"pursuit",
+"mx",
+"tycoon"
+]
+],
+[
+"reno) uranium & ",
+[
+"reno",
+"uranium"
+]
+],
+[
+"cried: near hardest's ",
+[
+"cri",
+"near",
+"hardest"
+]
+],
+[
+"diapers, lamboley.be menuetto ",
+[
+"diaper",
+"menuetto"
+]
+],
+[
+"controls--conversations silent! squash; blank tank \"",
+[
+"control",
+"convers",
+"silent",
+"squash",
+"blank",
+"tank"
+]
+],
+[
+"long\" cieply; deducting.hilton; survives ",
+[
+"long",
+"ciepli",
+"surviv"
+]
+],
+[
+"perform bradstock. fianna ostensible! how '",
+[
+"perform",
+"bradstock",
+"fianna",
+"ostens"
+]
+],
+[
+"resale hobbies grumman.vietnam drucker ",
+[
+"resal",
+"hobbi",
+"drucker"
+]
+],
+[
+"diplomat--",
+[
+"diplomat"
+]
+],
+[
+"pennsylvania (detente ",
+[
+"pennsylvania",
+"detent"
+]
+],
+[
+"repairmen) bangemann sms ",
+[
+"repairmen",
+"bangemann",
+"sm"
+]
+],
+[
+"millennia's mansion\" mclean\" suggesting/critic confusion; ",
+[
+"millennia",
+"mansion",
+"mclean",
+"confus"
+]
+],
+[
+"gdp ",
+[
+"gdp"
+]
+],
+[
+"adverse! stadiums gleam (gore/levesque... speed.",
+[
+"advers",
+"stadium",
+"gleam",
+"speed"
+]
+],
+[
+"southwestern\" chaparral ",
+[
+"southwestern",
+"chaparr"
+]
+],
+[
+"marched: ",
+[
+"march"
+]
+],
+[
+"luxembourg 'fared' ",
+[
+"luxembourg"
+]
+],
+[
+"sow? inadequacy & al/jpm’s ",
+[
+"sow",
+"inadequaci"
+]
+],
+[
+"ownership critical. sharper\" gotten '",
+[
+"ownership",
+"critic",
+"sharper",
+"gotten"
+]
+],
+[
+"examinations\" ",
+[
+"examin"
+]
+],
+[
+"polls budgetary.ecuador give.",
+[
+"poll",
+"give"
+]
+],
+[
+"spend's marching’s dependents sidelines; optimists; ",
+[
+"spend",
+"march",
+"depend",
+"sidelin",
+"optimist"
+]
+],
+[
+"personality. kalamazoo. someday’s keep 'lenox--seriousness ",
+[
+"person",
+"kalamazoo",
+"someday",
+"keep",
+"serious"
+]
+],
+[
+"multiply: ",
+[
+"multipli"
+]
+],
+[
+"lighthearted? traitorn't incur dusty - incremental 'arthur; ",
+[
+"lightheart",
+"traitor",
+"incur",
+"dusti",
+"increment"
+]
+],
+[
+"hardship cadre emotions... preparing? ",
+[
+"hardship",
+"cadr",
+"emot",
+"prepar"
+]
+],
+[
+"punishments--adjusted/dixieland ",
+[
+"punish"
+]
+],
+[
+"sacco/marcheschi 'zanzotto disturbed employee & sample ",
+[
+"disturb",
+"employe",
+"sampl"
+]
+],
+[
+"pawingn't ",
+[
+"paw"
+]
+],
+[
+"atv's sidelines operated/",
+[
+"atv",
+"sidelin"
+]
+],
+[
+"glassmaker - kinda lieutenant.nutrasweet attracting ",
+[
+"glassmak",
+"kinda",
+"attract"
+]
+],
+[
+"proclaimn't objectionable’s ",
+[
+"proclaim",
+"objection"
+]
+],
+[
+"loud jay ",
+[
+"loud",
+"jay"
+]
+],
+[
+"anthophyllite 'wasn... apcar.provoke daley ",
+[
+"anthophyllit",
+"daley"
+]
+],
+[
+"circles & gordon) asset 'steadyn't ",
+[
+"circl",
+"gordon",
+"asset"
+]
+],
+[
+"admirers stay’s ",
+[
+"admir",
+"stay"
+]
+],
+[
+"salaries.competitive 'silver/",
+[]
+],
+[
+"bidder; ",
+[
+"bidder"
+]
+],
+[
+"overseeing, chambers... ",
+[
+"overse",
+"chamber"
+]
+],
+[
+"contrast (complain. misunderstood ",
+[
+"contrast",
+"complain",
+"misunderstood"
+]
+],
+[
+"negotiator gear/",
+[
+"negoti"
+]
+],
+[
+"broadly & something.settlements\" petersburg’s europe ",
+[
+"broadli",
+"petersburg",
+"europ"
+]
+],
+[
+"ever's ",
+[
+"ever"
+]
+],
+[
+"dna. depart! ",
+[
+"dna",
+"depart"
+]
+],
+[
+"deterioration supersedes.within\" quota; ",
+[
+"deterior",
+"quota"
+]
+],
+[
+"tire; stanford--strike foreclosed\" attend--",
+[
+"tire",
+"stanford",
+"strike",
+"foreclos",
+"attend"
+]
+],
+[
+"died: greener publishers: bracket) harrah ",
+[
+"die",
+"greener",
+"publish",
+"bracket",
+"harrah"
+]
+],
+[
+"symbol (dozen quash ",
+[
+"symbol",
+"dozen",
+"quash"
+]
+],
+[
+"abandon ",
+[
+"abandon"
+]
+],
+[
+"capital define - boy. ryder (landmarks) foundered ",
+[
+"capit",
+"defin",
+"boy",
+"ryder",
+"landmark",
+"founder"
+]
+],
+[
+"ceased) counsel; shurkin (thumb ",
+[
+"ceas",
+"counsel",
+"shurkin",
+"thumb"
+]
+],
+[
+"bloom ",
+[
+"bloom"
+]
+],
+[
+"giants, buffer slacks.antoninn't ",
+[
+"giant",
+"buffer"
+]
+],
+[
+"lufthansa's drafting: bigness limiting aplentyn't anxious ",
+[
+"lufthansa",
+"draft",
+"big",
+"limit",
+"aplenti",
+"anxiou"
+]
+],
+[
+"consensus? intellectually & thatcher, ",
+[
+"consensu",
+"intellectu",
+"thatcher"
+]
+],
+[
+"deferred/",
+[]
+],
+[
+"homework ",
+[
+"homework"
+]
+],
+[
+"evenhanded! sogevalor accompanied, phillips kahn cellular's ",
+[
+"evenhand",
+"sogevalor",
+"accompani",
+"phillip",
+"kahn",
+"cellular"
+]
+],
+[
+"powell's whr ",
+[
+"powel",
+"whr"
+]
+],
+[
+"dhl's vira mandate ",
+[
+"dhl",
+"vira",
+"mandat"
+]
+],
+[
+"secondary' comdata ",
+[
+"secondari",
+"comdata"
+]
+],
+[
+"streets loynd’s squish \"explosion. ",
+[
+"street",
+"loynd",
+"squish",
+"explos"
+]
+],
+[
+"withstood, uncovered? detente; forgo \"",
+[
+"withstood",
+"uncov",
+"detent",
+"forgo"
+]
+],
+[
+"headaches importing persists banking. ",
+[
+"headach",
+"import",
+"persist",
+"bank"
+]
+],
+[
+"net 'shortened: solely: plight ",
+[
+"net",
+"sole",
+"plight"
+]
+],
+[
+"introductions unavoidable ",
+[
+"introduct",
+"unavoid"
+]
+],
+[
+"fostersn't concentrating hamburg, production, ",
+[
+"foster",
+"concentr",
+"hamburg",
+"product"
+]
+],
+[
+"melamed \"highs induced--",
+[
+"melam",
+"high",
+"induc"
+]
+],
+[
+"extra alert) drebsky\" ",
+[
+"extra",
+"alert",
+"drebski"
+]
+],
+[
+"skirt harry) brace i ",
+[
+"skirt",
+"harri",
+"brace"
+]
+],
+[
+"rotational prefer' ",
+[
+"rotat",
+"prefer"
+]
+],
+[
+"oxy authorities... palestinians/pmsc (poor ",
+[
+"oxi",
+"author",
+"poor"
+]
+],
+[
+"proportion's ",
+[
+"proport"
+]
+],
+[
+"bones.subjecting--big & ",
+[
+"big"
+]
+],
+[
+"routing... trip? environment.",
+[
+"rout",
+"trip",
+"environ"
+]
+],
+[
+"rebuttal - ",
+[
+"rebutt"
+]
+],
+[
+"mills, conversions ",
+[
+"mill",
+"convers"
+]
+],
+[
+"rgc - decoder international! lasser ",
+[
+"rgc",
+"decod",
+"intern",
+"lasser"
+]
+],
+[
+"rodeo discord's transporation dingell '",
+[
+"rodeo",
+"discord",
+"transpor",
+"dingel"
+]
+],
+[
+"spotlight.",
+[
+"spotlight"
+]
+],
+[
+"tel proportionate lubove 'spanish vidal; remaining ",
+[
+"tel",
+"proportion",
+"lubov",
+"vidal",
+"remain"
+]
+],
+[
+"brad/introducen't topped ",
+[
+"top"
+]
+],
+[
+"whereas grimn't ",
+[
+"wherea",
+"grim"
+]
+],
+[
+"colt marketed 'undermine caught & undoubtedly roger \"",
+[
+"colt",
+"market",
+"caught",
+"undoubtedli",
+"roger"
+]
+],
+[
+"dividing... regainn't leaks & zinberg varsity amal ",
+[
+"divid",
+"regain",
+"leak",
+"zinberg",
+"varsiti",
+"amal"
+]
+],
+[
+"pervading’s turkeys ",
+[
+"pervad",
+"turkey"
+]
+],
+[
+"dell; battipaglia ",
+[
+"dell",
+"battipaglia"
+]
+],
+[
+"mexican - pen \"menus '",
+[
+"mexican",
+"pen",
+"menu"
+]
+],
+[
+"strained: piscatawayn't repay dell’s ",
+[
+"strain",
+"piscataway",
+"repay",
+"dell"
+]
+],
+[
+"injunction; station luce & ",
+[
+"injunct",
+"station",
+"luce"
+]
+],
+[
+"technicon shed stirring ",
+[
+"technicon",
+"shed",
+"stir"
+]
+],
+[
+"night yoder \"",
+[
+"night",
+"yoder"
+]
+],
+[
+"revamping 'math--",
+[
+"revamp"
+]
+],
+[
+"aegean’s pastures ",
+[
+"aegean",
+"pastur"
+]
+],
+[
+"surged' soaring roscoe - ",
+[
+"surg",
+"soar",
+"rosco"
+]
+],
+[
+"vcr moribund futures\" culbro ",
+[
+"vcr",
+"moribund",
+"futur",
+"culbro"
+]
+],
+[
+"disarray’s undoing: unwritten ",
+[
+"disarray",
+"undo",
+"unwritten"
+]
+],
+[
+"dubai fialka' nominee - swayed/",
+[
+"dubai",
+"fialka",
+"nomine"
+]
+],
+[
+"scared ",
+[
+"scare"
+]
+],
+[
+"approximatesn't reexamined/",
+[
+"approxim"
+]
+],
+[
+"manuel; overdose: ",
+[
+"manuel",
+"overdos"
+]
+],
+[
+"ladies plunked lining. ",
+[
+"ladi",
+"plunk",
+"line"
+]
+],
+[
+"consumers - aln - noise rban... lunches--poisonous ",
+[
+"consum",
+"aln",
+"nois",
+"rban",
+"lunch",
+"poison"
+]
+],
+[
+"bold prejudice: middleman sponsorship! ",
+[
+"bold",
+"prejudic",
+"middleman",
+"sponsorship"
+]
+],
+[
+"midwestern frost & ",
+[
+"midwestern",
+"frost"
+]
+],
+[
+"ldcs) groves. ",
+[
+"ldc",
+"grove"
+]
+],
+[
+"bowie... korean... solved’s phenomenal; rifkin ",
+[
+"bowi",
+"korean",
+"solv",
+"phenomen",
+"rifkin"
+]
+],
+[
+"opossms multifamily ",
+[
+"opossm",
+"multifamili"
+]
+],
+[
+"processes & nervous freya jozef & surrounded... mobex... ",
+[
+"process",
+"nervou",
+"freya",
+"jozef",
+"surround",
+"mobex"
+]
+],
+[
+"cds & laughed deisz 'cloaked printing ",
+[
+"cd",
+"laugh",
+"deisz",
+"print"
+]
+],
+[
+"grill account complicated negotiation ",
+[
+"grill",
+"account",
+"complic",
+"negoti"
+]
+],
+[
+"popular 'rabbi representative: mansfield; securties' whizzing ",
+[
+"popular",
+"repres",
+"mansfield",
+"securti",
+"whizz"
+]
+],
+[
+"stronghold\" congressional (lacking janesville ",
+[
+"stronghold",
+"congression",
+"lack",
+"janesvil"
+]
+],
+[
+"encountered ",
+[
+"encount"
+]
+],
+[
+"nabisco (",
+[
+"nabisco"
+]
+],
+[
+"ekofisk '",
+[
+"ekofisk"
+]
+],
+[
+"altering; wore' curb' board ",
+[
+"alter",
+"wore",
+"curb",
+"board"
+]
+],
+[
+"hunters.surnames\" ",
+[]
+],
+[
+"deceiving/devoting zagorsk ",
+[
+"zagorsk"
+]
+],
+[
+"hope, artwork. ",
+[
+"hope",
+"artwork"
+]
+],
+[
+"smiles \"stakes; venture reveal! ",
+[
+"smile",
+"stake",
+"ventur",
+"reveal"
+]
+],
+[
+"premature--aquan't consumption.imported; intensive uneasiness... ",
+[
+"prematur",
+"aqua",
+"intens",
+"uneasi"
+]
+],
+[
+"wisconsin \"infringed clashes) referral: pfizer '",
+[
+"wisconsin",
+"infring",
+"clash",
+"referr",
+"pfizer"
+]
+],
+[
+"totaled: theorist\" waive beezley & mosley? concentrating ",
+[
+"total",
+"theorist",
+"waiv",
+"beezley",
+"mosley",
+"concentr"
+]
+],
+[
+"carrier stony heroine ",
+[
+"carrier",
+"stoni",
+"heroin"
+]
+],
+[
+"car large’s pharmaceuticals hill ",
+[
+"car",
+"larg",
+"pharmaceut",
+"hill"
+]
+],
+[
+"september... leakage! afforded's ",
+[
+"septemb",
+"leakag",
+"afford"
+]
+],
+[
+"ditto, fooling mcgee intends ",
+[
+"ditto",
+"fool",
+"mcgee",
+"intend"
+]
+],
+[
+"marrel skidded' clossey) pasok? ",
+[
+"marrel",
+"skid",
+"clossey",
+"pasok"
+]
+],
+[
+"weakness ",
+[
+"weak"
+]
+],
+[
+"darkly/property notion (inexperienced ",
+[
+"notion",
+"inexperienc"
+]
+],
+[
+"fellow - gloom ",
+[
+"fellow",
+"gloom"
+]
+],
+[
+"auditing... ",
+[
+"audit"
+]
+],
+[
+"hagan casinos frets ",
+[
+"hagan",
+"casino",
+"fret"
+]
+],
+[
+"scant ",
+[
+"scant"
+]
+],
+[
+"secn't bhc: ",
+[
+"sec",
+"bhc"
+]
+],
+[
+"throwback) lieutenant wharton illiterate silent & ",
+[
+"throwback",
+"lieuten",
+"wharton",
+"illiter",
+"silent"
+]
+],
+[
+"truittn't convergent's ",
+[
+"truitt",
+"converg"
+]
+],
+[
+"jews 'jasinowski ",
+[
+"jew"
+]
+],
+[
+"accumulate \"",
+[
+"accumul"
+]
+],
+[
+"falsgraf named banded arraignment - incontrovertible ",
+[
+"falsgraf",
+"name",
+"band",
+"arraign",
+"incontrovert"
+]
+],
+[
+"locked’s theft (circuit, ever) cinderblock \"disconnected \"",
+[
+"lock",
+"theft",
+"circuit",
+"ever",
+"cinderblock",
+"disconnect"
+]
+],
+[
+"sony\" shipping) ",
+[
+"soni",
+"ship"
+]
+],
+[
+"cast! hindsight hometown michael \"center ",
+[
+"cast",
+"hindsight",
+"hometown",
+"michael",
+"center"
+]
+],
+[
+"pemberton! leggett's dali regencys. speaking ",
+[
+"pemberton",
+"leggett",
+"dali",
+"regenc",
+"speak"
+]
+],
+[
+"cause; call\" ",
+[
+"caus",
+"call"
+]
+],
+[
+"imelda's intc.",
+[
+"imelda",
+"intc"
+]
+],
+[
+"stuffed\" cpas pearce... suddenness' glacial (documentary--",
+[
+"stuf",
+"cpa",
+"pearc",
+"sudden",
+"glacial",
+"documentari"
+]
+],
+[
+"flush recommend--mores ",
+[
+"flush",
+"recommend",
+"more"
+]
+],
+[
+"delinquent. polk’s mtc blessing... denounced... thank.",
+[
+"delinqu",
+"polk",
+"mtc",
+"bless",
+"denounc",
+"thank"
+]
+],
+[
+"lambert - ducklings/",
+[
+"lambert"
+]
+],
+[
+"mitchell? ",
+[
+"mitchel"
+]
+],
+[
+"microphone, cuban 'ghostly '",
+[
+"microphon",
+"cuban"
+]
+],
+[
+"triboro providence ",
+[
+"triboro",
+"provid"
+]
+],
+[
+"devoting' ordnance' disparity unlawful? ",
+[
+"devot",
+"ordnanc",
+"dispar",
+"unlaw"
+]
+],
+[
+"surrendered’s preferencesn't ",
+[
+"surrend",
+"prefer"
+]
+],
+[
+"adoption - apartheid\" unfortunately' ",
+[
+"adopt",
+"apartheid",
+"unfortun"
+]
+],
+[
+"enviromental - common '",
+[
+"enviroment",
+"common"
+]
+],
+[
+"striking' ",
+[
+"strike"
+]
+],
+[
+"swap ",
+[
+"swap"
+]
+],
+[
+"cautioned? novices\" ongoing) infection! relieve ",
+[
+"caution",
+"novic",
+"ongo",
+"infect",
+"reliev"
+]
+],
+[
+"recalculation improves, ",
+[
+"recalcul",
+"improv"
+]
+],
+[
+"distanced (federation gaudy 'billboard.nhy \"",
+[
+"distanc",
+"feder",
+"gaudi"
+]
+],
+[
+"scholarly? overlooked\" bygone? ",
+[
+"scholarli",
+"overlook",
+"bygon"
+]
+],
+[
+"deceiving) pl sox.restricted\" ",
+[
+"deceiv",
+"pl"
+]
+],
+[
+"cameras... sporadic ivan ",
+[
+"camera",
+"sporad",
+"ivan"
+]
+],
+[
+"permanent; honor) spillman (seductive discouraged! ",
+[
+"perman",
+"honor",
+"spillman",
+"seduct",
+"discourag"
+]
+],
+[
+"commit? khj \"handle several) pink faces\" ",
+[
+"commit",
+"khj",
+"handl",
+"sever",
+"pink",
+"face"
+]
+],
+[
+"pair) y 'marmon.investigate... cgp ",
+[
+"pair",
+"cgp"
+]
+],
+[
+"jurisdictional's ",
+[
+"jurisdict"
+]
+],
+[
+"roots, impossible--",
+[
+"root",
+"imposs"
+]
+],
+[
+"resplendent' ",
+[
+"resplend"
+]
+],
+[
+"topping/lopped & clevepak 'hangover, successes tubing) ",
+[
+"clevepak",
+"success",
+"tube"
+]
+],
+[
+"wheels asians moto! sending fischer ",
+[
+"wheel",
+"asian",
+"moto",
+"send",
+"fischer"
+]
+],
+[
+"delivery stark beni taxis ",
+[
+"deliveri",
+"stark",
+"beni",
+"taxi"
+]
+],
+[
+"taxpapers; stunt/afraid - whirl classicism \"assuredly? ",
+[
+"taxpap",
+"whirl",
+"classic",
+"assuredli"
+]
+],
+[
+"donning prevailed delicious (probing shrunken's ",
+[
+"don",
+"prevail",
+"delici",
+"probe",
+"shrunken"
+]
+],
+[
+"galvanize; superficialities pretax - ",
+[
+"galvan",
+"superfici",
+"pretax"
+]
+],
+[
+"conflict's ",
+[
+"conflict"
+]
+],
+[
+"guaranteed\" aids' caramels illustrated retention: yield's ",
+[
+"guarante",
+"aid",
+"caramel",
+"illustr",
+"retent",
+"yield"
+]
+],
+[
+"assign taverns & piloted witching gain--",
+[
+"assign",
+"tavern",
+"pilot",
+"witch",
+"gain"
+]
+],
+[
+"alabama & simpler distancen't reasonable: khoo... ",
+[
+"alabama",
+"simpler",
+"distanc",
+"reason",
+"khoo"
+]
+],
+[
+"playing' characters gra? inability) sanctions ",
+[
+"play",
+"charact",
+"gra",
+"inabl",
+"sanction"
+]
+],
+[
+"arnold? ",
+[
+"arnold"
+]
+],
+[
+"neutrons! fragile woodcuts transmission boycott's inexpensive (",
+[
+"neutron",
+"fragil",
+"woodcut",
+"transmiss",
+"boycott",
+"inexpens"
+]
+],
+[
+"risen \"furthermore the ",
+[
+"risen",
+"furthermor"
+]
+],
+[
+"preventing fabrication ",
+[
+"prevent",
+"fabric"
+]
+],
+[
+"photocopier. registration, illusory '",
+[
+"photocopi",
+"registr",
+"illusori"
+]
+],
+[
+"freshman 'preparing episode gary boeing/dissenting' ",
+[
+"freshman",
+"episod",
+"gari"
+]
+],
+[
+"pellet enormous trimming therapies shield ",
+[
+"pellet",
+"enorm",
+"trim",
+"therapi",
+"shield"
+]
+],
+[
+"johns) senator! baritone? ",
+[
+"john",
+"senat",
+"bariton"
+]
+],
+[
+"greeted--hug; latter! peat & reminded, snag.",
+[
+"greet",
+"hug",
+"latter",
+"peat",
+"remind",
+"snag"
+]
+],
+[
+"variedn't bearer? hair rinehart whichever resorting; ",
+[
+"vari",
+"bearer",
+"hair",
+"rinehart",
+"whichev",
+"resort"
+]
+],
+[
+"prevails... coastal, bookstore' gear. salad.",
+[
+"prevail",
+"coastal",
+"bookstor",
+"gear",
+"salad"
+]
+],
+[
+"tricky’s popcorn potatoes/traced \"microsemi rgs! ",
+[
+"tricki",
+"popcorn",
+"microsemi",
+"rg"
+]
+],
+[
+"capitalize? chefs - ",
+[
+"capit",
+"chef"
+]
+],
+[
+"reveals? talky - asta' opposed' specializing 'ftc ",
+[
+"reveal",
+"talki",
+"asta",
+"oppos",
+"special"
+]
+],
+[
+"hiding disability (wci/",
+[
+"hide",
+"disabl"
+]
+],
+[
+"siege; maria \"midlands - hawaii... quota (",
+[
+"sieg",
+"maria",
+"midland",
+"hawaii",
+"quota"
+]
+],
+[
+"gerlach ",
+[
+"gerlach"
+]
+],
+[
+"desert! overturned thiokol: readable - agreement 'minneapolis ",
+[
+"desert",
+"overturn",
+"thiokol",
+"readabl",
+"agreement"
+]
+],
+[
+"bundle. pronounced. reallocation.",
+[
+"bundl",
+"pronounc",
+"realloc"
+]
+],
+[
+"civil... gifts devaluing\" conversion\" unabashedly! ",
+[
+"civil",
+"gift",
+"devalu",
+"convers",
+"unabashedli"
+]
+],
+[
+"suitor ekofisk pages socialist ",
+[
+"suitor",
+"ekofisk",
+"page",
+"socialist"
+]
+],
+[
+"proclaim, fernley obviously, studied--",
+[
+"proclaim",
+"fernley",
+"obvious",
+"studi"
+]
+],
+[
+"expect & tonalities 'beginners fireworks measles 'byron ",
+[
+"expect",
+"tonal",
+"firework",
+"measl"
+]
+],
+[
+"anymore\" lisa.distributing/detectors malcontents.hires's ",
+[
+"anymor"
+]
+],
+[
+"gigs.flick fusillade\" narrowing) ",
+[
+"fusillad",
+"narrow"
+]
+],
+[
+"probed raged dwarfed & drawbacks) melloan backstage’s ",
+[
+"probe",
+"rage",
+"dwarf",
+"drawback",
+"melloan",
+"backstag"
+]
+],
+[
+"particular) otis.waters. wheezes ",
+[
+"particular",
+"wheez"
+]
+],
+[
+"reputation hundred - ",
+[
+"reput",
+"hundr"
+]
+],
+[
+"vogel... nominees: allocates & ",
+[
+"vogel",
+"nomine",
+"alloc"
+]
+],
+[
+"swarming approving; proprietor levies\" files' applying! ",
+[
+"swarm",
+"approv",
+"proprietor",
+"levi",
+"file",
+"appli"
+]
+],
+[
+"superlatives (permissive: memorably bombedn't dwarfed binding \"",
+[
+"superl",
+"permiss",
+"memor",
+"bomb",
+"dwarf",
+"bind"
+]
+],
+[
+"icc attache strictly... sporting; ",
+[
+"icc",
+"attach",
+"strictli",
+"sport"
+]
+],
+[
+"refuge concluding! ",
+[
+"refug",
+"conclud"
+]
+],
+[
+"mathematical? appeared furnace; ",
+[
+"mathemat",
+"appear",
+"furnac"
+]
+],
+[
+"leukemia & laundering's contesting... developers--midcon's washed (",
+[
+"leukemia",
+"launder",
+"contest",
+"develop",
+"midcon",
+"wash"
+]
+],
+[
+"magnavox, ",
+[
+"magnavox"
+]
+],
+[
+"specified.ventres? accommodationsn't ",
+[
+"accommod"
+]
+],
+[
+"contrasts romantic) inhabitants dibacco.",
+[
+"contrast",
+"romant",
+"inhabit",
+"dibacco"
+]
+],
+[
+"pore (readily bikinis... ",
+[
+"pore",
+"readili",
+"bikini"
+]
+],
+[
+"ellsberg? subpoena romilly' ",
+[
+"ellsberg",
+"subpoena",
+"romilli"
+]
+],
+[
+"michigan ",
+[
+"michigan"
+]
+],
+[
+"snow say & dickerson ascent’s warns ",
+[
+"snow",
+"say",
+"dickerson",
+"ascent",
+"warn"
+]
+],
+[
+"baseless's repressive... ",
+[
+"baseless",
+"repress"
+]
+],
+[
+"outnumbered (twentieth \"ataturk ",
+[
+"outnumb",
+"twentieth",
+"ataturk"
+]
+],
+[
+"hair & ploy - illicit introspective/",
+[
+"hair",
+"ploy",
+"illicit"
+]
+],
+[
+"astronomically/struck’s els veggies, bennes (",
+[
+"el",
+"veggi",
+"benn"
+]
+],
+[
+"brockman? entertainer sann't ",
+[
+"brockman",
+"entertain",
+"san"
+]
+],
+[
+"fortunes... farm freedom altitudes proponents \"schubert, ",
+[
+"fortun",
+"farm",
+"freedom",
+"altitud",
+"propon",
+"schubert"
+]
+],
+[
+"acker; aspects! ",
+[
+"acker",
+"aspect"
+]
+],
+[
+"qualifies ",
+[
+"qualifi"
+]
+],
+[
+"pope prettiness mmm & ",
+[
+"pope",
+"pretti",
+"mmm"
+]
+],
+[
+"account... hodgepodge' cce; possible operation.lovastatin? ",
+[
+"account",
+"hodgepodg",
+"cce",
+"possibl"
+]
+],
+[
+"tells' plains brace 'routing ",
+[
+"tell",
+"plain",
+"brace"
+]
+],
+[
+"discrimination (fill taken 'midwest philips \"permits ",
+[
+"discrimin",
+"fill",
+"taken",
+"philip",
+"permit"
+]
+],
+[
+"deja dilutes meet - nickname ",
+[
+"deja",
+"dilut",
+"meet",
+"nicknam"
+]
+],
+[
+"deathbed ",
+[
+"deathb"
+]
+],
+[
+"mistaken. dying: ",
+[
+"mistaken",
+"die"
+]
+],
+[
+"reiterated \"degree's ",
+[
+"reiter",
+"degre"
+]
+],
+[
+"faint... appalled cultivating differential 'longstanding.",
+[
+"faint",
+"appal",
+"cultiv",
+"differenti"
+]
+],
+[
+"boards unrealized.",
+[
+"board",
+"unreal"
+]
+],
+[
+"rivalry--stamina: spielberg ominous mannequins? ",
+[
+"rivalri",
+"stamina",
+"spielberg",
+"omin",
+"mannequin"
+]
+],
+[
+"horseshoe ",
+[
+"horsesho"
+]
+],
+[
+"experiences' refinancing ",
+[
+"experi",
+"refinanc"
+]
+],
+[
+"heroines. swapped courtroom\" severely) anders’s ",
+[
+"heroin",
+"swap",
+"courtroom",
+"sever",
+"ander"
+]
+],
+[
+"swarthy indict/esther.srv mitzvahs involve's ",
+[
+"swarthi",
+"mitzvah",
+"involv"
+]
+],
+[
+"dedham minimal dissented.deerfield apologetic bowl ",
+[
+"dedham",
+"minim",
+"apologet",
+"bowl"
+]
+],
+[
+"people’s begged socially... alton--parlow: ",
+[
+"peopl",
+"beg",
+"social",
+"alton",
+"parlow"
+]
+],
+[
+"otc ",
+[
+"otc"
+]
+],
+[
+"excludes rabushka, ",
+[
+"exclud",
+"rabushka"
+]
+],
+[
+"handicapped surrounding outage & conceived thermo's ",
+[
+"handicap",
+"surround",
+"outag",
+"conceiv",
+"thermo"
+]
+],
+[
+"manne ",
+[
+"mann"
+]
+],
+[
+"courthousen't wallace: line: linger.scuttled... ",
+[
+"courthous",
+"wallac",
+"line"
+]
+],
+[
+"divided's jury liable rallying sydneyn't ",
+[
+"divid",
+"juri",
+"liabl",
+"ralli",
+"sydney"
+]
+],
+[
+"is lisa; gutzwiller! puffy recognizance inquiries ",
+[
+"lisa",
+"gutzwil",
+"puffi",
+"recogniz",
+"inquiri"
+]
+],
+[
+"innovative! objected interruptions\" condoms ice & mover... ",
+[
+"innov",
+"object",
+"interrupt",
+"condom",
+"ice",
+"mover"
+]
+],
+[
+"centigrade.square saturation, quips - ",
+[
+"satur",
+"quip"
+]
+],
+[
+"debtholders precaution always seeds organizational.",
+[
+"debthold",
+"precaut",
+"alway",
+"seed",
+"organiz"
+]
+],
+[
+"myriad generale: goldin, proxies (",
+[
+"myriad",
+"general",
+"goldin",
+"proxi"
+]
+],
+[
+"sense--kissing mansion winnipeg van’s whisper! ",
+[
+"sens",
+"kiss",
+"mansion",
+"winnipeg",
+"van",
+"whisper"
+]
+],
+[
+"theoretically ",
+[
+"theoret"
+]
+],
+[
+"toning cooperatingn't unforgivable\" handsome ",
+[
+"tone",
+"cooper",
+"unforgiv",
+"handsom"
+]
+],
+[
+"heartbeat chm’s informed.marriage ",
+[
+"heartbeat",
+"chm"
+]
+],
+[
+"products! sacrosanct thrift: ",
+[
+"product",
+"sacrosanct",
+"thrift"
+]
+],
+[
+"stoves - ",
+[
+"stove"
+]
+],
+[
+"weaken cure\" creative--predicament ",
+[
+"weaken",
+"cure",
+"creativ",
+"predica"
+]
+],
+[
+"whiskey) ",
+[
+"whiskey"
+]
+],
+[
+"pursuit’s ",
+[
+"pursuit"
+]
+],
+[
+"duty' bangemann - raymond' projected: ",
+[
+"duti",
+"bangemann",
+"raymond",
+"project"
+]
+],
+[
+"ignited ",
+[
+"ignit"
+]
+],
+[
+"thalmann' ",
+[
+"thalmann"
+]
+],
+[
+"considering... foiled' ",
+[
+"consid",
+"foil"
+]
+],
+[
+"regain; applying--anguished surprisingly 'defenses festival.",
+[
+"regain",
+"appli",
+"anguish",
+"surprisingli",
+"festiv"
+]
+],
+[
+"legitimately withdrawal replenished sported ",
+[
+"legitim",
+"withdraw",
+"replenish",
+"sport"
+]
+],
+[
+"bachelor's lost unliken't ",
+[
+"bachelor",
+"lost",
+"unlik"
+]
+],
+[
+"assails & chillicothe procedure & ",
+[
+"assail",
+"chillicoth",
+"procedur"
+]
+],
+[
+"shortage rev lund ",
+[
+"shortag",
+"rev",
+"lund"
+]
+],
+[
+"fortier (expulsion! deterrent ",
+[
+"fortier",
+"expuls",
+"deterr"
+]
+],
+[
+"cnvx ",
+[
+"cnvx"
+]
+],
+[
+"minot & stimulates progress\" ",
+[
+"minot",
+"stimul",
+"progress"
+]
+],
+[
+"untaxed world ",
+[
+"untax",
+"world"
+]
+],
+[
+"yevtushenko\" handcuffing miranda 'proved. ",
+[
+"yevtushenko",
+"handcuf",
+"miranda"
+]
+],
+[
+"schuman contended ",
+[
+"schuman",
+"contend"
+]
+],
+[
+"mair overwrought’s terence joins! jackpot transn't ",
+[
+"mair",
+"overwrought",
+"terenc",
+"join",
+"jackpot",
+"tran"
+]
+],
+[
+"gruenberg - eileen ",
+[
+"gruenberg",
+"eileen"
+]
+],
+[
+"southwest) ",
+[
+"southwest"
+]
+],
+[
+"indelible's balk; ",
+[
+"indel",
+"balk"
+]
+],
+[
+"tandem et\" testifyn't mcmurray--",
+[
+"tandem",
+"et",
+"testifi",
+"mcmurray"
+]
+],
+[
+"patents \"climbed; ",
+[
+"patent",
+"climb"
+]
+],
+[
+"personality paced! ",
+[
+"person",
+"pace"
+]
+],
+[
+"brock \"vision's banxquote) unchecked progression abuses ",
+[
+"brock",
+"vision",
+"banxquot",
+"uncheck",
+"progress",
+"abus"
+]
+],
+[
+"experience... containers. polite trickling rebound ",
+[
+"experi",
+"contain",
+"polit",
+"trickl",
+"rebound"
+]
+],
+[
+"coates.keyed’s fabled \"dominant ",
+[
+"fabl",
+"domin"
+]
+],
+[
+"demonstrates rakoff face? lifting below. actor. ",
+[
+"demonstr",
+"rakoff",
+"face",
+"lift",
+"actor"
+]
+],
+[
+"semantics, ",
+[
+"semant"
+]
+],
+[
+"postpone's divest (plus\" constituting, obliquely ",
+[
+"postpon",
+"divest",
+"plu",
+"constitut",
+"obliqu"
+]
+],
+[
+"shark, emphatically thorp - sqn? ",
+[
+"shark",
+"emphat",
+"thorp",
+"sqn"
+]
+],
+[
+"brilliant. ",
+[
+"brilliant"
+]
+],
+[
+"dickstein! hugely \"underwrite tropical, show ",
+[
+"dickstein",
+"huge",
+"underwrit",
+"tropic",
+"show"
+]
+],
+[
+"euromarket '",
+[
+"euromarket"
+]
+],
+[
+"surfacing.helane! ",
+[]
+],
+[
+"plummeted ",
+[
+"plummet"
+]
+],
+[
+"elkay; warrick! jules) wallenberg, lurks! ",
+[
+"elkay",
+"warrick",
+"jule",
+"wallenberg",
+"lurk"
+]
+],
+[
+"wielded ",
+[
+"wield"
+]
+],
+[
+"mccormick dartmouth 'misused/",
+[
+"mccormick",
+"dartmouth"
+]
+],
+[
+"anticipate! arkansasn't stresses full' commissioner: ",
+[
+"anticip",
+"arkansa",
+"stress",
+"full",
+"commission"
+]
+]
+],
+"stems": {
+"a": "a",
+"abducted": "abduct",
+"abhorrence": "abhorr",
+"abraham": "abraham",
+"abreast": "abreast",
+"absent": "absent",
+"absurd": "absurd",
+"accepts": "accept",
+"accident": "accid",
+"accommodative": "accommod",
+"accomplish": "accomplish",
+"accomplishes": "accomplish",
+"accord": "accord",
+"accountability": "account",
+"accounted": "account",
+"accounting": "account",
+"accrued": "accru",
+"acerbic": "acerb",
+"achievements": "achiev",
+"acknowledges": "acknowledg",
+"acquaint": "acquaint",
+"acquiescent": "acquiesc",
+"acquiring": "acquir",
+"acreage": "acreag",
+"activate": "activ",
+"actress": "actress",
+"acts": "act",
+"adams": "adam",
+"adds": "add",
+"adequate": "adequ",
+"adjustable": "adjust",
+"adjusted": "adjust",
+"adjusting": "adjust",
+"adjustment": "adjust",
+"administering": "administ",
+"administration": "administr",
+"administrator": "administr",
+"admirers": "admir",
+"admit": "admit",
+"admitted": "admit",
+"admitting": "admit",
+"adopted": "adopt",
+"adopting": "adopt",
+"adoption": "adopt",
+"adrar": "adrar",
+"advancement": "advanc",
+"advances": "advanc",
+"adventure": "adventur",
+"advest": "advest",
+"advise": "advis",
+"advisers": "advis",
+"advocacy": "advocaci",
+"advocating": "advoc",
+"aer": "aer",
+"affecting": "affect",
+"affirms": "affirm",
+"afoul": "afoul",
+"afternoon": "afternoon",
+"agenda": "agenda",
+"agent": "agent",
+"aggression": "aggress",
+"agins": "agin",
+"agios": "agio",
+"agreed": "agre",
+"ailments": "ailment",
+"aircraft": "aircraft",
+"airliner": "airlin",
+"airways": "airway",
+"alarm": "alarm",
+"albani": "albani",
+"alberta": "alberta",
+"albright": "albright",
+"album": "album",
+"alcohol": "alcohol",
+"ald": "ald",
+"alexander": "alexand",
+"alfa": "alfa",
+"alice": "alic",
+"alix": "alix",
+"allanna": "allanna",
+"allegedly": "allegedli",
+"allegis": "allegi",
+"allergens": "allergen",
+"allergies": "allergi",
+"allowance": "allow",
+"alltime": "alltim",
+"almost": "almost",
+"alone": "alon",
+"alpha": "alpha",
+"also": "also",
+"alternatives": "altern",
+"although": "although",
+"alvin": "alvin",
+"ama": "ama",
+"amanda": "amanda",
+"amateur": "amateur",
+"ambient": "ambient",
+"amended": "amend",
+"amendment": "amend",
+"amerada": "amerada",
+"americas": "america",
+"americus": "americu",
+"amos": "amo",
+"amplify": "amplifi",
+"amr": "amr",
+"analogously": "analog",
+"analogues": "analogu",
+"analogy": "analog",
+"anatolia": "anatolia",
+"anaylsts": "anaylst",
+"anc": "anc",
+"ancher": "ancher",
+"anchorman": "anchorman",
+"anderson": "anderson",
+"andrei": "andrei",
+"angered": "anger",
+"angiographics": "angiograph",
+"anglican": "anglican",
+"angolans": "angolan",
+"angry": "angri",
+"anguished": "anguish",
+"angularities": "angular",
+"annihilation": "annihil",
+"another": "anoth",
+"ansa": "ansa",
+"anthophyllite": "anthophyllit",
+"antibiotic": "antibiot",
+"anticipate": "anticip",
+"antique": "antiqu",
+"anxious": "anxiou",
+"anyhow": "anyhow",
+"anywhere": "anywher",
+"apart": "apart",
+"apcar": "apcar",
+"apia": "apia",
+"aplenty": "aplenti",
+"apologetic": "apologet",
+"appalachia": "appalachia",
+"apparel": "apparel",
+"apparent": "appar",
+"appear": "appear",
+"appliance": "applianc",
+"applies": "appli",
+"appointed": "appoint",
+"appointee": "appointe",
+"appreciated": "appreci",
+"apprehensive": "apprehens",
+"approved": "approv",
+"apt": "apt",
+"arbitrager": "arbitrag",
+"arbitrary": "arbitrari",
+"archaeology": "archaeolog",
+"archibald": "archibald",
+"architects": "architect",
+"architecture": "architectur",
+"ardmore": "ardmor",
+"areas": "area",
+"argonaut": "argonaut",
+"argument": "argument",
+"arkin": "arkin",
+"arm": "arm",
+"armin": "armin",
+"armon": "armon",
+"armonk": "armonk",
+"armour": "armour",
+"arrangements": "arrang",
+"arrest": "arrest",
+"arrival": "arriv",
+"art": "art",
+"articles": "articl",
+"artificial": "artifici",
+"artillery": "artilleri",
+"artistic": "artist",
+"artists": "artist",
+"arts": "art",
+"arv": "arv",
+"aryans": "aryan",
+"as": "as",
+"ashton": "ashton",
+"aspire": "aspir",
+"assertion": "assert",
+"assessor": "assessor",
+"assignment": "assign",
+"assuage": "assuag",
+"assures": "assur",
+"ate": "ate",
+"atfc": "atfc",
+"athens": "athen",
+"atico": "atico",
+"atlanta": "atlanta",
+"atoka": "atoka",
+"atomic": "atom",
+"atoms": "atom",
+"atswi": "atswi",
+"attack": "attack",
+"attacking": "attack",
+"attacks": "attack",
+"attaining": "attain",
+"attempting": "attempt",
+"attendants": "attend",
+"attending": "attend",
+"attention": "attent",
+"attitude": "attitud",
+"audience": "audienc",
+"audiences": "audienc",
+"auditor": "auditor",
+"auditorium": "auditorium",
+"australian": "australian",
+"authentic": "authent",
+"authorization": "author",
+"authors": "author",
+"auto": "auto",
+"automobile": "automobil",
+"autonomous": "autonom",
+"autonomy": "autonomi",
+"available": "avail",
+"avenue": "avenu",
+"avez": "avez",
+"awaited": "await",
+"award": "award",
+"ax": "ax",
+"baby": "babi",
+"babylonian": "babylonian",
+"bach": "bach",
+"back": "back",
+"backed": "back",
+"background": "background",
+"backless": "backless",
+"badly": "badli",
+"baffled": "baffl",
+"baghdad": "baghdad",
+"bags": "bag",
+"bah": "bah",
+"bahia": "bahia",
+"bailing": "bail",
+"bailly": "bailli",
+"bain": "bain",
+"bajarin": "bajarin",
+"baked": "bake",
+"balked": "balk",
+"bamberger": "bamberg",
+"banca": "banca",
+"bancroft": "bancroft",
+"bang": "bang",
+"bangemann": "bangemann",
+"bankrupt": "bankrupt",
+"bankruptcy": "bankruptci",
+"banned": "ban",
+"bar": "bar",
+"barbara": "barbara",
+"baritone": "bariton",
+"barley": "barley",
+"barometer": "baromet",
+"barratt": "barratt",
+"barry": "barri",
+"bartlesville": "bartlesvil",
+"barton": "barton",
+"basil": "basil",
+"basis": "basi",
+"basketball": "basketbal",
+"bassett": "bassett",
+"battered": "batter",
+"battery": "batteri",
+"baxter": "baxter",
+"baylor": "baylor",
+"bdg": "bdg",
+"beau": "beau",
+"beaver": "beaver",
+"because": "becaus",
+"beckoning": "beckon",
+"bed": "bed",
+"bedroom": "bedroom",
+"beehives": "beehiv",
+"begun": "begun",
+"behavior": "behavior",
+"behest": "behest",
+"beirut": "beirut",
+"bel": "bel",
+"belgium": "belgium",
+"belmar": "belmar",
+"belted": "belt",
+"benched": "bench",
+"benefactors": "benefactor",
+"beneficial": "benefici",
+"benito": "benito",
+"bennes": "benn",
+"bertrand": "bertrand",
+"bethesda": "bethesda",
+"betrayed": "betray",
+"beverage": "beverag",
+"beverages": "beverag",
+"bevy": "bevi",
+"bias": "bia",
+"bidders": "bidder",
+"biden": "biden",
+"bigwig": "bigwig",
+"billboard": "billboard",
+"billed": "bill",
+"billions": "billion",
+"bills": "bill",
+"biologists": "biologist",
+"bistro": "bistro",
+"bitter": "bitter",
+"bizarre": "bizarr",
+"bko": "bko",
+"black": "black",
+"blackboard": "blackboard",
+"blasted": "blast",
+"bleak": "bleak",
+"bled": "bled",
+"blessing": "bless",
+"blithe": "blith",
+"bloated": "bloat",
+"blocking": "block",
+"blonde": "blond",
+"blossoms": "blossom",
+"blow": "blow",
+"blowing": "blow",
+"blueprint": "blueprint",
+"blumenthal": "blumenth",
+"bmy": "bmi",
+"board": "board",
+"bob": "bob",
+"bog": "bog",
+"bogeymen": "bogeymen",
+"bolstered": "bolster",
+"bolsters": "bolster",
+"bombshell": "bombshel",
+"bonanza": "bonanza",
+"bond": "bond",
+"bone": "bone",
+"booked": "book",
+"bookkeeping": "bookkeep",
+"boosterism": "booster",
+"boot": "boot",
+"booty": "booti",
+"boroughs": "borough",
+"bosses": "boss",
+"bothered": "bother",
+"bought": "bought",
+"boumedienne": "boumedienn",
+"boundaries": "boundari",
+"bounties": "bounti",
+"bowdlerize": "bowdler",
+"boycotts": "boycott",
+"bracher": "bracher",
+"bracket": "bracket",
+"brackets": "bracket",
+"brainstorming": "brainstorm",
+"brakeman": "brakeman",
+"brandon": "brandon",
+"braniff": "braniff",
+"brash": "brash",
+"brashness": "brash",
+"brazenly": "brazenli",
+"brazilian": "brazilian",
+"breakdowns": "breakdown",
+"brentwood": "brentwood",
+"brewster": "brewster",
+"brezhnev": "brezhnev",
+"bribery": "briberi",
+"brief": "brief",
+"briefing": "brief",
+"briefly": "briefli",
+"brill": "brill",
+"brink": "brink",
+"brio": "brio",
+"broadside": "broadsid",
+"broken": "broken",
+"brokerages": "brokerag",
+"browns": "brown",
+"brunette": "brunett",
+"brussels": "brussel",
+"bs": "bs",
+"bsbx": "bsbx",
+"bucksbaum": "bucksbaum",
+"buddy": "buddi",
+"buffer": "buffer",
+"buford": "buford",
+"build": "build",
+"builder": "builder",
+"bukovsky": "bukovski",
+"bulletin": "bulletin",
+"bunch": "bunch",
+"bundle": "bundl",
+"burdines": "burdin",
+"bureaucracies": "bureaucraci",
+"burenga": "burenga",
+"burnham": "burnham",
+"business": "busi",
+"businessman": "businessman",
+"butcher": "butcher",
+"butyl": "butyl",
+"buys": "buy",
+"byswi": "byswi",
+"byzantine": "byzantin",
+"cadillac": "cadillac",
+"café": "café",
+"calculated": "calcul",
+"calculating": "calcul",
+"calder": "calder",
+"caleb": "caleb",
+"call": "call",
+"calling": "call",
+"callousness": "callous",
+"camden": "camden",
+"came": "came",
+"camino": "camino",
+"camouflaging": "camouflag",
+"can": "can",
+"canada": "canada",
+"canceled": "cancel",
+"cancellation": "cancel",
+"cancers": "cancer",
+"cane": "cane",
+"canning": "canning",
+"cannings": "canning",
+"cap": "cap",
+"capabilities": "capabl",
+"capitalize": "capit",
+"capitalizing": "capit",
+"capitol": "capitol",
+"capsules": "capsul",
+"carbide": "carbid",
+"career": "career",
+"caress": "caress",
+"caresses": "caress",
+"carlo": "carlo",
+"carlos": "carlo",
+"carmen": "carmen",
+"carolinians": "carolinian",
+"carriers": "carrier",
+"carrington": "carrington",
+"carrot": "carrot",
+"carrots": "carrot",
+"cars": "car",
+"cassoni": "cassoni",
+"castle": "castl",
+"castro": "castro",
+"cat": "cat",
+"category": "categori",
+"catherine": "catherin",
+"cathy": "cathi",
+"cats": "cat",
+"cautioned": "caution",
+"caveats": "caveat",
+"ccc": "ccc",
+"cease": "ceas",
+"census": "censu",
+"centered": "center",
+"central": "central",
+"centre": "centr",
+"certainly": "certainli",
+"cfps": "cfp",
+"chairwoman": "chairwoman",
+"challenger": "challeng",
+"challenges": "challeng",
+"changed": "chang",
+"changing": "chang",
+"channell": "channel",
+"chant": "chant",
+"chaotic": "chaotic",
+"chapters": "chapter",
+"characteristic": "characterist",
+"characterization": "character",
+"characterize": "character",
+"charing": "chare",
+"charts": "chart",
+"chase": "chase",
+"chasing": "chase",
+"chattanooga": "chattanooga",
+"chatted": "chat",
+"chautauqua": "chautauqua",
+"checked": "check",
+"cheek": "cheek",
+"chesapeake": "chesapeak",
+"chiefly": "chiefli",
+"chiefs": "chief",
+"chip": "chip",
+"chisholm": "chisholm",
+"chocolate": "chocol",
+"chocolatiers": "chocolati",
+"choreographer": "choreograph",
+"choreography": "choreographi",
+"christmas": "christma",
+"chronology": "chronolog",
+"chrysler": "chrysler",
+"cih": "cih",
+"cincinnati": "cincinnati",
+"cinderblock": "cinderblock",
+"circles": "circl",
+"circuit": "circuit",
+"circulatory": "circulatori",
+"circumvent": "circumv",
+"cit": "cit",
+"citizen": "citizen",
+"clad": "clad",
+"claiborne": "claiborn",
+"claimant": "claimant",
+"claimants": "claimant",
+"claptrap": "claptrap",
+"clare": "clare",
+"clark": "clark",
+"clash": "clash",
+"classic": "classic",
+"classicist": "classicist",
+"classification": "classif",
+"classifying": "classifi",
+"classrooms": "classroom",
+"claudio": "claudio",
+"clayton": "clayton",
+"cleanse": "cleans",
+"clear": "clear",
+"clearing": "clear",
+"clearly": "clearli",
+"clips": "clip",
+"close": "close",
+"cloud": "cloud",
+"clubs": "club",
+"clutch": "clutch",
+"clyde": "clyde",
+"coast": "coast",
+"coated": "coat",
+"coatings": "coat",
+"cofide": "cofid",
+"coherent": "coher",
+"colby": "colbi",
+"collaboration": "collabor",
+"colleague": "colleagu",
+"collectively": "collect",
+"colleges": "colleg",
+"colline": "collin",
+"colonize": "colon",
+"coloreds": "color",
+"colt": "colt",
+"column": "column",
+"columnist": "columnist",
+"columns": "column",
+"combipress": "combipress",
+"comdata": "comdata",
+"comedian": "comedian",
+"commandos": "commando",
+"comments": "comment",
+"commission": "commiss",
+"commissioners": "commission",
+"commissions": "commiss",
+"commitment": "commit",
+"commits": "commit",
+"committing": "commit",
+"commodities": "commod",
+"commodore": "commodor",
+"communism": "commun",
+"community": "commun",
+"comparable": "compar",
+"comparative": "compar",
+"comparing": "compar",
+"compelling": "compel",
+"complacency": "complac",
+"complaint": "complaint",
+"complete": "complet",
+"completes": "complet",
+"complying": "compli",
+"compromised": "compromis",
+"computerized": "computer",
+"concealing": "conceal",
+"conceded": "conced",
+"concedes": "conced",
+"conceivably": "conceiv",
+"concentrated": "concentr",
+"concentrations": "concentr",
+"concept": "concept",
+"conceptual": "conceptu",
+"conceptually": "conceptu",
+"concerns": "concern",
+"concluding": "conclud",
+"conditional": "condit",
+"conditions": "condit",
+"condoms": "condom",
+"condoned": "condon",
+"confection": "confect",
+"conference": "confer",
+"conferences": "confer",
+"conflated": "conflat",
+"conflicts": "conflict",
+"conformably": "conform",
+"confront": "confront",
+"confrontationism": "confrontation",
+"confuses": "confus",
+"confusing": "confus",
+"conglomerates": "conglomer",
+"congregated": "congreg",
+"connecticut": "connecticut",
+"connolly": "connolli",
+"consciences": "conscienc",
+"consequential": "consequenti",
+"consequently": "consequ",
+"conservancy": "conserv",
+"conservatism": "conservat",
+"consideration": "consider",
+"considers": "consid",
+"consistent": "consist",
+"consortium": "consortium",
+"conspiracy": "conspiraci",
+"constance": "constanc",
+"constant": "constant",
+"constitute": "constitut",
+"constrained": "constrain",
+"consumption": "consumpt",
+"contagion": "contagion",
+"contending": "contend",
+"contesting": "contest",
+"contingent": "conting",
+"continuing": "continu",
+"continuous": "continu",
+"contracts": "contract",
+"contributed": "contribut",
+"contributors": "contributor",
+"control": "control",
+"controlled": "control",
+"controlling": "control",
+"convene": "conven",
+"convened": "conven",
+"conventional": "convent",
+"convey": "convey",
+"convince": "convinc",
+"cookie": "cooki",
+"cooled": "cool",
+"cooperate": "cooper",
+"coopers": "cooper",
+"coordinator": "coordin",
+"copy": "copi",
+"copyrights": "copyright",
+"corona": "corona",
+"corp": "corp",
+"corporations": "corpor",
+"correctional": "correct",
+"correspondence": "correspond",
+"correspondent": "correspond",
+"corrosion": "corros",
+"coryphees": "coryphe",
+"cosmetic": "cosmet",
+"cot": "cot",
+"coughlin": "coughlin",
+"counterlogic": "counterlog",
+"counties": "counti",
+"counting": "count",
+"countrywide": "countrywid",
+"counts": "count",
+"coupon": "coupon",
+"couponing": "coupon",
+"course": "cours",
+"court": "court",
+"courthouse": "courthous",
+"coverage": "coverag",
+"cowboys": "cowboy",
+"coy": "coy",
+"cozy": "cozi",
+"cpt": "cpt",
+"crankshaft": "crankshaft",
+"crary": "crari",
+"craven": "craven",
+"crawl": "crawl",
+"creating": "creat",
+"credentials": "credenti",
+"creeping": "creep",
+"creeps": "creep",
+"crematories": "crematori",
+"criminals": "crimin",
+"crises": "crise",
+"crisscross": "crisscross",
+"critic": "critic",
+"criticize": "critic",
+"crop": "crop",
+"crows": "crow",
+"cry": "cri",
+"csx": "csx",
+"cuckoo": "cuckoo",
+"cuisine": "cuisin",
+"culminating": "culmin",
+"cultural": "cultur",
+"curling": "curl",
+"cutback": "cutback",
+"cutbacks": "cutback",
+"cutoff": "cutoff",
+"cutthroat": "cutthroat",
+"cynthia": "cynthia",
+"cyprus": "cypru",
+"dali": "dali",
+"damn": "damn",
+"dance": "danc",
+"dances": "danc",
+"dangerous": "danger",
+"danvers": "danver",
+"daredevil": "daredevil",
+"dartmouth": "dartmouth",
+"database": "databas",
+"dating": "date",
+"datron": "datron",
+"daughter": "daughter",
+"daunting": "daunt",
+"davis": "davi",
+"daylong": "daylong",
+"deadlines": "deadlin",
+"deadlock": "deadlock",
+"deaf": "deaf",
+"dealership": "dealership",
+"deborah": "deborah",
+"decadent": "decad",
+"decent": "decent",
+"decisive": "decis",
+"decisiveness": "decis",
+"declares": "declar",
+"decof": "decof",
+"decontamination": "decontamin",
+"decor": "decor",
+"decrane": "decran",
+"decreed": "decre",
+"deduced": "deduc",
+"deductible": "deduct",
+"deductions": "deduct",
+"deed": "deed",
+"deeds": "deed",
+"deemed": "deem",
+"deep": "deep",
+"deepen": "deepen",
+"deer": "deer",
+"deerfield": "deerfield",
+"default": "default",
+"defeated": "defeat",
+"defensible": "defens",
+"deferring": "defer",
+"defined": "defin",
+"degenerate": "degener",
+"del": "del",
+"delfim": "delfim",
+"deliberations": "deliber",
+"delinquent": "delinqu",
+"dell": "dell",
+"demanding": "demand",
+"demise": "demis",
+"demjanjuk": "demjanjuk",
+"democracy": "democraci",
+"democratic": "democrat",
+"demonstrate": "demonstr",
+"demonstrations": "demonstr",
+"demos": "demo",
+"denials": "denial",
+"denison": "denison",
+"denying": "deni",
+"departed": "depart",
+"departures": "departur",
+"dependence": "depend",
+"dependency": "depend",
+"dependent": "depend",
+"deploys": "deploy",
+"depositary": "depositari",
+"deposited": "deposit",
+"depreciable": "depreci",
+"depreciation": "depreci",
+"depressing": "depress",
+"deprosse": "depross",
+"designates": "design",
+"despaired": "despair",
+"desperate": "desper",
+"despite": "despit",
+"destined": "destin",
+"detail": "detail",
+"detector": "detector",
+"deter": "deter",
+"deteriorated": "deterior",
+"determinations": "determin",
+"deterrent": "deterr",
+"deterring": "deter",
+"detonate": "deton",
+"detroit": "detroit",
+"dettmar": "dettmar",
+"devaluation": "devalu",
+"device": "devic",
+"devices": "devic",
+"devises": "devis",
+"devoted": "devot",
+"devoting": "devot",
+"diagnose": "diagnos",
+"diagnosed": "diagnos",
+"diagnostic": "diagnost",
+"dick": "dick",
+"dictionary": "dictionari",
+"died": "die",
+"dies": "die",
+"different": "differ",
+"differently": "differ",
+"digitizer": "digit",
+"dilutes": "dilut",
+"dilutive": "dilut",
+"diming": "dime",
+"dimwitted": "dimwit",
+"diplomat": "diplomat",
+"directorate": "director",
+"directors": "director",
+"directs": "direct",
+"disagree": "disagre",
+"disagreeing": "disagre",
+"disbanding": "disband",
+"disclosing": "disclos",
+"discomforts": "discomfort",
+"discounts": "discount",
+"discouraged": "discourag",
+"discovered": "discov",
+"discussed": "discuss",
+"discusses": "discuss",
+"disdained": "disdain",
+"dismal": "dismal",
+"dismisses": "dismiss",
+"disparities": "dispar",
+"dispel": "dispel",
+"displaced": "displac",
+"disposal": "dispos",
+"dissented": "dissent",
+"distance": "distanc",
+"distasteful": "distast",
+"distinction": "distinct",
+"distraction": "distract",
+"distractions": "distract",
+"distressing": "distress",
+"distribute": "distribut",
+"distributed": "distribut",
+"distributing": "distribut",
+"disturbing": "disturb",
+"ditches": "ditch",
+"div": "div",
+"divers": "diver",
+"diversifications": "diversif",
+"diversion": "divers",
+"divestments": "divest",
+"divests": "divest",
+"dividend": "dividend",
+"dividing": "divid",
+"division": "divis",
+"django": "django",
+"dnb": "dnb",
+"do": "do",
+"doctors": "doctor",
+"doesn": "doesn",
+"dolls": "doll",
+"domestic": "domest",
+"dominate": "domin",
+"donated": "donat",
+"donned": "don",
+"doorbells": "doorbel",
+"dosage": "dosag",
+"dose": "dose",
+"dot": "dot",
+"doubling": "doubl",
+"doubly": "doubli",
+"downward": "downward",
+"dozen": "dozen",
+"drabness": "drab",
+"drafting": "draft",
+"draw": "draw",
+"dread": "dread",
+"dream": "dream",
+"dresser": "dresser",
+"drive": "drive",
+"drum": "drum",
+"drunks": "drunk",
+"drusilla": "drusilla",
+"dryburgh": "dryburgh",
+"dryden": "dryden",
+"dtc": "dtc",
+"du": "du",
+"ducks": "duck",
+"dust": "dust",
+"dutch": "dutch",
+"dying": "die",
+"earings": "ear",
+"earning": "earn",
+"earthly": "earthli",
+"ease": "eas",
+"eastdil": "eastdil",
+"eaten": "eaten",
+"eating": "eat",
+"eclipsed": "eclips",
+"economic": "econom",
+"economies": "economi",
+"economist": "economist",
+"ed": "ed",
+"edge": "edg",
+"edina": "edina",
+"editor": "editor",
+"edmar": "edmar",
+"edp": "edp",
+"educate": "educ",
+"edward": "edward",
+"effective": "effect",
+"effectiveness": "effect",
+"effigy": "effigi",
+"efh": "efh",
+"egyptian": "egyptian",
+"eisenhardt": "eisenhardt",
+"eisner": "eisner",
+"elaborate": "elabor",
+"elbtf": "elbtf",
+"elder": "elder",
+"electrical": "electr",
+"electricity": "electr",
+"electronics": "electron",
+"electrons": "electron",
+"eligibility": "elig",
+"eliminated": "elimin",
+"elma": "elma",
+"eloquence": "eloqu",
+"elsinore": "elsinor",
+"elusiveness": "elus",
+"embittered": "embitt",
+"embodying": "embodi",
+"emerge": "emerg",
+"emigrate": "emigr",
+"emigration": "emigr",
+"emil": "emil",
+"emits": "emit",
+"emotional": "emot",
+"emphasizing": "emphas",
+"employers": "employ",
+"enables": "enabl",
+"enacted": "enact",
+"encourage": "encourag",
+"end": "end",
+"ended": "end",
+"endo": "endo",
+"endorse": "endors",
+"ene": "ene",
+"energetic": "energet",
+"enforcement": "enforc",
+"engagement": "engag",
+"engaging": "engag",
+"engineering": "engin",
+"engineers": "engin",
+"english": "english",
+"enjoy": "enjoy",
+"enjoyment": "enjoy",
+"enlist": "enlist",
+"enmity": "enmiti",
+"entered": "enter",
+"entertainers": "entertain",
+"entertaining": "entertain",
+"enthusiasm": "enthusiasm",
+"entiche": "entich",
+"entrepreneurship": "entrepreneurship",
+"entrusting": "entrust",
+"entry": "entri",
+"env": "env",
+"epidemic": "epidem",
+"epitaph": "epitaph",
+"equipped": "equip",
+"equitable": "equit",
+"era": "era",
+"eric": "eric",
+"erode": "erod",
+"erosion": "eros",
+"erratic": "errat",
+"erroneous": "erron",
+"error": "error",
+"errors": "error",
+"escalate": "escal",
+"escalating": "escal",
+"escrow": "escrow",
+"essays": "essay",
+"establishes": "establish",
+"establishments": "establish",
+"estate": "estat",
+"esther": "esther",
+"estrangement": "estrang",
+"ethnicity": "ethnic",
+"eurobonds": "eurobond",
+"euromark": "euromark",
+"evans": "evan",
+"ever": "ever",
+"everybody": "everybodi",
+"everyone": "everyon",
+"evolutionary": "evolutionari",
+"evolve": "evolv",
+"example": "exampl",
+"exceed": "exceed",
+"exceeded": "exceed",
+"exception": "except",
+"exchangeable": "exchang",
+"excludes": "exclud",
+"exclusive": "exclus",
+"executes": "execut",
+"exemptions": "exempt",
+"existed": "exist",
+"exiting": "exit",
+"expatriate": "expatri",
+"expenditure": "expenditur",
+"expensive": "expens",
+"experience": "experi",
+"experiments": "experi",
+"expertly": "expertli",
+"expiring": "expir",
+"explaining": "explain",
+"exploitation": "exploit",
+"explosives": "explos",
+"exports": "export",
+"exposure": "exposur",
+"expressiveness": "express",
+"expropriation": "expropri",
+"extension": "extens",
+"exterior": "exterior",
+"extradition": "extradit",
+"eyerman": "eyerman",
+"facilitated": "facilit",
+"facilities": "facil",
+"factor": "factor",
+"factory": "factori",
+"facts": "fact",
+"failed": "fail",
+"failing": "fail",
+"faint": "faint",
+"falling": "fall",
+"families": "famili",
+"fancy": "fanci",
+"fanfare": "fanfar",
+"fanned": "fan",
+"far": "far",
+"faring": "fare",
+"farmer": "farmer",
+"farms": "farm",
+"fateful": "fate",
+"fda": "fda",
+"fdic": "fdic",
+"fdx": "fdx",
+"fe": "fe",
+"fear": "fear",
+"feds": "fed",
+"feed": "feed",
+"feedback": "feedback",
+"feinstein": "feinstein",
+"feisty": "feisti",
+"feline": "felin",
+"fernley": "fernley",
+"ferns": "fern",
+"ferris": "ferri",
+"feudalism": "feudal",
+"fhp": "fhp",
+"fiddler": "fiddler",
+"fidel": "fidel",
+"fiduciary": "fiduciari",
+"fielding": "field",
+"fiery": "fieri",
+"fighter": "fighter",
+"filing": "file",
+"filling": "fill",
+"finds": "find",
+"finicky": "finicki",
+"firefighters": "firefight",
+"fires": "fire",
+"fitzwater": "fitzwat",
+"fizzed": "fizz",
+"flamingo": "flamingo",
+"flatly": "flatli",
+"flaws": "flaw",
+"fled": "fled",
+"fleet": "fleet",
+"flemming": "flem",
+"flew": "flew",
+"flies": "fli",
+"flirtation": "flirtat",
+"floated": "float",
+"floating": "float",
+"floundered": "flounder",
+"flourished": "flourish",
+"flourishes": "flourish",
+"flowed": "flow",
+"flows": "flow",
+"flurry": "flurri",
+"flush": "flush",
+"fly": "fli",
+"focusing": "focus",
+"folk": "folk",
+"foolish": "foolish",
+"foot": "foot",
+"forbid": "forbid",
+"forbids": "forbid",
+"foresees": "forese",
+"forged": "forg",
+"formality": "formal",
+"formalize": "formal",
+"formations": "format",
+"formative": "form",
+"formidable": "formid",
+"forrest": "forrest",
+"fort": "fort",
+"forth": "forth",
+"forties": "forti",
+"forwarder": "forward",
+"fostering": "foster",
+"foundations": "foundat",
+"founded": "found",
+"founders": "founder",
+"fourth": "fourth",
+"fox": "fox",
+"foxborough": "foxborough",
+"frail": "frail",
+"framework": "framework",
+"franc": "franc",
+"franchises": "franchis",
+"francs": "franc",
+"frankenstein": "frankenstein",
+"franklin": "franklin",
+"freeze": "freez",
+"freezeframe": "freezefram",
+"french": "french",
+"friendship": "friendship",
+"friendships": "friendship",
+"frontal": "frontal",
+"fronts": "front",
+"frothy": "frothi",
+"ftc": "ftc",
+"fully": "fulli",
+"fumes": "fume",
+"funding": "fund",
+"funnier": "funnier",
+"funniest": "funniest",
+"furious": "furiou",
+"furthered": "further",
+"future": "futur",
+"fyffe": "fyff",
+"gadd": "gadd",
+"gael": "gael",
+"gained": "gain",
+"galen": "galen",
+"galley": "galley",
+"garments": "garment",
+"garret": "garret",
+"garza": "garza",
+"gas": "ga",
+"gatt": "gatt",
+"gaudy": "gaudi",
+"gave": "gave",
+"gd": "gd",
+"gdp": "gdp",
+"gena": "gena",
+"gencorp": "gencorp",
+"gene": "gene",
+"general": "gener",
+"generally": "gener",
+"generals": "gener",
+"generate": "gener",
+"generating": "gener",
+"generosity": "generos",
+"gentle": "gentl",
+"geology": "geolog",
+"george": "georg",
+"germans": "german",
+"gerson": "gerson",
+"gesture": "gestur",
+"ghana": "ghana",
+"ghosts": "ghost",
+"gifts": "gift",
+"gigolo": "gigolo",
+"gintel": "gintel",
+"girlfriend": "girlfriend",
+"give": "give",
+"giveaway": "giveaway",
+"gloating": "gloat",
+"globalization": "global",
+"glory": "glori",
+"glutted": "glut",
+"gobain": "gobain",
+"gods": "god",
+"goldfeder": "goldfed",
+"goldhammer": "goldhamm",
+"goldwater": "goldwat",
+"gone": "gone",
+"goodness": "good",
+"goodyear": "goodyear",
+"gordon": "gordon",
+"gotten": "gotten",
+"gousha": "gousha",
+"governs": "govern",
+"gradison": "gradison",
+"graduate": "graduat",
+"grain": "grain",
+"grants": "grant",
+"grapefruit": "grapefruit",
+"gravely": "grave",
+"greek": "greek",
+"greeley": "greeley",
+"greenmail": "greenmail",
+"greens": "green",
+"greensburg": "greensburg",
+"greenwich": "greenwich",
+"grieux": "grieux",
+"grievance": "grievanc",
+"grill": "grill",
+"grille": "grill",
+"grind": "grind",
+"gross": "gross",
+"grossly": "grossli",
+"grossman": "grossman",
+"grosz": "grosz",
+"groundwork": "groundwork",
+"grown": "grown",
+"growth": "growth",
+"grumbling": "grumbl",
+"gsu": "gsu",
+"gsx": "gsx",
+"gt": "gt",
+"gtech": "gtech",
+"guard": "guard",
+"guardian": "guardian",
+"guess": "guess",
+"guesses": "guess",
+"guests": "guest",
+"guinea": "guinea",
+"guts": "gut",
+"gypsies": "gypsi",
+"gypsy": "gypsi",
+"gyroscopic": "gyroscop",
+"ha": "ha",
+"had": "had",
+"halcion": "halcion",
+"hamadei": "hamadei",
+"handcuffed": "handcuf",
+"handkerchief": "handkerchief",
+"handle": "handl",
+"hangs": "hang",
+"hanisee": "hanise",
+"hanoi": "hanoi",
+"happening": "happen",
+"happily": "happili",
+"happy": "happi",
+"harassed": "harass",
+"harbert": "harbert",
+"harbingers": "harbing",
+"harcourt": "harcourt",
+"hardware": "hardwar",
+"harmed": "harm",
+"harmony": "harmoni",
+"harney": "harney",
+"harrah": "harrah",
+"harrison": "harrison",
+"hartman": "hartman",
+"harvest": "harvest",
+"harvesting": "harvest",
+"hauck": "hauck",
+"hawkeye": "hawkey",
+"hawks": "hawk",
+"hazards": "hazard",
+"he": "he",
+"headed": "head",
+"headlining": "headlin",
+"healy": "heali",
+"hears": "hear",
+"hearts": "heart",
+"heated": "heat",
+"heavier": "heavier",
+"heel": "heel",
+"heights": "height",
+"heinrich": "heinrich",
+"helene": "helen",
+"helium": "helium",
+"helpful": "help",
+"helyar": "helyar",
+"henry": "henri",
+"herald": "herald",
+"hereditary": "hereditari",
+"heretofore": "heretofor",
+"heritage": "heritag",
+"hesitancy": "hesit",
+"hesston": "hesston",
+"heublein": "heublein",
+"hewn": "hewn",
+"hia": "hia",
+"hiccuped": "hiccup",
+"hiccups": "hiccup",
+"hicksville": "hicksvil",
+"highfliers": "highflier",
+"highs": "high",
+"highway": "highway",
+"hiked": "hike",
+"hilford": "hilford",
+"hills": "hill",
+"hillsborough": "hillsborough",
+"hillsman": "hillsman",
+"himont": "himont",
+"hint": "hint",
+"hinted": "hint",
+"his": "hi",
+"hispanics": "hispan",
+"hissing": "hiss",
+"hitachi": "hitachi",
+"hitler": "hitler",
+"hme": "hme",
+"hoard": "hoard",
+"hock": "hock",
+"hoechst": "hoechst",
+"hold": "hold",
+"holder": "holder",
+"holidays": "holiday",
+"holt": "holt",
+"holyoke": "holyok",
+"home": "home",
+"homologous": "homolog",
+"hopeful": "hope",
+"hopefully": "hope",
+"hopefulness": "hope",
+"hopping": "hop",
+"horelick": "horelick",
+"hormone": "hormon",
+"horsepower": "horsepow",
+"horses": "hors",
+"horwitz": "horwitz",
+"hostile": "hostil",
+"hosts": "host",
+"house": "hous",
+"housewives": "housew",
+"howe": "howe",
+"hrs": "hr",
+"hsc": "hsc",
+"human": "human",
+"hume": "hume",
+"humphrey": "humphrey",
+"hung": "hung",
+"hunter": "hunter",
+"hussmann": "hussmann",
+"hut": "hut",
+"hwkb": "hwkb",
+"hybrid": "hybrid",
+"hyde": "hyde",
+"hydromatic": "hydromat",
+"hyman": "hyman",
+"hynes": "hyne",
+"hyping": "hype",
+"i": "i",
+"icahn": "icahn",
+"icbms": "icbm",
+"iceland": "iceland",
+"ida": "ida",
+"ideas": "idea",
+"idles": "idl",
+"ignorance": "ignor",
+"ii": "ii",
+"illegal": "illeg",
+"illegally": "illeg",
+"ills": "ill",
+"illuminating": "illumin",
+"illusory": "illusori",
+"imagine": "imagin",
+"immunex": "immunex",
+"immunology": "immunolog",
+"impasse": "impass",
+"implementing": "implement",
+"implicated": "implic",
+"implicit": "implicit",
+"implies": "impli",
+"import": "import",
+"impoverished": "impoverish",
+"impressed": "impress",
+"improvise": "improvis",
+"impulse": "impuls",
+"inaction": "inact",
+"inadequacy": "inadequaci",
+"inception": "incept",
+"inclined": "inclin",
+"incomplete": "incomplet",
+"inconclusive": "inconclus",
+"incorrectly": "incorrectli",
+"increasingly": "increasingli",
+"incredulous": "incredul",
+"incumbent": "incumb",
+"incurring": "incur",
+"indebtedness": "indebted",
+"indeed": "inde",
+"independent": "independ",
+"indexed": "index",
+"indexes": "index",
+"indianapolis": "indianapoli",
+"indirectly": "indirectli",
+"individual": "individu",
+"indulgence": "indulg",
+"industrialist": "industrialist",
+"industrials": "industri",
+"industries": "industri",
+"industrywide": "industrywid",
+"inefficiency": "ineffici",
+"inescapable": "inescap",
+"inexperienced": "inexperienc",
+"infected": "infect",
+"infections": "infect",
+"inference": "infer",
+"influenced": "influenc",
+"infocorp": "infocorp",
+"informative": "inform",
+"infringed": "infring",
+"ingenuity": "ingenu",
+"ingredient": "ingredi",
+"ingredients": "ingredi",
+"inhalable": "inhal",
+"inhaled": "inhal",
+"initial": "initi",
+"initiatives": "initi",
+"innes": "inn",
+"inning": "inning",
+"innings": "inning",
+"innocence": "innoc",
+"innocuous": "innocu",
+"innovating": "innov",
+"innovation": "innov",
+"inroads": "inroad",
+"inseparable": "insepar",
+"insolvent": "insolv",
+"inspector": "inspector",
+"install": "instal",
+"installing": "instal",
+"installments": "instal",
+"instant": "instant",
+"instead": "instead",
+"instincts": "instinct",
+"institution": "institut",
+"institutionalized": "institution",
+"insulation": "insul",
+"insured": "insur",
+"integrate": "integr",
+"intel": "intel",
+"intellectuals": "intellectu",
+"interchangeable": "interchang",
+"interferes": "interfer",
+"interim": "interim",
+"intermingling": "intermingl",
+"intermittent": "intermitt",
+"internal": "intern",
+"interrupt": "interrupt",
+"interruptions": "interrupt",
+"intimacy": "intimaci",
+"intimidates": "intimid",
+"intourist": "intourist",
+"intractable": "intract",
+"intraday": "intraday",
+"intrauterine": "intrauterin",
+"intro": "intro",
+"introduces": "introduc",
+"introductions": "introduct",
+"intuitively": "intuit",
+"invade": "invad",
+"invading": "invad",
+"invalid": "invalid",
+"invaluable": "invalu",
+"invested": "invest",
+"investigated": "investig",
+"investigation": "investig",
+"investigator": "investig",
+"invoking": "invok",
+"involuntary": "involuntari",
+"ireland": "ireland",
+"irish": "irish",
+"irregularities": "irregular",
+"irresponsible": "irrespons",
+"irritant": "irrit",
+"is": "is",
+"isaly": "isali",
+"isle": "isl",
+"it": "it",
+"jackie": "jacki",
+"jackpot": "jackpot",
+"jacob": "jacob",
+"jailed": "jail",
+"jammed": "jam",
+"jan": "jan",
+"janeiro": "janeiro",
+"janitors": "janitor",
+"january": "januari",
+"jayne": "jayn",
+"jeep": "jeep",
+"jenner": "jenner",
+"jennings": "jen",
+"jerome": "jerom",
+"jew": "jew",
+"jewels": "jewel",
+"jeyaretnam": "jeyaretnam",
+"jim": "jim",
+"jnj": "jnj",
+"job": "job",
+"jockey": "jockey",
+"johannesburg": "johannesburg",
+"johnnie": "johnni",
+"johns": "john",
+"johnston": "johnston",
+"joining": "join",
+"joking": "joke",
+"jolted": "jolt",
+"joseph": "joseph",
+"josephthal": "josephth",
+"jourlet": "jourlet",
+"journal": "journal",
+"journeyed": "journey",
+"judges": "judg",
+"judgment": "judgment",
+"judiciary": "judiciari",
+"jug": "jug",
+"jugglers": "juggler",
+"jumblatt": "jumblatt",
+"jump": "jump",
+"jungle": "jungl",
+"junji": "junji",
+"justifies": "justifi",
+"k": "k",
+"kai": "kai",
+"kalamazoo": "kalamazoo",
+"kamin": "kamin",
+"katz": "katz",
+"kaul": "kaul",
+"kawanishi": "kawanishi",
+"kb": "kb",
+"keener": "keener",
+"keep": "keep",
+"keeping": "keep",
+"kelp": "kelp",
+"kennedy": "kennedi",
+"kensington": "kensington",
+"kent": "kent",
+"khj": "khj",
+"kickback": "kickback",
+"kicks": "kick",
+"kildare": "kildar",
+"kill": "kill",
+"kilroy": "kilroy",
+"kimball": "kimbal",
+"kimberly": "kimberli",
+"kimbriel": "kimbriel",
+"kinnear": "kinnear",
+"kits": "kit",
+"klaus": "klau",
+"kleenex": "kleenex",
+"knowingly": "knowingli",
+"kookaburra": "kookaburra",
+"kouril": "kouril",
+"kra": "kra",
+"kupinski": "kupinski",
+"kurlak": "kurlak",
+"kyotaru": "kyotaru",
+"kyushu": "kyushu",
+"labib": "labib",
+"laboratories": "laboratori",
+"labs": "lab",
+"ladenburg": "ladenburg",
+"ladies": "ladi",
+"lafayette": "lafayett",
+"lambasted": "lambast",
+"lamented": "lament",
+"lampooned": "lampoon",
+"landfill": "landfil",
+"landing": "land",
+"landro": "landro",
+"langdon": "langdon",
+"lapsed": "laps",
+"large": "larg",
+"laroche": "laroch",
+"lasted": "last",
+"latam": "latam",
+"latchkey": "latchkey",
+"latent": "latent",
+"lauding": "laud",
+"laughed": "laugh",
+"laughing": "laugh",
+"laurie": "lauri",
+"lawfully": "law",
+"layoffs": "layoff",
+"lazard": "lazard",
+"lbr": "lbr",
+"lead": "lead",
+"lear": "lear",
+"learning": "learn",
+"leased": "leas",
+"leases": "leas",
+"lebanese": "lebanes",
+"leftovers": "leftov",
+"legislating": "legisl",
+"legislators": "legisl",
+"legitimately": "legitim",
+"leinberger": "leinberg",
+"lemgruber": "lemgrub",
+"lemonade": "lemonad",
+"leonard": "leonard",
+"leveled": "level",
+"leveling": "level",
+"levels": "level",
+"leverage": "leverag",
+"levy": "levi",
+"liable": "liabl",
+"liberalize": "liber",
+"liberation": "liber",
+"licenses": "licens",
+"liggio": "liggio",
+"lighter": "lighter",
+"lighting": "light",
+"likely": "like",
+"linchpin": "linchpin",
+"linerboard": "linerboard",
+"linger": "linger",
+"lingerie": "lingeri",
+"link": "link",
+"listens": "listen",
+"listings": "list",
+"litchfield": "litchfield",
+"litigators": "litig",
+"living": "live",
+"llsi": "llsi",
+"lo": "lo",
+"loans": "loan",
+"lobby": "lobbi",
+"lobbyist": "lobbyist",
+"lobbyists": "lobbyist",
+"local": "local",
+"location": "locat",
+"lock": "lock",
+"lodged": "lodg",
+"long": "long",
+"looks": "look",
+"loosened": "loosen",
+"lopes": "lope",
+"los": "lo",
+"lowenthal": "lowenth",
+"lowering": "lower",
+"lowers": "lower",
+"lowly": "lowli",
+"lows": "low",
+"lsi": "lsi",
+"luanda": "luanda",
+"luce": "luce",
+"luck": "luck",
+"lucky": "lucki",
+"lufkin": "lufkin",
+"lufthansa": "lufthansa",
+"luxury": "luxuri",
+"lying": "lie",
+"lynch": "lynch",
+"lynford": "lynford",
+"lyons": "lyon",
+"lyric": "lyric",
+"macdougal": "macdoug",
+"macedo": "macedo",
+"maclean": "maclean",
+"magic": "magic",
+"magically": "magic",
+"maintenance": "mainten",
+"mair": "mair",
+"malaise": "malais",
+"malcolm": "malcolm",
+"mall": "mall",
+"maloof": "maloof",
+"mammoth": "mammoth",
+"managed": "manag",
+"manages": "manag",
+"mandate": "mandat",
+"maneuvers": "maneuv",
+"manitoba": "manitoba",
+"manne": "mann",
+"manuverings": "manuv",
+"mares": "mare",
+"margo": "margo",
+"margoshes": "margosh",
+"marilyn": "marilyn",
+"maritime": "maritim",
+"market": "market",
+"marketable": "market",
+"marketeering": "market",
+"marlin": "marlin",
+"marriage": "marriag",
+"mars": "mar",
+"marshall": "marshal",
+"martin": "martin",
+"martyred": "martyr",
+"marvin": "marvin",
+"masco": "masco",
+"mascot": "mascot",
+"massachusetts": "massachusett",
+"massacres": "massacr",
+"massenet": "massenet",
+"massive": "massiv",
+"masters": "master",
+"matching": "match",
+"mate": "mate",
+"mathematical": "mathemat",
+"matsushita": "matsushita",
+"mattingly": "mattingli",
+"max": "max",
+"maxxum": "maxxum",
+"may": "may",
+"mayors": "mayor",
+"maze": "maze",
+"mccaw": "mccaw",
+"mcdonough": "mcdonough",
+"mcgaw": "mcgaw",
+"mcginley": "mcginley",
+"mcgraw": "mcgraw",
+"mchenry": "mchenri",
+"mckinley": "mckinley",
+"mcknew": "mcknew",
+"meal": "meal",
+"mean": "mean",
+"meaning": "mean",
+"meaningful": "meaning",
+"measuring": "measur",
+"meat": "meat",
+"mecca": "mecca",
+"mechanicsburg": "mechanicsburg",
+"medea": "medea",
+"media": "media",
+"medicines": "medicin",
+"meets": "meet",
+"membership": "membership",
+"mend": "mend",
+"mendham": "mendham",
+"merchandising": "merchandis",
+"merck": "merck",
+"merion": "merion",
+"meritless": "meritless",
+"merits": "merit",
+"meshed": "mesh",
+"messages": "messag",
+"messianic": "messian",
+"met": "met",
+"meteoric": "meteor",
+"methodically": "method",
+"methodist": "methodist",
+"metropolis": "metropoli",
+"mexican": "mexican",
+"miami": "miami",
+"microphones": "microphon",
+"midday": "midday",
+"middlemen": "middlemen",
+"midgets": "midget",
+"midlands": "midland",
+"midlevel": "midlevel",
+"midwest": "midwest",
+"midyear": "midyear",
+"might": "might",
+"mike": "mike",
+"millennia": "millennia",
+"milton": "milton",
+"mineral": "miner",
+"minicomputer": "minicomput",
+"minimize": "minim",
+"minimized": "minim",
+"mining": "mine",
+"miniscribe": "miniscrib",
+"minister": "minist",
+"ministry": "ministri",
+"minolta": "minolta",
+"minorities": "minor",
+"minus": "minu",
+"minuscule": "minuscul",
+"minzer": "minzer",
+"mirrored": "mirror",
+"misappropriated": "misappropri",
+"misdiagnosis": "misdiagnosi",
+"mismanaged": "mismanag",
+"missed": "miss",
+"misses": "miss",
+"missiles": "missil",
+"missing": "miss",
+"mission": "mission",
+"missions": "mission",
+"mississippi": "mississippi",
+"misstated": "misstat",
+"mistress": "mistress",
+"mit": "mit",
+"mitzi": "mitzi",
+"mmblf": "mmblf",
+"mnh": "mnh",
+"mob": "mob",
+"mobil": "mobil",
+"modeled": "model",
+"modeling": "model",
+"modern": "modern",
+"mohammad": "mohammad",
+"moines": "moin",
+"mollusk": "mollusk",
+"mollusks": "mollusk",
+"monessen": "monessen",
+"monetary": "monetari",
+"monica": "monica",
+"monrovia": "monrovia",
+"montero": "montero",
+"monteverdi": "monteverdi",
+"moody": "moodi",
+"moonlighting": "moonlight",
+"moralizing": "moral",
+"mordechai": "mordechai",
+"morella": "morella",
+"moribund": "moribund",
+"morristown": "morristown",
+"moss": "moss",
+"mostow": "mostow",
+"mothers": "mother",
+"motor": "motor",
+"motoring": "motor",
+"mountlake": "mountlak",
+"movement": "movement",
+"mozart": "mozart",
+"msft": "msft",
+"mti": "mti",
+"muller": "muller",
+"multilayer": "multilay",
+"munch": "munch",
+"munich": "munich",
+"munin": "munin",
+"munitions": "munit",
+"murder": "murder",
+"murdered": "murder",
+"murphy": "murphi",
+"murray": "murray",
+"muscular": "muscular",
+"music": "music",
+"mysterious": "mysteri",
+"nabih": "nabih",
+"naive": "naiv",
+"named": "name",
+"nameplate": "namepl",
+"nanometrics": "nanometr",
+"narration": "narrat",
+"narrowed": "narrow",
+"narrowing": "narrow",
+"nat": "nat",
+"nationalist": "nationalist",
+"nature": "natur",
+"navy": "navi",
+"naïve": "naïv",
+"nbl": "nbl",
+"necessary": "necessari",
+"needed": "need",
+"needham": "needham",
+"needn": "needn",
+"negatively": "neg",
+"negev": "negev",
+"neglect": "neglect",
+"negotiation": "negoti",
+"netted": "net",
+"networks": "network",
+"neurosurgical": "neurosurg",
+"newest": "newest",
+"news": "news",
+"newsletter": "newslett",
+"newsstands": "newsstand",
+"niceties": "niceti",
+"niche": "nich",
+"nobel": "nobel",
+"nobodies": "nobodi",
+"nominating": "nomin",
+"nomura": "nomura",
+"nonperforming": "nonperform",
+"nonprofit": "nonprofit",
+"nonrecurring": "nonrecur",
+"nonunionized": "nonunion",
+"noon": "noon",
+"nordic": "nordic",
+"normal": "normal",
+"normally": "normal",
+"northeast": "northeast",
+"northrup": "northrup",
+"norway": "norway",
+"noses": "nose",
+"note": "note",
+"noted": "note",
+"noticed": "notic",
+"notoriously": "notori",
+"notre": "notr",
+"novelist": "novelist",
+"novices": "novic",
+"nrc": "nrc",
+"numerical": "numer",
+"nummi": "nummi",
+"nunn": "nunn",
+"nurtures": "nurtur",
+"nutty": "nutti",
+"nyt": "nyt",
+"nyta": "nyta",
+"object": "object",
+"objected": "object",
+"obligated": "oblig",
+"obligation": "oblig",
+"obscene": "obscen",
+"observer": "observ",
+"occasional": "occasion",
+"occasions": "occas",
+"occupancy": "occup",
+"occupation": "occup",
+"occurred": "occur",
+"occurs": "occur",
+"octavia": "octavia",
+"odds": "odd",
+"odor": "odor",
+"oecd": "oecd",
+"oechslin": "oechslin",
+"offender": "offend",
+"offered": "offer",
+"offers": "offer",
+"offshore": "offshor",
+"offspring": "offspr",
+"often": "often",
+"ohbayashi": "ohbayashi",
+"old": "old",
+"older": "older",
+"oldest": "oldest",
+"once": "onc",
+"ono": "ono",
+"onus": "onu",
+"oop": "oop",
+"opel": "opel",
+"open": "open",
+"operationally": "oper",
+"operations": "oper",
+"operator": "oper",
+"opinion": "opinion",
+"opossms": "opossm",
+"optimistic": "optimist",
+"orbiting": "orbit",
+"ordinary": "ordinari",
+"oresman": "oresman",
+"organizes": "organ",
+"origin": "origin",
+"orsini": "orsini",
+"oscar": "oscar",
+"oscher": "oscher",
+"oskar": "oskar",
+"oslo": "oslo",
+"ottawa": "ottawa",
+"ours": "our",
+"ousted": "oust",
+"outcome": "outcom",
+"outfitting": "outfit",
+"outing": "outing",
+"outings": "outing",
+"outline": "outlin",
+"outpacing": "outpac",
+"outperforming": "outperform",
+"outweighed": "outweigh",
+"ovens": "oven",
+"overabundance": "overabund",
+"overallotment": "overallot",
+"overcome": "overcom",
+"overcrowded": "overcrowd",
+"overextending": "overextend",
+"overhang": "overhang",
+"oversaw": "oversaw",
+"oversize": "overs",
+"overstate": "overst",
+"overwhelmed": "overwhelm",
+"overwhelmingly": "overwhelmingli",
+"owe": "owe",
+"owes": "owe",
+"own": "own",
+"oxygen": "oxygen",
+"paced": "pace",
+"packed": "pack",
+"pages": "page",
+"paid": "paid",
+"painted": "paint",
+"painters": "painter",
+"paintings": "paint",
+"pap": "pap",
+"paper": "paper",
+"parade": "parad",
+"paragraphs": "paragraph",
+"paralyzed": "paralyz",
+"paramount": "paramount",
+"paranoia": "paranoia",
+"pardon": "pardon",
+"parenting": "parent",
+"park": "park",
+"parking": "park",
+"parkway": "parkway",
+"parliament": "parliament",
+"parliamentary": "parliamentari",
+"parochial": "parochi",
+"parody": "parodi",
+"participating": "particip",
+"participation": "particip",
+"particularly": "particularli",
+"parties": "parti",
+"pasok": "pasok",
+"pass": "pass",
+"passage": "passag",
+"passenger": "passeng",
+"passion": "passion",
+"past": "past",
+"patch": "patch",
+"patents": "patent",
+"paulson": "paulson",
+"pave": "pave",
+"payable": "payabl",
+"paying": "pay",
+"pcar": "pcar",
+"peacetime": "peacetim",
+"peaking": "peak",
+"pearce": "pearc",
+"peat": "peat",
+"peek": "peek",
+"peelers": "peeler",
+"peer": "peer",
+"pellet": "pellet",
+"penalize": "penal",
+"penalty": "penalti",
+"penchant": "penchant",
+"penobscot": "penobscot",
+"pent": "pent",
+"peoples": "peopl",
+"perceived": "perceiv",
+"peres": "pere",
+"perfect": "perfect",
+"performances": "perform",
+"perron": "perron",
+"persistently": "persist",
+"perspective": "perspect",
+"pervading": "pervad",
+"pessimistic": "pessimist",
+"peter": "peter",
+"peterson": "peterson",
+"petrol": "petrol",
+"pfizer": "pfizer",
+"pha": "pha",
+"phased": "phase",
+"philipp": "philipp",
+"philips": "philip",
+"phones": "phone",
+"photographs": "photograph",
+"picks": "pick",
+"pierce": "pierc",
+"piercing": "pierc",
+"pills": "pill",
+"pinch": "pinch",
+"pine": "pine",
+"pioneered": "pioneer",
+"pioneers": "pioneer",
+"pipelines": "pipelin",
+"piping": "pipe",
+"pirrie": "pirri",
+"piscataway": "piscataway",
+"pitch": "pitch",
+"pizza": "pizza",
+"placed": "place",
+"plaintive": "plaintiv",
+"planning": "plan",
+"plastered": "plaster",
+"plausibly": "plausibl",
+"play": "play",
+"players": "player",
+"playful": "play",
+"playoffs": "playoff",
+"plays": "play",
+"plea": "plea",
+"plead": "plead",
+"please": "pleas",
+"pleased": "pleas",
+"plow": "plow",
+"ploy": "ploy",
+"plum": "plum",
+"plunder": "plunder",
+"pmco": "pmco",
+"pmn": "pmn",
+"poised": "pois",
+"poisonous": "poison",
+"politburo": "politburo",
+"pollard": "pollard",
+"polonsky": "polonski",
+"ponies": "poni",
+"pops": "pop",
+"populated": "popul",
+"pork": "pork",
+"portuguese": "portugues",
+"position": "posit",
+"positions": "posit",
+"possible": "possibl",
+"posted": "post",
+"posts": "post",
+"potentially": "potenti",
+"potty": "potti",
+"pr": "pr",
+"practitioners": "practition",
+"pratt": "pratt",
+"prd": "prd",
+"precipitating": "precipit",
+"precisely": "precis",
+"precision": "precis",
+"predated": "predat",
+"predication": "predic",
+"predictable": "predict",
+"preeminent": "preemin",
+"preferred": "prefer",
+"prejudice": "prejudic",
+"premiums": "premium",
+"preoccupied": "preoccupi",
+"preparation": "prepar",
+"preparing": "prepar",
+"prescribed": "prescrib",
+"presently": "present",
+"presided": "presid",
+"presides": "presid",
+"presplit": "presplit",
+"pressed": "press",
+"pressures": "pressur",
+"preston": "preston",
+"pretax": "pretax",
+"prevents": "prevent",
+"prices": "price",
+"primark": "primark",
+"prime": "prime",
+"printer": "printer",
+"prior": "prior",
+"priorities": "prioriti",
+"priscilla": "priscilla",
+"prisons": "prison",
+"private": "privat",
+"probate": "probat",
+"probes": "probe",
+"problems": "problem",
+"procedural": "procedur",
+"proceed": "proceed",
+"proceeding": "proceed",
+"processini": "processini",
+"processors": "processor",
+"proclaim": "proclaim",
+"proclaimed": "proclaim",
+"procurement": "procur",
+"prodding": "prod",
+"produce": "produc",
+"productions": "product",
+"productive": "product",
+"productivity": "product",
+"professing": "profess",
+"professorial": "professori",
+"profitability": "profit",
+"profusion": "profus",
+"projecting": "project",
+"promotes": "promot",
+"promotion": "promot",
+"pronounce": "pronounc",
+"pronouncing": "pronounc",
+"propel": "propel",
+"propelled": "propel",
+"proportioned": "proport",
+"proprietary": "proprietari",
+"prosecutor": "prosecutor",
+"prosecutors": "prosecutor",
+"protestant": "protest",
+"protracted": "protract",
+"proven": "proven",
+"providence": "provid",
+"provider": "provid",
+"provocative": "provoc",
+"provoking": "provok",
+"proxies": "proxi",
+"psychiatrist": "psychiatrist",
+"psychologically": "psycholog",
+"psychologist": "psychologist",
+"psychotic": "psychot",
+"publicist": "publicist",
+"puff": "puff",
+"pulley": "pulley",
+"pulpit": "pulpit",
+"pumps": "pump",
+"punitive": "punit",
+"punjab": "punjab",
+"punta": "punta",
+"purcell": "purcel",
+"purporting": "purport",
+"pursued": "pursu",
+"pursuit": "pursuit",
+"pzl": "pzl",
+"qualify": "qualifi",
+"quantify": "quantifi",
+"quantities": "quantiti",
+"quarterlies": "quarterli",
+"quasar": "quasar",
+"quest": "quest",
+"question": "question",
+"questioner": "question",
+"quick": "quick",
+"quicksands": "quicksand",
+"quiet": "quiet",
+"quit": "quit",
+"quotas": "quota",
+"rabushka": "rabushka",
+"racking": "rack",
+"radar": "radar",
+"radically": "radic",
+"radio": "radio",
+"raft": "raft",
+"raider": "raider",
+"railroads": "railroad",
+"rainier": "rainier",
+"rajavi": "rajavi",
+"rallies": "ralli",
+"ralph": "ralph",
+"ramshackle": "ramshackl",
+"rand": "rand",
+"rank": "rank",
+"rankings": "rank",
+"ransom": "ransom",
+"ranzino": "ranzino",
+"raphael": "raphael",
+"rapidly": "rapidli",
+"rapport": "rapport",
+"rash": "rash",
+"rate": "rate",
+"ratepayer": "ratepay",
+"rather": "rather",
+"ratio": "ratio",
+"rational": "ration",
+"ratios": "ratio",
+"ravages": "ravag",
+"ray": "ray",
+"raymond": "raymond",
+"rayner": "rayner",
+"razzmatazz": "razzmatazz",
+"reach": "reach",
+"react": "react",
+"reacted": "react",
+"reader": "reader",
+"reading": "read",
+"readonly": "readonli",
+"ready": "readi",
+"realists": "realist",
+"reallocation": "realloc",
+"really": "realli",
+"reasoning": "reason",
+"reasons": "reason",
+"rebounded": "rebound",
+"rebounding": "rebound",
+"recalculation": "recalcul",
+"recapture": "recaptur",
+"receipts": "receipt",
+"recess": "recess",
+"recipient": "recipi",
+"recipients": "recipi",
+"recognition": "recognit",
+"recognized": "recogn",
+"recognizing": "recogn",
+"recommends": "recommend",
+"reconcile": "reconcil",
+"recoup": "recoup",
+"recruited": "recruit",
+"redd": "redd",
+"redesigned": "redesign",
+"redirecting": "redirect",
+"redistributing": "redistribut",
+"redskin": "redskin",
+"reductions": "reduct",
+"redwood": "redwood",
+"refer": "refer",
+"refinances": "refin",
+"refinements": "refin",
+"refining": "refin",
+"refractory": "refractori",
+"refusing": "refus",
+"refute": "refut",
+"regains": "regain",
+"regime": "regim",
+"regions": "region",
+"regrets": "regret",
+"regulation": "regul",
+"reilly": "reilli",
+"reimburse": "reimburs",
+"reimpose": "reimpos",
+"reinstate": "reinstat",
+"reinsurance": "reinsur",
+"reinventing": "reinvent",
+"reis": "rei",
+"rekindled": "rekindl",
+"relates": "relat",
+"relational": "relat",
+"relaxation": "relax",
+"release": "releas",
+"relegated": "releg",
+"reliable": "reliabl",
+"relman": "relman",
+"remaining": "remain",
+"remark": "remark",
+"remedy": "remedi",
+"reminder": "remind",
+"remove": "remov",
+"removed": "remov",
+"rendition": "rendit",
+"renee": "rene",
+"reno": "reno",
+"renters": "renter",
+"reopening": "reopen",
+"repairs": "repair",
+"repented": "repent",
+"repertoire": "repertoir",
+"replacement": "replac",
+"replow": "replow",
+"reportedly": "reportedli",
+"representation": "represent",
+"republic": "republ",
+"repulsed": "repuls",
+"reputation": "reput",
+"request": "request",
+"requests": "request",
+"rereading": "reread",
+"rescind": "rescind",
+"reseach": "reseach",
+"resembles": "resembl",
+"resentful": "resent",
+"resentment": "resent",
+"residential": "residenti",
+"resigning": "resign",
+"resort": "resort",
+"resorting": "resort",
+"responds": "respond",
+"rest": "rest",
+"restaurant": "restaur",
+"restaurants": "restaur",
+"ret": "ret",
+"retirement": "retir",
+"retorts": "retort",
+"retrospective": "retrospect",
+"returned": "return",
+"rev": "rev",
+"revelations": "revel",
+"reverse": "revers",
+"revise": "revis",
+"revision": "revis",
+"revisions": "revis",
+"revisit": "revisit",
+"revival": "reviv",
+"revive": "reviv",
+"revolted": "revolt",
+"rhodes": "rhode",
+"rhythm": "rhythm",
+"rial": "rial",
+"rican": "rican",
+"richards": "richard",
+"richer": "richer",
+"rico": "rico",
+"riddles": "riddl",
+"ride": "ride",
+"ridge": "ridg",
+"ries": "rie",
+"rifkin": "rifkin",
+"rifles": "rifl",
+"rio": "rio",
+"rivalry": "rivalri",
+"river": "river",
+"rob": "rob",
+"robertson": "robertson",
+"roche": "roch",
+"rock": "rock",
+"rockwell": "rockwel",
+"rodents": "rodent",
+"roebuck": "roebuck",
+"rogaine": "rogain",
+"rogue": "rogu",
+"roland": "roland",
+"roles": "role",
+"rolf": "rolf",
+"roll": "roll",
+"rolled": "roll",
+"rolling": "roll",
+"romualdez": "romualdez",
+"ronk": "ronk",
+"room": "room",
+"roscoe": "rosco",
+"rosenthal": "rosenth",
+"roses": "rose",
+"rothman": "rothman",
+"rousseau": "rousseau",
+"roux": "roux",
+"rowdiness": "rowdi",
+"rub": "rub",
+"rubicam": "rubicam",
+"rubin": "rubin",
+"rudolfo": "rudolfo",
+"rugged": "rug",
+"rumford": "rumford",
+"runners": "runner",
+"running": "run",
+"runs": "run",
+"runup": "runup",
+"rust": "rust",
+"rut": "rut",
+"sachem": "sachem",
+"sacrificed": "sacrif",
+"sacrosanct": "sacrosanct",
+"sad": "sad",
+"saddle": "saddl",
+"sadly": "sadli",
+"safeway": "safeway",
+"sahara": "sahara",
+"sai": "sai",
+"saia": "saia",
+"sailboat": "sailboat",
+"sailer": "sailer",
+"sailors": "sailor",
+"saint": "saint",
+"salespeople": "salespeopl",
+"salinas": "salina",
+"sallie": "salli",
+"salomon": "salomon",
+"salovaara": "salovaara",
+"salvaging": "salvag",
+"salvo": "salvo",
+"samples": "sampl",
+"san": "san",
+"sandra": "sandra",
+"sara": "sara",
+"saudi": "saudi",
+"savannah": "savannah",
+"savvy": "savvi",
+"sayao": "sayao",
+"sayer": "sayer",
+"scarce": "scarc",
+"scenarios": "scenario",
+"scenes": "scene",
+"schlesinger": "schlesing",
+"schneider": "schneider",
+"scholarships": "scholarship",
+"school": "school",
+"schrader": "schrader",
+"schumer": "schumer",
+"sciences": "scienc",
+"scorns": "scorn",
+"scotch": "scotch",
+"scotland": "scotland",
+"scott": "scott",
+"scouting": "scout",
+"scrap": "scrap",
+"screaming": "scream",
+"scrutinize": "scrutin",
+"scullin": "scullin",
+"sculptures": "sculptur",
+"seag": "seag",
+"sealed": "seal",
+"search": "search",
+"season": "season",
+"secretary": "secretari",
+"secretly": "secretli",
+"secure": "secur",
+"security": "secur",
+"seductive": "seduct",
+"seeds": "seed",
+"seemala": "seemala",
+"sees": "see",
+"seesaws": "seesaw",
+"segments": "segment",
+"seizing": "seiz",
+"seizures": "seizur",
+"selecting": "select",
+"selections": "select",
+"sellers": "seller",
+"semantics": "semant",
+"semester": "semest",
+"semiannual": "semiannu",
+"semiconductors": "semiconductor",
+"senate": "senat",
+"senator": "senat",
+"seneca": "seneca",
+"seniority": "senior",
+"sensibility": "sensibl",
+"sensibly": "sensibl",
+"sensitivity": "sensit",
+"sensors": "sensor",
+"sentenced": "sentenc",
+"separate": "separ",
+"separated": "separ",
+"sequestered": "sequest",
+"sergeant": "sergeant",
+"servicing": "servic",
+"sesit": "sesit",
+"set": "set",
+"sex": "sex",
+"shadow": "shadow",
+"shadowy": "shadowi",
+"shaib": "shaib",
+"shaky": "shaki",
+"shallow": "shallow",
+"shamberg": "shamberg",
+"shambles": "shambl",
+"shamrock": "shamrock",
+"shapiro": "shapiro",
+"shareholders": "sharehold",
+"sharky": "sharki",
+"sharp": "sharp",
+"shattuck": "shattuck",
+"shaw": "shaw",
+"shepherd": "shepherd",
+"sherman": "sherman",
+"shields": "shield",
+"shine": "shine",
+"shoe": "shoe",
+"shoeshine": "shoeshin",
+"shoppes": "shopp",
+"shortchange": "shortchang",
+"shortening": "shorten",
+"shorter": "shorter",
+"shortly": "shortli",
+"shot": "shot",
+"shoulder": "shoulder",
+"shoving": "shove",
+"show": "show",
+"showering": "shower",
+"shown": "shown",
+"shulman": "shulman",
+"shy": "shi",
+"sias": "sia",
+"side": "side",
+"sign": "sign",
+"signature": "signatur",
+"silenced": "silenc",
+"silent": "silent",
+"silver": "silver",
+"simi": "simi",
+"simple": "simpl",
+"simplifying": "simplifi",
+"sinai": "sinai",
+"sincerely": "sincer",
+"sing": "sing",
+"sings": "sing",
+"sitcoms": "sitcom",
+"sites": "site",
+"situations": "situat",
+"six": "six",
+"size": "size",
+"sizeable": "sizeabl",
+"sized": "size",
+"sketch": "sketch",
+"skies": "sky",
+"skiing": "ski",
+"skill": "skill",
+"skilled": "skill",
+"skirt": "skirt",
+"sky": "sky",
+"slapping": "slap",
+"slashed": "slash",
+"sleep": "sleep",
+"slickers": "slicker",
+"slid": "slid",
+"slim": "slim",
+"slopes": "slope",
+"slots": "slot",
+"slr": "slr",
+"smallest": "smallest",
+"smart": "smart",
+"smashing": "smash",
+"smells": "smell",
+"smiling": "smile",
+"smooth": "smooth",
+"smoothly": "smoothli",
+"smuggled": "smuggl",
+"smuggling": "smuggl",
+"smuin": "smuin",
+"snarl": "snarl",
+"sneak": "sneak",
+"snowstorm": "snowstorm",
+"soars": "soar",
+"social": "social",
+"socially": "social",
+"soldier": "soldier",
+"solicitations": "solicit",
+"soliciting": "solicit",
+"solution": "solut",
+"sometimes": "sometim",
+"somoza": "somoza",
+"sonja": "sonja",
+"soonest": "soonest",
+"sorbonne": "sorbonn",
+"sorely": "sore",
+"sort": "sort",
+"souring": "sour",
+"south": "south",
+"souvenir": "souvenir",
+"spanish": "spanish",
+"sparingly": "sparingli",
+"sparse": "spars",
+"specialty": "specialti",
+"specific": "specif",
+"specify": "specifi",
+"spectrum": "spectrum",
+"speculative": "specul",
+"spend": "spend",
+"sphere": "sphere",
+"spied": "spi",
+"spinach": "spinach",
+"spinoffs": "spinoff",
+"spokane": "spokan",
+"spotlight": "spotlight",
+"sprinkel": "sprinkel",
+"spruce": "spruce",
+"sprung": "sprung",
+"spurgeon": "spurgeon",
+"spying": "spi",
+"sqn": "sqn",
+"squander": "squander",
+"squeeze": "squeez",
+"sreg": "sreg",
+"srv": "srv",
+"ssax": "ssax",
+"ssc": "ssc",
+"stablilizers": "stablil",
+"staffers": "staffer",
+"staked": "stake",
+"stalking": "stalk",
+"stallion": "stallion",
+"stands": "stand",
+"stanford": "stanford",
+"stanger": "stanger",
+"staples": "stapl",
+"starting": "start",
+"state": "state",
+"statue": "statu",
+"steady": "steadi",
+"steal": "steal",
+"steamed": "steam",
+"steel": "steel",
+"steeley": "steeley",
+"steelworkers": "steelwork",
+"stepped": "step",
+"stereo": "stereo",
+"stiffer": "stiffer",
+"stimulants": "stimul",
+"stimulates": "stimul",
+"stockholm": "stockholm",
+"stockyards": "stockyard",
+"stoga": "stoga",
+"stoic": "stoic",
+"stoltenberg": "stoltenberg",
+"stomp": "stomp",
+"stood": "stood",
+"stop": "stop",
+"storming": "storm",
+"strange": "strang",
+"straße": "straße",
+"streptokinase": "streptokinas",
+"stretch": "stretch",
+"stricken": "stricken",
+"stride": "stride",
+"strident": "strident",
+"strikingly": "strikingli",
+"string": "string",
+"stringfellow": "stringfellow",
+"stripes": "stripe",
+"structured": "structur",
+"structuring": "structur",
+"studio": "studio",
+"studiously": "studious",
+"stuff": "stuff",
+"stunned": "stun",
+"stupefaction": "stupefact",
+"subatomic": "subatom",
+"subcontractors": "subcontractor",
+"subdued": "subdu",
+"subjecting": "subject",
+"subpeona": "subpeona",
+"subpoenaed": "subpoena",
+"subpoenas": "subpoena",
+"subscribers": "subscrib",
+"subscription": "subscript",
+"subsequent": "subsequ",
+"substantial": "substanti",
+"substituting": "substitut",
+"substitution": "substitut",
+"subtle": "subtl",
+"suburbs": "suburb",
+"subways": "subway",
+"succeed": "succeed",
+"suddenly": "suddenli",
+"sue": "sue",
+"suffered": "suffer",
+"suites": "suit",
+"sum": "sum",
+"sunglasses": "sunglass",
+"sunnyvale": "sunnyval",
+"sunworld": "sunworld",
+"superior": "superior",
+"superpower": "superpow",
+"superstation": "superst",
+"superstitious": "superstiti",
+"supervise": "supervis",
+"supplements": "supplement",
+"surely": "sure",
+"surfaces": "surfac",
+"surgery": "surgeri",
+"surging": "surg",
+"survival": "surviv",
+"suspend": "suspend",
+"suspended": "suspend",
+"sustainable": "sustain",
+"suter": "suter",
+"svb": "svb",
+"swaggering": "swagger",
+"swaps": "swap",
+"swarthy": "swarthi",
+"swearingen": "swearingen",
+"sweaty": "sweati",
+"sweden": "sweden",
+"sweeping": "sweep",
+"sweetly": "sweetli",
+"sweetner": "sweetner",
+"swell": "swell",
+"swiss": "swiss",
+"swissair": "swissair",
+"switched": "switch",
+"switzerland": "switzerland",
+"swofford": "swofford",
+"sylvester": "sylvest",
+"syracuse": "syracus",
+"syrians": "syrian",
+"systemhouse": "systemhous",
+"syzygy": "syzygi",
+"tabak": "tabak",
+"taft": "taft",
+"tagged": "tag",
+"taiwan": "taiwan",
+"takes": "take",
+"talbots": "talbot",
+"talented": "talent",
+"tales": "tale",
+"talkers": "talker",
+"talks": "talk",
+"talmud": "talmud",
+"tampering": "tamper",
+"tananbaum": "tananbaum",
+"targeting": "target",
+"tariff": "tariff",
+"task": "task",
+"taste": "tast",
+"tasted": "tast",
+"tate": "tate",
+"tavris": "tavri",
+"taxes": "tax",
+"taxi": "taxi",
+"taxpayers": "taxpay",
+"tbs": "tb",
+"tcr": "tcr",
+"technician": "technician",
+"technicians": "technician",
+"technicon": "technicon",
+"teeth": "teeth",
+"tefra": "tefra",
+"telectronics": "telectron",
+"telex": "telex",
+"telq": "telq",
+"temper": "temper",
+"tend": "tend",
+"tenderness": "tender",
+"terribly": "terribl",
+"territories": "territori",
+"testifies": "testifi",
+"textiles": "textil",
+"them": "them",
+"theology": "theolog",
+"theoretically": "theoret",
+"therapies": "therapi",
+"therefore": "therefor",
+"thermal": "thermal",
+"thin": "thin",
+"thompson": "thompson",
+"thorny": "thorni",
+"thou": "thou",
+"though": "though",
+"thoughout": "thoughout",
+"thought": "thought",
+"thousands": "thousand",
+"threat": "threat",
+"threatens": "threaten",
+"thrifts": "thrift",
+"through": "through",
+"throw": "throw",
+"throwing": "throw",
+"thrown": "thrown",
+"thunberg": "thunberg",
+"tick": "tick",
+"ticking": "tick",
+"tie": "tie",
+"tied": "tie",
+"ties": "tie",
+"tight": "tight",
+"tighten": "tighten",
+"tilt": "tilt",
+"timid": "timid",
+"tinged": "ting",
+"tinker": "tinker",
+"tips": "tip",
+"tirelessly": "tirelessli",
+"tiring": "tire",
+"tissue": "tissu",
+"title": "titl",
+"toddlers": "toddler",
+"tomatoes": "tomato",
+"tones": "tone",
+"tonic": "tonic",
+"top": "top",
+"topic": "topic",
+"tornto": "tornto",
+"torrance": "torranc",
+"tort": "tort",
+"torto": "torto",
+"tortuous": "tortuou",
+"tourist": "tourist",
+"tourists": "tourist",
+"toussie": "toussi",
+"toward": "toward",
+"towels": "towel",
+"towing": "tow",
+"toxic": "toxic",
+"toxicity": "toxic",
+"toy": "toy",
+"toyco": "toyco",
+"toyed": "toy",
+"toys": "toy",
+"tpa": "tpa",
+"trace": "trace",
+"traders": "trader",
+"tradition": "tradit",
+"traffic": "traffic",
+"trager": "trager",
+"trail": "trail",
+"train": "train",
+"transaction": "transact",
+"transamerica": "transamerica",
+"transcend": "transcend",
+"transcribed": "transcrib",
+"transferable": "transfer",
+"transformers": "transform",
+"translate": "translat",
+"translation": "translat",
+"transmissions": "transmiss",
+"transmitted": "transmit",
+"transporation": "transpor",
+"transportable": "transport",
+"transtechnology": "transtechnolog",
+"traumas": "trauma",
+"tre": "tre",
+"treasuries": "treasuri",
+"treasurys": "treasuri",
+"treated": "treat",
+"treating": "treat",
+"treaty": "treati",
+"tree": "tree",
+"tremendously": "tremend",
+"trend": "trend",
+"trendless": "trendless",
+"trends": "trend",
+"triboro": "triboro",
+"tricks": "trick",
+"tricone": "tricon",
+"tried": "tri",
+"triggering": "trigger",
+"trilling": "trill",
+"trillions": "trillion",
+"triplicate": "triplic",
+"trips": "trip",
+"trish": "trish",
+"trivial": "trivial",
+"tro": "tro",
+"tronic": "tronic",
+"troubled": "troubl",
+"trucking": "truck",
+"trudeau": "trudeau",
+"truitt": "truitt",
+"trust": "trust",
+"trustee": "truste",
+"trusts": "trust",
+"truth": "truth",
+"try": "tri",
+"tsuei": "tsuei",
+"tune": "tune",
+"turbine": "turbin",
+"turning": "turn",
+"tv": "tv",
+"tvx": "tvx",
+"tweedledum": "tweedledum",
+"tx": "tx",
+"tyce": "tyce",
+"tying": "tie",
+"uacia": "uacia",
+"uep": "uep",
+"ultimate": "ultim",
+"unannounced": "unannounc",
+"unassailable": "unassail",
+"uncle": "uncl",
+"uncollectable": "uncollect",
+"unconditional": "uncondit",
+"uncovered": "uncov",
+"uncriticized": "uncritic",
+"underbilling": "underbil",
+"underestimates": "underestim",
+"undersecretary": "undersecretari",
+"understandable": "understand",
+"understate": "underst",
+"understood": "understood",
+"underwear": "underwear",
+"underwrote": "underwrot",
+"undisclosed": "undisclos",
+"undoing": "undo",
+"uneasiness": "uneasi",
+"unfathomable": "unfathom",
+"unfortunately": "unfortun",
+"unfulfilled": "unfulfil",
+"unhappiness": "unhappi",
+"unhealthy": "unhealthi",
+"uniform": "uniform",
+"unions": "union",
+"units": "unit",
+"unix": "unix",
+"unjustified": "unjustifi",
+"unleaded": "unlead",
+"unloaded": "unload",
+"unmanageable": "unmanag",
+"unnamed": "unnam",
+"unpaid": "unpaid",
+"unplaced": "unplac",
+"unprotected": "unprotect",
+"unrated": "unrat",
+"unreasonable": "unreason",
+"unreleased": "unreleas",
+"unrequited": "unrequit",
+"unsecured": "unsecur",
+"untypical": "untyp",
+"unwieldy": "unwieldi",
+"unwilling": "unwil",
+"upgrade": "upgrad",
+"upgradings": "upgrad",
+"upham": "upham",
+"upkeep": "upkeep",
+"upon": "upon",
+"upsetting": "upset",
+"us": "us",
+"usa": "usa",
+"usage": "usag",
+"use": "use",
+"used": "use",
+"usher": "usher",
+"usual": "usual",
+"utp": "utp",
+"v": "v",
+"vacationers": "vacation",
+"vacations": "vacat",
+"vacillation": "vacil",
+"vaginal": "vagin",
+"vague": "vagu",
+"valency": "valenc",
+"valentine": "valentin",
+"valve": "valv",
+"vanity": "vaniti",
+"variant": "variant",
+"variations": "variat",
+"various": "variou",
+"vaunted": "vaunt",
+"vaux": "vaux",
+"veer": "veer",
+"vehemently": "vehement",
+"ventilation": "ventil",
+"venues": "venu",
+"vernon": "vernon",
+"viability": "viabil",
+"vic": "vic",
+"victim": "victim",
+"victims": "victim",
+"videos": "video",
+"vienna": "vienna",
+"vietnamization": "vietnam",
+"viewers": "viewer",
+"viewpoint": "viewpoint",
+"vilely": "vile",
+"vin": "vin",
+"vindicated": "vindic",
+"vindication": "vindic",
+"violations": "violat",
+"violators": "violat",
+"violent": "violent",
+"virtually": "virtual",
+"virtues": "virtu",
+"vision": "vision",
+"visions": "vision",
+"visits": "visit",
+"vital": "vital",
+"vittorio": "vittorio",
+"vladimir": "vladimir",
+"volcker": "volcker",
+"volkswagen": "volkswagen",
+"von": "von",
+"voted": "vote",
+"voting": "vote",
+"vulnerability": "vulner",
+"wab": "wab",
+"wachtell": "wachtel",
+"waddell": "waddel",
+"wade": "wade",
+"waging": "wage",
+"waited": "wait",
+"waiting": "wait",
+"wald": "wald",
+"walker": "walker",
+"wallach": "wallach",
+"wallboard": "wallboard",
+"waller": "waller",
+"wallop": "wallop",
+"walt": "walt",
+"wanb": "wanb",
+"wander": "wander",
+"want": "want",
+"war": "war",
+"warburg": "warburg",
+"warehouse": "warehous",
+"warehoused": "wareh",
+"warn": "warn",
+"warner": "warner",
+"warning": "warn",
+"warrant": "warrant",
+"warranted": "warrant",
+"warrick": "warrick",
+"washboard": "washboard",
+"washing": "wash",
+"wasn": "wasn",
+"watch": "watch",
+"watchfully": "watch",
+"watching": "watch",
+"waterflood": "waterflood",
+"waxing": "wax",
+"wci": "wci",
+"weakening": "weaken",
+"weapon": "weapon",
+"weatherly": "weatherli",
+"weathers": "weather",
+"wed": "wed",
+"weeded": "weed",
+"weekday": "weekday",
+"weeks": "week",
+"weight": "weight",
+"weights": "weight",
+"wein": "wein",
+"weinberger": "weinberg",
+"welch": "welch",
+"welex": "welex",
+"wen": "wen",
+"wertheim": "wertheim",
+"west": "west",
+"westburne": "westburn",
+"westchester": "westchest",
+"wfc": "wfc",
+"wheeling": "wheel",
+"whenever": "whenev",
+"whiner": "whiner",
+"whinney": "whinney",
+"whirl": "whirl",
+"whirlpool": "whirlpool",
+"whiskey": "whiskey",
+"whitman": "whitman",
+"whoever": "whoever",
+"wholeheartedly": "wholeheartedli",
+"wholesale": "wholesal",
+"whom": "whom",
+"whose": "whose",
+"widened": "widen",
+"wider": "wider",
+"wielded": "wield",
+"wild": "wild",
+"wilkis": "wilki",
+"will": "will",
+"wilmington": "wilmington",
+"window": "window",
+"winger": "winger",
+"winners": "winner",
+"witches": "witch",
+"withhold": "withhold",
+"within": "within",
+"witter": "witter",
+"wojciech": "wojciech",
+"wonderful": "wonder",
+"wood": "wood",
+"woodhead": "woodhead",
+"woodside": "woodsid",
+"woody": "woodi",
+"worker": "worker",
+"workstation": "workstat",
+"workstations": "workstat",
+"worldly": "worldli",
+"worn": "worn",
+"worried": "worri",
+"worrying": "worri",
+"worse": "wors",
+"worthy": "worthi",
+"would": "would",
+"wound": "wound",
+"wounds": "wound",
+"wpob": "wpob",
+"wreck": "wreck",
+"wright": "wright",
+"wrigley": "wrigley",
+"writes": "write",
+"wrong": "wrong",
+"wyden": "wyden",
+"x": "x",
+"xanax": "xanax",
+"y": "y",
+"yamaichi": "yamaichi",
+"year": "year",
+"yelling": "yell",
+"yellow": "yellow",
+"yen": "yen",
+"yes": "ye",
+"yew": "yew",
+"youngsters": "youngster",
+"yuppie": "yuppi",
+"yutaka": "yutaka",
+"zee": "zee",
+"zehli": "zehli",
+"zweig": "zweig",
+"über": "über",
+"россия": "россия",
+"東京": "東京"
+}
+}

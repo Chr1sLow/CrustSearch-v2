@@ -1,0 +1,26 @@
+.field {
+  display: block;
+  width: 100%;
+  min-height: 3rem;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background: var(--color-background);
+  color: var(--color-text);
+  font-size: 1.25rem;
+  line-height: 1.5;
+  transition:
+    border-color 0.15s ease-in-out,
+    box-shadow 0.15s ease-in-out;
+
+  &::placeholder {
+    color: var(--color-text-muted);
+    opacity: 1;
+  }
+
+  &:focus {
+    border-color: var(--color-border-focus);
+    outline: 3px solid var(--color-focus);
+    box-shadow: 0 0 0 0.25rem var(--color-focus-glow);
+  }
+}

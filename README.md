@@ -2,7 +2,7 @@
 
 ## About the project
 
-Crust Search is a search engine that lets users browse the web in a clean and uncluttered way. A crawler builds a local index of web pages and images, and a web app searches it. The crawler indexes up to 10,000 pages per run by default, and the limit can be raised.
+Crust Search is a search engine that lets users browse the web in a clean and uncluttered way. A Python crawler builds a local index of web pages and images, and a React website with a Node API searches it. The crawler indexes up to 10,000 pages per run by default, and the limit can be raised.
 
 ## Features
 
@@ -21,11 +21,13 @@ git clone https://github.com/Chr1sLow/CrustSearch-v2
 cd CrustSearch-v2
 ```
 
-2. Install the necessary Python dependencies
+2. Install the necessary Python dependencies for the crawler
 
 ```bash
 pip install -r requirements.txt
 ```
+
+3. For the website, install [Docker](https://www.docker.com/), or [Node.js](https://nodejs.org/) 22.22 or newer
 
 ## Usage
 
@@ -39,16 +41,40 @@ python main.py
 
 This crawls the web and saves the results to `search.db`. It can take hours at the default limit, so lower `MAX_URLS` in `main.py` (for example, to 50) for a first try. Let it finish, because pages are ranked at the end. Running it again continues from the pages it has not visited yet.
 
-2. Run website locally
+2. Run website locally with Docker
 
 ```sh
-flask --app server/search_api run
+docker compose up
+```
+
+Or without Docker:
+
+```sh
+npm install
+npm run dev
 ```
 
 3. Navigate to webpage
 
 ```sh
-http://127.0.0.1:5000/
+http://localhost:5173/
+```
+
+## Development
+
+| Folder | What it is |
+|---|---|
+| `main.py`, `indexing/`, `ranking/` | The crawler (Python). It writes `search.db`. |
+| `server/` | The API (Node, Fastify, TypeScript). It reads `search.db`. |
+| `client/` | The website (React, Vite, TypeScript, SCSS). Colors and spacing are in `client/src/styles/tokens.scss`. |
+| `shared/` | The types that the API and the website both use |
+
+Run the checks from the main project folder:
+
+```sh
+npm test
+npm run typecheck
+npm run build
 ```
 
 ## Contributing

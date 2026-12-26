@@ -1,0 +1,26 @@
+// The gaps between columns come from padding, and the row is wider by the same amount.
+$gutter: 0.75rem;
+
+.top {
+  display: flex;
+  margin: var(--space-5) (-$gutter) 0;
+}
+
+.logo {
+  flex: 0 0 calc(100% / 6);
+  width: calc(100% / 6);
+  padding: var(--space-1) $gutter 0;
+}
+
+.search {
+  flex: 0 0 50%;
+  min-width: 0;
+  padding: 0 $gutter;
+}
+
+.divider {
+  margin: 10px;
+  border: 0;
+  border-top: 1px solid;
+  opacity: 0.25;
+}

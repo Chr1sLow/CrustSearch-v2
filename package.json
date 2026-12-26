@@ -1,0 +1,23 @@
+{
+  "name": "crust-search",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.22"
+  },
+  "workspaces": [
+    "shared",
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c magenta,cyan \"npm run dev -w server\" \"npm run dev -w client\"",
+    "test": "concurrently -g -n api,web \"npm test -w server\" \"npm test -w client\"",
+    "typecheck": "concurrently -g -n api,web \"npm run typecheck -w server\" \"npm run typecheck -w client\"",
+    "build": "npm run build -w client"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0",
+    "typescript": "^7.1.2"
+  }
+}

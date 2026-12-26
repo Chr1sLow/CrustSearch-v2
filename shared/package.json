@@ -1,0 +1,6 @@
+{
+  "name": "@crust/shared",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/types.ts" }
+}

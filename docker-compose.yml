@@ -1,0 +1,84 @@
+# One command runs the website:   docker compose up
+# Then open http://localhost:5173.  Stop with Ctrl+C, or `docker compose down` if started with -d.
+#
+# The crawler is not part of this. Run `python main.py` first to create search.db.
+
+name: crust-search
+
+# Shared settings. The containers run the stock Node image with this folder mounted, so code
+# edits reload live and there is no custom image to build.
+x-node: &node
+  image: node:22-alpine
+  working_dir: /app
+  environment: &node-env
+    PATH: /app/node_modules/.bin:/usr/local/bin:/usr/bin:/bin
+  volumes:
+    # Also gives the API access to search.db, which main.py writes to this folder.
+    - .:/app
+    # Linux packages live in Docker volumes, separate from the node_modules on your computer.
+    - node-modules:/app/node_modules
+    - server-node-modules:/app/server/node_modules
+    - client-node-modules:/app/client/node_modules
+
+services:
+  # Installs npm packages, but only when package-lock.json has changed since the last install.
+  deps:
+    <<: *node
+    command:
+      - sh
+      - -c
+      - |
+        hash=$$(sha1sum package-lock.json | cut -d' ' -f1)
+        if [ "$$(cat node_modules/.lock-hash 2>/dev/null)" = "$$hash" ]; then
+          echo "Packages are up to date."
+        else
+          # Remove the marker first: docker/supervise.sh stops the server and client until it's back.
+          rm -f node_modules/.lock-hash
+          npm ci --no-audit --no-fund && echo "$$hash" > node_modules/.lock-hash
+        fi
+
+  server:
+    <<: *node
+    restart: unless-stopped
+    working_dir: /app/server
+    command: sh /app/docker/supervise.sh tsx watch src/index.ts
+    environment:
+      <<: *node-env
+      # Only reachable from the client container, because the port is not published.
+      HOST: 0.0.0.0
+      PORT: 3001
+      # File-change events do not cross from Windows into containers, so the watcher polls.
+      CHOKIDAR_USEPOLLING: "true"
+    depends_on:
+      deps:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:3001/api/health >/dev/null || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 20s
+
+  client:
+    <<: *node
+    restart: unless-stopped
+    working_dir: /app/client
+    command: sh /app/docker/supervise.sh vite
+    environment:
+      <<: *node-env
+      VITE_HOST: 0.0.0.0
+      API_PROXY_TARGET: http://server:3001
+      VITE_POLL: "true"
+    ports:
+      # The website, on this computer only.
+      - "127.0.0.1:5173:5173"
+    depends_on:
+      deps:
+        condition: service_completed_successfully
+      server:
+        condition: service_healthy
+
+volumes:
+  node-modules:
+  server-node-modules:
+  client-node-modules:

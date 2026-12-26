@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project status
 
-Crust Search is a small Google-style search engine: a crawler builds a SQLite index, and a web app searches it. This repo (v2) starts from a copy of v1. The crawler, ranking and search queries have been fixed and improved; the next goal is to **replace the Flask/Jinja/vanilla-JS UI with React**. No React code or Node tooling exists yet.
+Crust Search is a small Google-style search engine: a Python crawler builds a SQLite index, and a React website searches it through a Node API. The website was migrated from Flask/Jinja/Bootstrap and deliberately still looks the same. The owner plans to **redesign the UI** next.
 
 ## Commands
 
@@ -12,30 +12,40 @@ Run everything from the repo root.
 
 ```bash
 pip install -r requirements.txt
-python main.py                      # crawl, index and rank into search.db
-flask --app server/search_api run   # http://127.0.0.1:5000
+python main.py          # crawl, index and rank into search.db
+
+docker compose up       # website on http://localhost:5173, API behind it
+npm install             # or without Docker (Node 22.22+):
+npm run dev
+
+npm test                # Vitest, server and client
+npm run typecheck
+npm run build           # production build of the client into client/dist
+npx vitest run src/routes/search.test.ts   # one test file, from inside server/ or client/
 ```
 
-- `main.py` writes `search.db` to the current directory, but the web app always reads it from the repo root (`DB_PATH` in `server/searching.py`). Running the crawler from elsewhere creates a database the app never sees.
-- `search.db` is not in the repo. Until `main.py` has created it, `/search`, `/images` and `/lucky` return 500 (`no such table`).
+- `main.py` writes `search.db` to the current directory, but the API always reads it from the repo root (or from `SEARCH_DB`). Running the crawler from elsewhere creates a database the website never sees.
+- `search.db` is not in the repo. Until `main.py` has created it, the API answers 503 with a message that the website shows.
 - `main.py` crawls the live web, up to `MAX_URLS = 10000` pages with 20 threads (both set in `spider_bot`). Lower `MAX_URLS` for development. Later runs resume from rows with `crawled = 0`.
 - Ranking runs only after the crawl ends, so an interrupted crawl leaves new pages without scores. For long crawls, run several smaller batches.
 - NLTK data (`punkt_tab`, `stopwords`) downloads automatically on first use.
-- There are no tests, linter or build step.
+- `.npmrc` turns off npm install scripts, because `better-sqlite3` would otherwise try to compile and fail. A new package that needs an install script will not work until that is handled.
+- The Python code has no tests, and there is no linter.
 
 ## Architecture
 
 There are two separate programs that share only `search.db`:
 
-1. **Offline pipeline** (`main.py`, `indexing/`, `ranking/`): `spider_bot` runs the `crawl` workers, then `ranking` (PageRank), `tf_idf` and `combine_scores`, in that order.
-2. **Web app** (`server/`): `search_api.py` has the routes and `searching.py` has the queries. It only reads the database.
+1. **Offline pipeline** (Python: `main.py`, `indexing/`, `ranking/`): `spider_bot` runs the `crawl` workers, then `ranking` (PageRank), `tf_idf` and `combine_scores`, in that order.
+2. **Website** (TypeScript, npm workspaces): `client/` (React, Vite, React Router, TanStack Query, SCSS Modules) calls `server/` (Fastify, better-sqlite3), and both use the response types in `shared/`. The API only reads the database. In development, Vite serves the client and proxies `/api` to the server on port 3001. There is no production server setup yet.
 
-The schema is defined only in `main.py`'s `db_connect()`. `ranking/pagerank.py` and `server/searching.py` have their own `db_connect()` that do not create tables.
+The schema is defined only in `main.py`'s `db_connect()`. `ranking/pagerank.py` has its own `db_connect()` that does not create tables, and `server/test/searchDatabase.ts` repeats the tables the API reads, for tests.
 
 Things that are not obvious from a single file:
 
 - **Result order:** a page matches if it contains *any* query word. Results sort by number of distinct query words matched, then the sum of their TF-IDF scores (`INVERTED_INDEX.score`), then PageRank (`RANKS.rank`). `combine_scores` still fills `URLs.final_rank`, but nothing reads it.
-- **Text processing is duplicated and must stay in sync.** `indexing/indexer.py` and `server/searching.py` each lowercase, tokenize, drop non-alphabetic tokens and stopwords, and Porter-stem. If they differ, queries stop matching the index.
+- **Text processing is duplicated and must stay in sync.** `indexing/indexer.py` and `server/src/text/searchWords.ts` each lowercase, tokenize, drop non-alphabetic tokens and stopwords, and Porter-stem. If they differ, queries stop matching the index.
+- **The TypeScript side is a port of NLTK's own tokenizer and stemmer.** NLTK differs from the published Porter algorithm ("news" stays "news", "play" stays "play"), so do not swap in an npm stemmer. The tests compare it with NLTK's real output in `server/test/fixtures/nltk.json`. After changing the nltk version, run `python server/test/fixtures/generate_nltk.py` and then the tests.
 - **Image search skips the index.** It is a `LIKE` on `IMAGES.context`, the paragraph preceding the image.
 - `IMAGES.source_url` holds the page URL as text, although it is declared as an integer foreign key to `URLs(id)`.
 - `URLs.word_count` is the number of *distinct* stems, not total words.
@@ -49,27 +59,31 @@ Things that are not obvious from a single file:
 - `download_nltk()` must run before the thread pool starts. NLTK's lazy corpus loader is not thread-safe, and loading it from several workers loses pages.
 - The thread pool's futures are never checked, so an exception that escapes `crawl` kills that worker silently.
 
-### HTTP interface
+### API
 
-The same URL returns HTML for GET and JSON for POST (status 201). Rows are positional arrays, not objects.
+All routes are GET, and errors are `{error}` with a message that can be shown to the user. Types are in `shared/src/types.ts`.
 
-| Route | JSON (POST) request | Response |
-|---|---|---|
-| `/search` | `?search=&page=` in the query string | `{data: [[title, url, description]], page_count}` |
-| `/images` | `?search=` in the query string, `{page}` in the JSON body | `{data: [[image, alt, source_url]]}`, no page count |
-| `/lucky` | GET only | redirect to a random crawled page, or `/` if there are none |
+| Route | Response |
+|---|---|
+| `/api/search?search=&page=` | `{results: [{title, url, description}], page, pageCount}` |
+| `/api/images?search=&page=` | `{images: [{image, alt, sourceUrl}], page, hasMore}` |
+| `/api/lucky` | redirect to a random crawled page, or `/` if there are none |
+| `/api/health` | `{ok: true}` |
 
-Pages hold 20 items. Web results use numbered pagination and images use infinite scroll. The first page of each is rendered on the server by `templates/search.html`, and later pages by `static/search-engine/search.js`, so the result markup exists in both.
+Pages hold 20 items. Web results use numbered pagination and images use infinite scroll. An invalid `page` is a 400, and a missing, empty or locked `search.db` is a 503.
+
+`server/src/db/openDatabase.ts` opens `search.db` for each request on purpose, so that a new or replaced file is picked up without a restart.
+
+### Client
+
+- The page addresses are `/`, `/search?search=&page=` and `/images?search=`. The search and the page live only in the URL.
+- Every component has its own folder (`Name/Name.tsx`, `Name.module.scss`, `Name.test.tsx`), and `structure.test.ts` enforces it. Shared ones are in `components/`, the others in `features/<feature>/`. Tests of whole pages are lowercase files in the feature folder.
+- Colors, spacing and radii are CSS variables in `styles/tokens.scss`. There is no CSS framework.
+- Crawled text is untrusted. Render it as text, never with `dangerouslySetInnerHTML`.
 
 ## Known issues
 
 Remove entries as they are fixed.
-
-In `static/search-engine/search.js`, which React will replace (do not copy these into the new UI):
-
-- `loadImages` does not send the search term, so scrolling loads images unrelated to the query.
-- Crawled titles, descriptions and alt text go through `innerHTML` unescaped, which allows XSS from crawled pages.
-- On the last page of four or more, the first page button (labelled `page - 2`) goes to `page - 1`. The check in `searchPage` has an `innerHtml` typo and also compares the wrong value.
 
 Performance:
 
