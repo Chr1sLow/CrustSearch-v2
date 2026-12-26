@@ -1,8 +1,8 @@
 .error {
-  margin-bottom: var(--space-3);
-  color: var(--color-brand);
+  max-width: var(--content-width);
 }
 
 .message {
-  margin: 0 0 var(--space-2);
+  margin: 0 0 var(--space-3);
+  text-wrap: pretty;
 }

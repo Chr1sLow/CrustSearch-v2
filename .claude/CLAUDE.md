@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project status
 
-Crust Search is a small Google-style search engine: a Python crawler builds a SQLite index, and a React website searches it through a Node API. The website was migrated from Flask/Jinja/Bootstrap and deliberately still looks the same. The owner plans to **redesign the UI** next.
+Crust Search is a small Google-style search engine: a Python crawler builds a SQLite index, and a React website searches it through a Node API. The UI is deliberately minimal: one bread-tan page color and one white search box. The owner rejected a more decorated version as "too much", so keep it quiet.
 
 ## Commands
 
@@ -78,8 +78,10 @@ Pages hold 20 items. Web results use numbered pagination and images use infinite
 
 - The page addresses are `/`, `/search?search=&page=` and `/images?search=`. The search and the page live only in the URL.
 - Every component has its own folder (`Name/Name.tsx`, `Name.module.scss`, `Name.test.tsx`), and `structure.test.ts` enforces it. Shared ones are in `components/`, the others in `features/<feature>/`. Tests of whole pages are lowercase files in the feature folder.
-- Colors, spacing and radii are CSS variables in `styles/tokens.scss`. There is no CSS framework.
-- Crawled text is untrusted. Render it as text, never with `dangerouslySetInnerHTML`.
+- Colors, spacing, radii and motion curves are CSS variables in `styles/tokens.scss`. There is no CSS framework. `client/DESIGN.md` explains the design, and `client/PRODUCT.md` what the product promises.
+- The name, the search box and the current tab's line move between pages with view transitions (`styles/viewTransitions.scss`). A navigation only animates when it passes `viewTransition`. `:root` has `view-transition-name: none` on purpose: with it, the page ignores clicks until the animation ends.
+- After a navigation, `ResultsLayout` moves the focus to the results, so the next Tab press reaches the first one.
+- Crawled text is untrusted. Render it as text, never with `dangerouslySetInnerHTML`. It can be in any language, so give it `dir="auto"`.
 
 ## Known issues
 

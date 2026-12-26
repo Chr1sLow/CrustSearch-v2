@@ -1,9 +1,7 @@
 import type { ImageResult } from '@crust/shared';
+import { useState } from 'react';
+import { readableAddress } from '../../../lib/readableAddress.ts';
 import styles from './ImageCard.module.scss';
-
-const CAPTION_LENGTH = 35;
-
-const shorten = (text: string) => (text.length > CAPTION_LENGTH ? `${text.slice(0, CAPTION_LENGTH)}...` : text);
 
 export interface ImageCardProps {
   image: ImageResult;
@@ -11,12 +9,21 @@ export interface ImageCardProps {
 
 /** The image links to its file, and the caption links to the page it was found on. */
 export function ImageCard({ image: { image, alt, sourceUrl } }: ImageCardProps) {
+  // Crawled images are often gone by the time someone searches for them.
+  const [missing, setMissing] = useState(false);
+
   return (
     <div className={styles.card}>
-      <a href={image} aria-label={alt || `Image from ${sourceUrl}`}>
-        <img src={image} alt={alt} className={styles.image} />
+      <a href={image} aria-label={alt || `Image from ${sourceUrl}`} className={styles.imageLink}>
+        {missing ? (
+          <span className={styles.missing}>{alt || 'Image not available'}</span>
+        ) : (
+          <img src={image} alt={alt} loading="lazy" className={styles.image} onError={() => setMissing(true)} />
+        )}
       </a>
-      <a href={sourceUrl}>{shorten(sourceUrl)}</a>
+      <a href={sourceUrl} title={sourceUrl} className={styles.source}>
+        {readableAddress(sourceUrl)}
+      </a>
     </div>
   );
 }

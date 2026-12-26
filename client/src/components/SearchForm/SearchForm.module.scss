@@ -1,3 +1,47 @@
+@use '../../styles/mixins' as *;
+
 .form {
-  margin-bottom: var(--space-3);
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 3.5rem;
+  padding: 0 0.4375rem 0 1.25rem;
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-large);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-raised);
+  // Moves between the middle of the home page and the header. See viewTransitions.scss.
+  view-transition-name: search-box;
+
+  &:has(input:focus-visible) {
+    border-color: var(--color-accent);
+    outline: 1px solid var(--color-accent);
+  }
+
+  header & {
+    height: 3rem;
+    box-shadow: none;
+  }
+}
+
+.submit {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 2.5rem;
+  height: calc(100% - 0.875rem);
+  padding: 0;
+  border: 0;
+  // The corners of the box, less the space between the two.
+  border-radius: calc(var(--radius-large) - 0.4375rem);
+  background: transparent;
+  color: var(--color-accent);
+  cursor: pointer;
+
+  @include focus-ring(0);
+  @include pressable;
+
+  @include hover {
+    background: var(--color-surface-muted);
+  }
 }

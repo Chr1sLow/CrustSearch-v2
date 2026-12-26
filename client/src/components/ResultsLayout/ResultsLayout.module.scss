@@ -1,26 +1,60 @@
-// The gaps between columns come from padding, and the row is wider by the same amount.
-$gutter: 0.75rem;
+@use '../../styles/mixins' as *;
 
-.top {
-  display: flex;
-  margin: var(--space-5) (-$gutter) 0;
+$logo-width: 10rem;
+
+.header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.875rem var(--space-3);
+  padding: var(--space-3) var(--gutter) 0;
+  border-bottom: 1px solid var(--color-divider);
+
+  // The tabs already have space above their text.
+  nav {
+    margin-top: -0.375rem;
+  }
+
+  // The search box, the tabs and the results share one left edge, to the right of the logo.
+  @include from('lg') {
+    grid-template-columns: $logo-width minmax(0, var(--content-width));
+    align-items: center;
+    padding-top: 1.25rem;
+
+    nav {
+      grid-column: 2;
+    }
+  }
 }
 
-.logo {
-  flex: 0 0 calc(100% / 6);
-  width: calc(100% / 6);
-  padding: var(--space-1) $gutter 0;
+// The search box passes over this place on its way up from the home page, so wait for it.
+.arriving {
+  nav,
+  & + .main {
+    animation: appear 0.15s ease 0.1s both;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    nav,
+    & + .main {
+      animation-delay: 0s;
+    }
+  }
 }
 
-.search {
-  flex: 0 0 50%;
-  min-width: 0;
-  padding: 0 $gutter;
+.main {
+  flex: 1;
+  // Only focused by the page itself, never with the Tab key.
+  outline: 0;
+  padding: var(--space-4) var(--gutter) var(--space-5);
+
+  @include from('lg') {
+    padding-top: 2rem;
+    padding-left: calc(var(--gutter) + #{$logo-width} + var(--space-3));
+  }
 }
 
-.divider {
-  margin: 10px;
-  border: 0;
-  border-top: 1px solid;
-  opacity: 0.25;
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
 }

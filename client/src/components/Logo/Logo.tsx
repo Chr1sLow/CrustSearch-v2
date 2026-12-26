@@ -9,7 +9,7 @@ export interface LogoProps {
 export function Logo({ size }: LogoProps) {
   return (
     <h1 className={styles[size]}>
-      <Link to="/" className={styles.link}>
+      <Link to="/" viewTransition className={styles.link}>
         Crust Search
       </Link>
     </h1>

@@ -21,6 +21,7 @@ describe('web results page', () => {
     expect(screen.getByText('About cats')).toBeVisible();
     expect(screen.getByRole('textbox', { name: 'Search' })).toHaveValue('cats');
     expect(screen.getByRole('link', { name: 'All' })).toHaveAttribute('aria-current', 'page');
+    expect(document.title).toBe('cats – Crust Search');
   });
 
   it('shows HTML from crawled pages as text', async () => {
@@ -51,7 +52,8 @@ describe('web results page', () => {
     expect(screen.queryByRole('link', { name: 'cats p1 1' })).not.toBeInTheDocument();
     expect(currentUrl()).toBe('/search?search=cats&page=3');
     expect(requests.at(-1)).toBe('GET /api/search?search=cats&page=3');
-    expect(window.scrollTo).toHaveBeenCalledWith({ top: 0, behavior: 'smooth' });
+    expect(window.scrollTo).toHaveBeenCalledWith(0, 0);
+    expect(screen.getByRole('main')).toHaveFocus();
 
     await router.navigate(-1);
     expect(await screen.findByRole('link', { name: 'cats p1 1' })).toBeVisible();
@@ -111,8 +113,8 @@ describe('web results page', () => {
     fakeApi({ '/api/search': pagedSearch(0) });
     renderApp('/search?search=zzzz');
 
-    expect(await screen.findByRole('heading', { name: 'Your search did not match any documents' })).toBeVisible();
-    expect(screen.getByText('Check your spelling')).toBeVisible();
+    expect(await screen.findByRole('heading', { name: 'No results for “zzzz”' })).toBeVisible();
+    expect(screen.getByText('Check the spelling')).toBeVisible();
     expect(screen.queryByRole('navigation', { name: 'Pages' })).not.toBeInTheDocument();
   });
 

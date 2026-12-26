@@ -1,35 +1,46 @@
 // Change the look of the whole site here. Components only use these variables.
 :root {
-  --color-brand: #5f43b2;
-  --color-brand-dark: #5e095e;
-  --color-on-brand: #fff;
-  --color-current: rebeccapurple;
+  // One soft bread tan for every page, and one white for what sits on it.
+  --color-background: oklch(0.925 0.036 80);
+  --color-surface: oklch(1 0 0);
+  --color-surface-muted: oklch(0.965 0.018 82);
+  --color-divider: oklch(0.87 0.042 78);
 
-  --color-background: #fff;
-  --color-background-hover: #fefdfd;
-  --color-control-hover: #e9ecef;
-  --color-text: #212529;
-  --color-text-muted: rgb(33 37 41 / 75%);
-  --color-link-quiet: rgb(0 0 0 / 65%);
-  --color-disabled: #b1aebb;
+  --color-text: oklch(0.29 0.035 52);
+  --color-text-muted: oklch(0.46 0.04 56);
+  --color-link: oklch(0.4 0.08 50);
+  --color-link-visited: oklch(0.41 0.075 345);
+  // Crust brown: the search icon, the current tab and page, and the focus ring.
+  --color-accent: oklch(0.42 0.075 52);
+  --color-on-accent: oklch(0.985 0.01 84);
 
-  --color-border: #dee2e6;
-  --color-border-focus: #86b7fe;
-  --color-button-border: #6c757d;
-  --color-focus: #dab1da;
-  --color-focus-glow: rgb(13 110 253 / 25%);
+  --shadow-raised: 0 1px 2px oklch(0.4 0.06 60 / 0.08), 0 6px 24px oklch(0.4 0.06 60 / 0.1);
 
   --radius-small: 0.25rem;
-  --radius-medium: 5px;
-  --radius-large: 10px;
-  --radius-pill: 25px;
+  --radius-medium: 0.625rem;
+  --radius-large: 1rem;
 
   --space-1: 0.25rem;
   --space-2: 0.5rem;
   --space-3: 1rem;
+  --space-4: 1.5rem;
   --space-5: 3rem;
 
+  // Space between the content and the sides of the screen.
+  --gutter: 1.25rem;
+  // The search box in the header and the text results share this width.
+  --content-width: 40rem;
+
+  --text-small: 0.875rem;
+  --text-body: 1rem;
+  --text-field: 1.0625rem;
+  --text-title: 1.1875rem;
+
+  // Fast at the start, so the page answers at once.
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-move: cubic-bezier(0.32, 0.72, 0, 1);
+
   --font-body:
-    system-ui, -apple-system, 'Segoe UI', roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', arial, sans-serif,
-    'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    Figtree, system-ui, -apple-system, 'Segoe UI', roboto, 'Noto Sans', 'Liberation Sans', arial, sans-serif,
+    'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji';
 }

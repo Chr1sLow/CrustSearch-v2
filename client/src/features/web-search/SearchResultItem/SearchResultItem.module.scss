@@ -1,31 +1,46 @@
 @use '../../../styles/mixins' as *;
 
 .result {
-  padding: var(--space-2);
-  border-radius: var(--radius-large);
   // A long address without spaces must not make the page wider than a phone.
   overflow-wrap: anywhere;
-
-  &:hover {
-    background: var(--color-background-hover);
-  }
 }
 
 .title {
-  @include heading(1.5rem, calc(1.275rem + 0.3vw));
+  margin: 0;
+  font-size: var(--text-title);
+  font-weight: 500;
+  letter-spacing: -0.008em;
+  line-height: 1.35;
+  text-wrap: pretty;
 }
 
 .link {
+  border-radius: var(--radius-small);
   text-decoration: none;
 
   @include focus-ring;
 
-  &:hover {
-    color: var(--color-brand-dark);
+  &:visited {
+    color: var(--color-link-visited);
+  }
+
+  @include hover {
+    text-decoration: underline;
   }
 }
 
-.description {
-  margin: 0 0 var(--space-3);
+.address {
+  margin: 0.125rem 0 0;
+  overflow: hidden;
   color: var(--color-text-muted);
+  font-size: var(--text-small);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.description {
+  // About 75 characters, which is easier to read than the full width.
+  max-width: 36rem;
+  margin: var(--space-1) 0 0;
+  text-wrap: pretty;
 }

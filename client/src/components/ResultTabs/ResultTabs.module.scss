@@ -2,32 +2,54 @@
 
 .tabs {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  padding: var(--space-2) 0;
-
-  @include from('lg') {
-    flex-direction: row;
-  }
+  gap: var(--space-4);
 }
 
 .tab {
-  padding: var(--space-2) 0;
-  color: var(--color-link-quiet);
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  border-radius: var(--radius-small);
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+  font-weight: 500;
   text-decoration: none;
+  touch-action: manipulation;
+  transition: color 0.15s ease;
 
   @include focus-ring;
 
-  @include from('lg') {
-    padding: var(--space-2);
+  // "All" is a narrow word. This makes it as easy to hit as the others.
+  &::before {
+    position: absolute;
+    inset: 0 -0.75rem;
+    content: '';
   }
 
-  &:hover {
-    color: var(--color-brand-dark);
+  @include hover {
+    color: var(--color-text);
   }
 
+  &:active,
   &[aria-current='page'] {
-    color: var(--color-current);
-    font-weight: bold;
+    color: var(--color-text);
+  }
+}
+
+.line {
+  display: none;
+
+  [aria-current='page'] > & {
+    position: absolute;
+    right: 0;
+    // Covers the line under the header.
+    bottom: -1px;
+    left: 0;
+    display: block;
+    // A border, because Windows high contrast removes backgrounds.
+    border-bottom: 2px solid var(--color-accent);
+    // Slides from one tab to the other. See viewTransitions.scss.
+    view-transition-name: current-tab;
   }
 }

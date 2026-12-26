@@ -1,14 +1,20 @@
 import styles from './NoResults.module.scss';
 
-export function NoResults() {
+export interface NoResultsProps {
+  /** The search that found nothing. */
+  search: string;
+}
+
+export function NoResults({ search }: NoResultsProps) {
+  if (!search.trim()) return <h2 className={styles.title}>Type something to search for</h2>;
+
   return (
     <div className={styles.noResults}>
-      <h2 className={styles.title}>Your search did not match any documents</h2>
-      <p className={styles.intro}>Try these things to help your search:</p>
+      <h2 className={styles.title}>No results for “{search}”</h2>
       <ul className={styles.tips}>
-        <li>Check your spelling</li>
-        <li>Make sure what you are searching for exists</li>
-        <li>Search for something else related</li>
+        <li>Check the spelling</li>
+        <li>Try another word for the same thing</li>
+        <li>The page may not be in the index yet</li>
       </ul>
     </div>
   );

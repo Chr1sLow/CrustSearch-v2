@@ -6,8 +6,6 @@ $breakpoints: (
   'sm': 576px,
   'md': 768px,
   'lg': 992px,
-  'xl': 1200px,
-  'xxl': 1400px,
 );
 
 /// Styles for screens at least this wide.
@@ -17,21 +15,48 @@ $breakpoints: (
   }
 }
 
-/// A heading that shrinks a little on small screens.
-@mixin heading($size, $small-size: $size) {
-  margin: 0 0 var(--space-2);
-  font-size: $small-size;
-  font-weight: 500;
-  line-height: 1.2;
-
-  @include from('xl') {
-    font-size: $size;
+/// Hover styles, only for pointers that can hover. On touch screens they would stick after a tap.
+@mixin hover {
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      @content;
+    }
   }
 }
 
-@mixin focus-ring {
+/// Shrinks a little while pressed, on every kind of pointer. `$properties` are other hover changes to fade.
+@mixin pressable($properties: background-color) {
+  touch-action: manipulation;
+  user-select: none;
+  transition:
+    transform 0.15s var(--ease-out),
+    $properties 0.15s ease;
+
+  &:active:not(:disabled, [aria-current='page']) {
+    transform: scale(0.97);
+  }
+}
+
+@mixin focus-ring($offset: 3px) {
   &:focus-visible {
-    outline: 3px solid var(--color-focus);
+    outline: 2px solid var(--color-accent);
+    outline-offset: $offset;
+  }
+}
+
+/// The page name and the search box in the middle of the screen.
+@mixin centered-page {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  // The larger bottom padding lifts the group a little, because the exact middle looks too low.
+  padding: var(--space-4) var(--gutter) 6.5rem;
+  text-align: center;
+
+  form {
+    max-width: 35rem;
   }
 }
 

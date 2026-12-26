@@ -1,4 +1,6 @@
+@use './fonts';
 @use './tokens';
+@use './viewTransitions';
 @use './mixins' as *;
 
 *,
@@ -7,18 +9,35 @@
   box-sizing: border-box;
 }
 
-body {
-  margin: 0;
+html {
+  // Also shows behind the page when a phone scrolls past the top.
   background: var(--color-background);
-  color: var(--color-text);
-  font-family: var(--font-body);
-  font-size: 1rem;
-  line-height: 1.5;
+  accent-color: var(--color-accent);
+  scrollbar-color: var(--color-text-muted) var(--color-background);
+  // Everything that can be pressed shows it itself.
+  -webkit-tap-highlight-color: transparent;
+  // Results are often taller than the screen. Without this, the scrollbar would move the page.
+  scrollbar-gutter: stable;
   -webkit-text-size-adjust: 100%;
 }
 
+body {
+  margin: 0;
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @include from('md') {
+    --gutter: 2rem;
+  }
+}
+
 a {
-  color: var(--color-brand);
+  color: var(--color-link);
+  text-underline-offset: 0.18em;
 }
 
 button,
@@ -26,29 +45,14 @@ input {
   font: inherit;
 }
 
-// The centered column that holds every page.
+::selection {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
 #root {
-  width: 100%;
-  margin: 0 auto;
-  padding: 0 0.75rem;
-
-  @include from('sm') {
-    max-width: 540px;
-  }
-
-  @include from('md') {
-    max-width: 720px;
-  }
-
-  @include from('lg') {
-    max-width: 960px;
-  }
-
-  @include from('xl') {
-    max-width: 1140px;
-  }
-
-  @include from('xxl') {
-    max-width: 1320px;
-  }
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
 }

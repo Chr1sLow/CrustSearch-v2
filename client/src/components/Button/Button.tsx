@@ -8,7 +8,7 @@ export function Button(props: ButtonProps) {
   return <button type="button" {...props} className={styles.button} />;
 }
 
-/** A link that looks like a button. It loads the address in full, so it can point at the API. */
+/** A quiet link for an extra action. It loads the address in full, so it can point at the API. */
 export function ButtonLink(props: ButtonLinkProps) {
-  return <a {...props} className={styles.button} />;
+  return <a {...props} className={styles.link} />;
 }

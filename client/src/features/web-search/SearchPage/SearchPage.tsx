@@ -7,18 +7,20 @@ import { Pagination } from '../../../components/Pagination/Pagination.tsx';
 import { ResultsLayout } from '../../../components/ResultsLayout/ResultsLayout.tsx';
 import { Spinner } from '../../../components/Spinner/Spinner.tsx';
 import { resultsUrl } from '../../../lib/resultsUrl.ts';
+import { useDocumentTitle } from '../../../lib/useDocumentTitle.ts';
 import { useResultsParams } from '../../../lib/useResultsParams.ts';
 import { SearchResultList } from '../SearchResultList/SearchResultList.tsx';
 
 export function SearchPage() {
   const { search, page } = useResultsParams();
   const navigate = useNavigate();
+  useDocumentTitle(search);
   const { data, error, isFetching, refetch } = useSearchResults(search, page);
   const shownPage = data?.page;
 
   // Go back to the top once another page or search is on screen.
   useEffect(() => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo(0, 0);
   }, [search, shownPage]);
 
   if (error && !isFetching) {
@@ -38,7 +40,7 @@ export function SearchPage() {
   if (data.pageCount === 0) {
     return (
       <ResultsLayout search={search}>
-        <NoResults />
+        <NoResults search={search} />
       </ResultsLayout>
     );
   }

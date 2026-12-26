@@ -1,21 +1,55 @@
-.card {
-  display: flex;
-  flex-direction: column;
-  min-width: 250px;
-  max-width: min(550px, 100%);
-  min-height: 100px;
-  max-height: 300px;
-  margin: 0 10px 5px 0;
+@use '../../../styles/mixins' as *;
 
-  &:hover {
-    background: var(--color-background-hover);
-  }
+.card {
+  min-width: 0;
+}
+
+// Every image gets the same box, so nothing moves when it arrives.
+.imageLink {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: var(--radius-medium);
+  background: var(--color-surface-muted);
+  text-decoration: none;
+
+  @include focus-ring;
 }
 
 .image {
-  min-width: 250px;
-  max-width: min(500px, 100%);
-  min-height: 100px;
-  max-height: 200px;
-  vertical-align: middle;
+  width: 100%;
+  height: 100%;
+  // Never enlarged or cropped, because many are small icons and logos.
+  object-fit: scale-down;
+}
+
+.missing {
+  display: -webkit-box;
+  max-width: 100%;
+  overflow: hidden;
+  padding: 0 var(--space-3);
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+
+.source {
+  display: block;
+  margin-top: var(--space-1);
+  overflow: hidden;
+  border-radius: var(--radius-small);
+  font-size: var(--text-small);
+  text-decoration: none;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+
+  @include focus-ring;
+
+  @include hover {
+    text-decoration: underline;
+  }
 }

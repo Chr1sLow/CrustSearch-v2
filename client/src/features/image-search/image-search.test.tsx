@@ -1,5 +1,5 @@
 import type { ImagesResponse } from '@crust/shared';
-import { screen } from '@testing-library/react';
+import { fireEvent, screen } from '@testing-library/react';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { FakeApiError, fakeApi, pagedImages } from '../../test/fakeApi.ts';
 import { fakeIntersectionObserver } from '../../test/fakeIntersectionObserver.ts';
@@ -24,17 +24,29 @@ describe('image results page', () => {
 
     expect(await screen.findByRole('img', { name: 'A cat' })).toHaveAttribute('src', 'https://example.com/a.png');
     expect(screen.getByRole('link', { name: 'A cat' })).toHaveAttribute('href', 'https://example.com/a.png');
-    expect(screen.getByRole('link', { name: 'https://example.com/' })).toHaveAttribute('href', 'https://example.com/');
+    expect(screen.getByRole('link', { name: 'example.com' })).toHaveAttribute('href', 'https://example.com/');
     expect(screen.getByRole('link', { name: 'Images' })).toHaveAttribute('aria-current', 'page');
+    expect(document.title).toBe('cats – Images – Crust Search');
   });
 
-  it('shortens captions longer than 35 characters', async () => {
-    const sourceUrl = 'https://example.com/a/very/long/path/to/a/page';
+  it('shows where an image is from without the parts nobody reads', async () => {
+    const sourceUrl = 'https://www.example.com/a/very/long/path/to/a/page/';
     fakeApi({ '/api/images': () => oneImage({ sourceUrl }) });
     renderApp('/images?search=cats');
 
-    const caption = await screen.findByRole('link', { name: 'https://example.com/a/very/long/pat...' });
+    const caption = await screen.findByRole('link', { name: 'example.com/a/very/long/path/to/a/page' });
     expect(caption).toHaveAttribute('href', sourceUrl);
+    expect(caption).toHaveAttribute('title', sourceUrl);
+  });
+
+  it('shows the description of an image that no longer loads', async () => {
+    fakeApi({ '/api/images': () => oneImage({}) });
+    renderApp('/images?search=cats');
+
+    fireEvent.error(await screen.findByRole('img', { name: 'A cat' }));
+
+    expect(screen.getByText('A cat')).toBeVisible();
+    expect(screen.getByRole('link', { name: 'A cat' })).toHaveAttribute('href', 'https://example.com/a.png');
   });
 
   it('names the link of an image without alternative text', async () => {
@@ -85,6 +97,6 @@ describe('image results page', () => {
     fakeApi({ '/api/images': () => ({ images: [], page: 1, hasMore: false }) });
     renderApp('/images?search=zzzz');
 
-    expect(await screen.findByRole('heading', { name: 'Your search did not match any documents' })).toBeVisible();
+    expect(await screen.findByRole('heading', { name: 'No results for “zzzz”' })).toBeVisible();
   });
 });

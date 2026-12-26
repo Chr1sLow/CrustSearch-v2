@@ -1,0 +1,46 @@
+// Links and searches that pass `viewTransition` to React Router move the elements that have a
+// view-transition-name from their old place to their new one. Browsers without this just switch.
+
+// Leaves the page itself out of it. A page that takes part ignores clicks until the end.
+:root {
+  view-transition-name: none;
+}
+
+::view-transition {
+  pointer-events: none;
+}
+
+::view-transition-old(*),
+::view-transition-new(*) {
+  animation-duration: 0.15s;
+}
+
+// From the middle of the home page to the header, and back.
+::view-transition-group(search-box),
+::view-transition-group(site-name) {
+  animation-duration: 0.3s;
+  animation-timing-function: var(--ease-move);
+}
+
+// The box also changes its size. This keeps it filled while the old and the new one cross.
+::view-transition-old(search-box),
+::view-transition-new(search-box) {
+  height: 100%;
+}
+
+// From one tab to the other.
+::view-transition-group(current-tab) {
+  animation-duration: 0.2s;
+  animation-timing-function: var(--ease-move);
+}
+
+// Coming from the home page there is no line yet, so it appears together with the tabs.
+::view-transition-new(current-tab):only-child {
+  animation-delay: 0.1s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*) {
+    animation: none;
+  }
+}

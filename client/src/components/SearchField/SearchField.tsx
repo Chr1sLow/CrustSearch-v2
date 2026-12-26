@@ -7,5 +7,17 @@ export interface SearchFieldProps extends Omit<ComponentProps<'input'>, 'classNa
 }
 
 export function SearchField({ label, ...rest }: SearchFieldProps) {
-  return <input type="text" autoComplete="off" placeholder={label} {...rest} aria-label={label} className={styles.field} />;
+  return (
+    <input
+      type="text"
+      autoComplete="off"
+      autoCapitalize="none"
+      spellCheck={false}
+      enterKeyHint="search"
+      placeholder={label}
+      {...rest}
+      aria-label={label}
+      className={styles.field}
+    />
+  );
 }

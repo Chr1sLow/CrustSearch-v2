@@ -2,20 +2,19 @@
 
 .spinner {
   position: relative;
-  display: flex;
-  justify-content: center;
-  padding: var(--space-3);
+  padding: var(--space-3) 0;
   // Most searches finish before this, so the spinner does not flash.
   animation: appear 0s 0.3s both;
 }
 
 .circle {
-  width: 1.5rem;
-  height: 1.5rem;
-  border: 3px solid var(--color-brand);
+  display: block;
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 2px solid var(--color-accent);
   border-right-color: transparent;
   border-radius: 50%;
-  animation: spin 0.8s linear infinite;
+  animation: spin 0.7s linear infinite;
 }
 
 .label {

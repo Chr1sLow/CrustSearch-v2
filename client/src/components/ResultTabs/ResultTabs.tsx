@@ -10,11 +10,13 @@ export interface ResultTabsProps {
 export function ResultTabs({ search }: ResultTabsProps) {
   return (
     <nav aria-label="Result types" className={styles.tabs}>
-      <NavLink to={resultsUrl('/search', search)} className={styles.tab}>
+      <NavLink to={resultsUrl('/search', search)} viewTransition className={styles.tab}>
         All
+        <span className={styles.line} />
       </NavLink>
-      <NavLink to={resultsUrl('/images', search)} className={styles.tab}>
+      <NavLink to={resultsUrl('/images', search)} viewTransition className={styles.tab}>
         Images
+        <span className={styles.line} />
       </NavLink>
     </nav>
   );

@@ -9,7 +9,9 @@ describe('home page', () => {
 
     expect(screen.getByRole('heading', { level: 1, name: 'Crust Search' })).toBeVisible();
     expect(screen.getByRole('textbox', { name: 'Search' })).toHaveValue('');
-    expect(screen.getByRole('link', { name: "I'm feeling lucky" })).toHaveAttribute('href', '/api/lucky');
+    expect(screen.getByRole('textbox', { name: 'Search' })).toHaveFocus();
+    expect(document.title).toBe('Crust Search');
+    expect(screen.getByRole('link', { name: 'I’m feeling lucky' })).toHaveAttribute('href', '/api/lucky');
   });
 
   it('calls the API and shows results when a search is submitted', async () => {
@@ -23,10 +25,23 @@ describe('home page', () => {
     expect(requests).toEqual(['GET /api/search?search=big+cats&page=1']);
   });
 
+  it('stays on the page when the search box is empty', async () => {
+    const requests = fakeApi({});
+    const { user, currentUrl } = renderApp('/');
+
+    await user.click(screen.getByRole('button', { name: 'Search' }));
+
+    expect(currentUrl()).toBe('/');
+    expect(screen.getByRole('textbox', { name: 'Search' })).toHaveFocus();
+    expect(requests).toEqual([]);
+  });
+
   it('shows a way back from an address that does not exist', async () => {
     renderApp('/nope');
 
     expect(await screen.findByRole('heading', { name: 'Page not found' })).toBeVisible();
     expect(screen.getByRole('link', { name: 'Crust Search' })).toHaveAttribute('href', '/');
+    expect(screen.getByRole('textbox', { name: 'Search' })).toBeVisible();
+    expect(document.title).toBe('Page not found – Crust Search');
   });
 });
