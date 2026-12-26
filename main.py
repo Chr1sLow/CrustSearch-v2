@@ -1,14 +1,14 @@
 from bs4 import BeautifulSoup
 from concurrent.futures import ThreadPoolExecutor
-from urllib.parse import urlparse
-from queue import Queue
+from urllib.parse import urlparse, urljoin, urldefrag
+from queue import Queue, Empty
 import random
 import requests
 import sqlite3
 import time
 import threading
 
-from indexing.indexer import index, index_images
+from indexing.indexer import index, index_images, download_nltk
 from ranking.pagerank import ranking, tf_idf, combine_scores
 
 HEADERS = [
@@ -93,13 +93,13 @@ def can_parse(args, url):
         disallowed = []
 
         for line in response.text.splitlines():
+            line = line.split("#", 1)[0].strip()
             if line.lower().startswith("user-agent:"):
-                parts = line.split()
-                current_agent = parts[1]
-            if line.startswith("disallow"):
-                parts = line.split()
-                if current_agent == "*" and len(parts) > 1:
-                    disallowed.append(parts[1])
+                current_agent = line.split(":", 1)[1].strip()
+            if line.lower().startswith("disallow"):
+                path = line.split(":", 1)[1].strip()
+                if current_agent == "*" and path:
+                    disallowed.append(path)
         
         for path in disallowed:
             if urlparse(url).path.startswith(path):
@@ -135,16 +135,14 @@ def parse_links(args, current_url, hyperlinks):
 
     for hyperlink in hyperlinks:
         try:
-            url = hyperlink["href"]
-            if url.startswith("#"):
+            url, _ = urldefrag(urljoin(current_url, hyperlink["href"]))
+
+            # Skip non-web links, links to this same page, and repeats
+            if not url.startswith(("http://", "https://")):
                 continue
-            elif url.startswith("//"):
-                url = "https:" + url
-            elif url.startswith("/"):
-                base = "{0.scheme}://{0.netloc}".format(requests.utils.urlparse(current_url))
-                url = base + url
-            elif not url.startswith("http"):
+            if url == current_url or url in connections:
                 continue
+            connections.add(url)
 
             with lock:
                 # Check if the url is blocked
@@ -205,20 +203,16 @@ def crawl(args):
     cursor = args["cursor"]
     errors = args["errors"]
     domain_delay = 2.0
-    domain_last_request = {}
     
     while not stop_crawl.is_set():
         try:
             url = queue.get(timeout=1.0)
-        except queue.Empty:
-            # Make sure that there are urls that need to be crawled
-            cursor.execute("SELECT COUNT(*) FROM URLs WHERE crawled = 0")
-            remaining = cursor.fetchone()[0]
-            if remaining == 0:
+        except Empty:
+            # Make sure that there are no urls that need to be crawled
+            if queue.unfinished_tasks == 0:
                 stop_crawl.set()
                 break
-            else:
-                continue
+            continue
 
         try:
             with lock:
@@ -231,29 +225,24 @@ def crawl(args):
                 current_url = row[1]
                 crawled = row[2]
 
-                # Check robots.txt
-                if not can_parse(args, current_url):
+            # Check robots.txt
+            if not can_parse(args, current_url):
+                with lock:
                     cursor.execute("INSERT OR IGNORE INTO BLOCKED_URLs (url) VALUES (?)", (url, ))
                     cursor.execute("DELETE FROM URLs WHERE url = ?", (url, ))
                     connection.commit()
-                    continue
+                continue
 
             parsed = urlparse(current_url)
             domain = parsed.netloc
 
             # Delay to prevent issues in browser
+            next_request = args["next_request"]
             with lock:
-                last_time = domain_last_request.get(domain, 0)
-                current_time = time.time()
-                elapsed = current_time - last_time
-                
-                # Sleep only if needed for this domain
-                if elapsed < domain_delay:
-                    sleep_time = domain_delay - elapsed
-                    time.sleep(sleep_time)
-                
-                # Update last request time for this domain
-                domain_last_request[domain] = time.time()
+                now = time.time()
+                start = max(now, next_request.get(domain, 0))
+                next_request[domain] = start + domain_delay
+            time.sleep(max(0, start - now))
 
             try:
                 response = requests.get(current_url, headers={'User-Agent': random.choice(HEADERS)}, timeout=20)
@@ -280,7 +269,8 @@ def crawl(args):
                         connection.commit()
                     continue
 
-            page = BeautifulSoup(response.content, "html.parser", from_encoding="iso-8859-1")
+            encoding = response.encoding if  "charset=" in content_type else None
+            page = BeautifulSoup(response.content, "html.parser", from_encoding=encoding)
             hyperlinks = page.select("a[href]")
             images = page.find_all("img")
             parse_links(args, current_url, hyperlinks)
@@ -334,7 +324,7 @@ def crawl(args):
             queue.task_done()
 
 def spider_bot(connection, cursor):
-    cursor.execute("SELECT url FROM URLs WHERE crawled = 0 LIMIT 3")
+    cursor.execute("SELECT url FROM URLs WHERE crawled = 0")
     starting_urls = [url[0] for url in cursor.fetchall()]
     if not starting_urls:
         starting_urls = [
@@ -346,7 +336,7 @@ def spider_bot(connection, cursor):
         cursor.execute("INSERT OR IGNORE INTO URLs (url) VALUES (?)", (url, ))
         connection.commit()
 
-    cursor.execute("SELECT url FROM URLs WHERE crawled = 0 LIMIT 3")
+    cursor.execute("SELECT url FROM URLs WHERE crawled = 0")
     urls_to_crawl = Queue()
     for url in cursor.fetchall():
         urls_to_crawl.put(url[0])
@@ -375,9 +365,11 @@ def spider_bot(connection, cursor):
         "stop_crawl": stop_crawl,
         "connection": connection,
         "cursor": cursor,
-        "errors": errors
+        "errors": errors,
+        "next_request": {},
     }
 
+    download_nltk()
     with ThreadPoolExecutor(max_workers=NUM_WORKERS) as executor:
         for _ in range(NUM_WORKERS):
             executor.submit(crawl, args)

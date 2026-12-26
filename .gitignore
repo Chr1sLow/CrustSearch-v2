@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Crawler database, rebuilt by main.py
+search.db
+search.db-*
+
+# Node (for the React frontend)
+node_modules/

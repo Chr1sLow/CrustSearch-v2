@@ -18,42 +18,35 @@ def ranking(connection, cursor, damping=0.85, iterations=20, tolerance=1.0e-6):
 
     pagerank = {url: 1.0 / num_nodes for url in nodes}
 
-    num_outgoing_links = {}
-    incoming_links = {}
+    num_outgoing_links = {node: 0 for node in nodes}
+    incoming_links = {node: [] for node in nodes}
 
-    cursor.execute("SELECT source_id, COUNT(*) FROM CONNECTIONS GROUP BY source_id")
-    # Get count of how many links that source url points to
-    for source_id, count in cursor:
-        num_outgoing_links[source_id] = count
+    # DISTINCT ignores links that were saved more than once
+    cursor.execute("SELECT DISTINCT source_id, target_id FROM CONNECTIONS")
+    for source_id, target_id in cursor:
+        # Only count links between crawled pages
+        if source_id in pagerank and target_id in pagerank:
+            num_outgoing_links[source_id] += 1
+            incoming_links[target_id].append(source_id)
 
-    cursor.execute("SELECT target_id, source_id FROM CONNECTIONS")
-    # Get what urls point to a url
-    for target_id, source_id in cursor:
-        if incoming_links.get(target_id) is None:
-            incoming_links[target_id] = []
-        incoming_links[target_id].append(source_id)
-    dangling_nodes = set(link for link in nodes if num_outgoing_links.get(link, 0) == 0)
+    dangling_nodes = [node for node in nodes if num_outgoing_links[node] == 0]
 
-    updated_pagerank = {}
-    dangling_sum = damping * sum(pagerank[node] for node in dangling_nodes) / num_nodes
-
-    # Calculate the pagerank score for each crawled url
     for _ in range(iterations):
-        for node in nodes:
-            rank = (1.0 - damping) / num_nodes
-            rank += dangling_sum
-            
-            if node in incoming_links:
-                for source in incoming_links[node]:
-                    if num_outgoing_links.get(source, 0) > 0:
-                        rank += damping * pagerank[node] / num_outgoing_links[source]
+        dangling_sum = damping * sum(pagerank[node] for node in dangling_nodes) / num_nodes
+        updated_pagerank = {}
 
+        for node in nodes:
+            rank = (1.0 - damping) / num_nodes + dangling_sum
+            for source in incoming_links[node]:
+                rank += damping * pagerank[source] / num_outgoing_links[source]
             updated_pagerank[node] = rank
 
         change = sum(abs(updated_pagerank[node] - pagerank[node]) for node in nodes)
+        pagerank = updated_pagerank
+
         if change < tolerance:
             break
-        pagerank = updated_pagerank
+        
     for node in nodes:
         pagerank[node] = round(pagerank[node], 6)
         cursor.execute("INSERT OR REPLACE INTO RANKS (url_id, rank) VALUES (?, ?)", (node, pagerank[node]))

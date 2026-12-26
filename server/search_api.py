@@ -25,6 +25,9 @@ def search():
 def lucky():
     random_page = random_api()
 
+    if random_page is None:
+        return redirect("/")
+
     return redirect(random_page)
 
 @app.route("/images", methods=["GET", "POST"])

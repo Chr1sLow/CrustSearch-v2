@@ -1,7 +1,7 @@
 from nltk.corpus import stopwords
 from nltk.stem import PorterStemmer
 from nltk.tokenize import word_tokenize
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 import nltk
 
 ps = PorterStemmer()
@@ -11,10 +11,11 @@ def download_nltk():
         stopwords.words('english')
     except LookupError:
         nltk.download('stopwords')
+        stopwords.words('english')
     try:
         word_tokenize('test')
     except LookupError:
-        nltk.download('punkt')
+        nltk.download('punkt_tab')
 
 def index(args, page, url):
     lock = args["lock"]
@@ -83,23 +84,20 @@ def index_images(args, current_url, images):
         src = img.get('src') or img.get('data-src') or img.get('data-lazy-src')
         if not src:
             continue
-        if src.startswith("//"):
-            new_src = "https:" + src
 
-            img_url = urljoin(current_url, new_src)
-
-            if img_url.endswith(".jpg") or img_url.endswith(".jpeg") or img_url.endswith(".png"):
-                if img.find_previous('p'):
-                    context = img.find_previous('p').text[:200]
-                else:
-                    context = None
-                data = (
-                    img_url,
-                    img.get('title', ''),
-                    img.get('alt', ''),
-                    current_url,
-                    context)
-                
-                valid_images_data.append(data)
+        img_url = urljoin(current_url, src)
+        if urlparse(img_url).path.lower().endswith((".jpg", ".jpeg", ".png")):
+            if img.find_previous('p'):
+                context = img.find_previous('p').text[:200]
+            else:
+                context = None
+            data = (
+                img_url,
+                img.get('title', ''),
+                img.get('alt', ''),
+                current_url,
+                context)
+            
+            valid_images_data.append(data)
 
     return valid_images_data

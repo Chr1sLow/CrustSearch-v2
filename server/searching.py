@@ -1,6 +1,7 @@
 from nltk.corpus import stopwords
 from nltk.stem import PorterStemmer
 from nltk.tokenize import word_tokenize
+from pathlib import Path
 import math
 import nltk
 import sqlite3
@@ -8,8 +9,10 @@ import sqlite3
 
 ps = PorterStemmer()
 
+DB_PATH = Path(__file__).resolve().parent.parent / "search.db"
+
 def db_connect():
-    connection = sqlite3.connect("search.db", check_same_thread=False)
+    connection = sqlite3.connect(DB_PATH, timeout=30)
     cursor = connection.cursor()
 
     return connection, cursor
@@ -22,7 +25,7 @@ def download_nltk():
     try:
         word_tokenize('test')
     except LookupError:
-        nltk.download('punkt')
+        nltk.download('punkt_tab')
 
 def search_api(user_search, page=1, items_per_page=20):
     connection, cursor = db_connect()
@@ -47,11 +50,17 @@ def search_api(user_search, page=1, items_per_page=20):
 
     params = tuple(words) + (items_per_page, offset)
 
-    cursor.execute(f'''SELECT title, url, description FROM URLs WHERE id IN (
-                        SELECT page_id FROM INVERTED_INDEX WHERE word_id IN (
-                            SELECT id FROM WORDS WHERE word IN ({bindings})
-                        )          
-                   ) ORDER BY final_rank DESC LIMIT ? OFFSET ?''', params)    
+    cursor.execute(f'''SELECT u.title, u.url, u.description
+                       FROM URLs u
+                       JOIN INVERTED_INDEX i ON i.page_id = u.id
+                       JOIN WORDS w ON w.id = i.word_id
+                       LEFT JOIN RANKS r ON r.url_id = u.id
+                       WHERE w.word IN ({bindings})
+                       GROUP BY u.id
+                       ORDER BY COUNT(*) DESC,
+                                SUM(i.score) DESC,
+                                r.rank DESC
+                       LIMIT ? OFFSET ?''', params)  
 
     search = cursor.fetchall()
 
@@ -64,10 +73,10 @@ def random_api():
     connection, cursor = db_connect()
 
     cursor.execute("SELECT url FROM URLs WHERE crawled = 1 ORDER BY RANDOM() LIMIT 1")
-    random_url = cursor.fetchone()[0]
+    row = cursor.fetchone()
     connection.close()
 
-    return random_url
+    return row[0] if row else None
 
 def search_images(user_search, page=1, items_per_page=20):
     connection, cursor = db_connect()
