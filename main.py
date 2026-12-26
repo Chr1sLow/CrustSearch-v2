@@ -1,7 +1,11 @@
 from bs4 import BeautifulSoup
+from collections import deque
 from concurrent.futures import ThreadPoolExecutor
+from dotenv import load_dotenv
+from heapq import heappush, heappop
+from itertools import count
 from urllib.parse import urlparse, urljoin, urldefrag
-from queue import Queue, Empty
+from os import getenv
 import random
 import requests
 import sqlite3
@@ -17,6 +21,143 @@ HEADERS = [
     'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:89.0) Gecko/20100101 Firefox/89.0',
     'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36'
 ]
+
+# Some sites, like Wikipedia, refuse to send robots.txt to the default user agent
+ROBOTS_HEADERS = {'User-Agent': 'CrustSearch/2.0'}
+
+# Seconds between two page requests to the same domain
+DOMAIN_DELAY = 2.0
+
+# Status codes that sites use to ask for fewer requests
+SLOW_DOWN_CODES = (419, 429)
+# Seconds to leave a domain alone after that. Doubles each time it happens in a row
+SLOW_DOWN_PAUSE = 30
+# Leave the domain for the next run after this many in a row, or if it asks for a longer pause than this
+MAX_SLOW_DOWNS = 4
+MAX_PAUSE = 300
+
+# Number of URLs to crawl. Set URLS_TO_PARSE in .env. Default 10,000.
+load_dotenv()
+MAX_URLS = int(getenv("URLS_TO_PARSE") or 10000)
+
+# Raised when a site asks for fewer requests
+class SlowDown(Exception):
+    def __init__(self, response):
+        super().__init__(f"{response.status_code} from {response.url}")
+        retry_after = response.headers.get("Retry-After", "")
+        self.wait = int(retry_after) if retry_after.isdecimal() else 0
+
+# The URLs left to crawl, with a separate queue for each domain.
+# take() gives out the oldest URL whose domain can be visited now, so no worker waits
+# for a busy domain while another one is free. It has its own lock, so it is safe to
+# call with or without the database lock.
+class Frontier:
+    def __init__(self):
+        self.changed = threading.Condition()
+        self.numbers = count()
+        self.urls = {}          # domain -> queue of (number, url), oldest first
+        self.seen = set()
+        self.ready = []         # heap of (number of the domain's oldest url, domain)
+        self.waiting = []       # heap of (time the domain can be visited, domain)
+        self.active = set()     # domains that are in a heap or held by a worker
+        self.next_request = {}  # domain -> earliest time of its next request
+        self.slow_downs = {}    # domain -> times in a row it asked to slow down
+        self.skipped = set()    # domains left for the next run
+        self.working = 0
+        self.stopped = False
+
+    def add(self, urls):
+        with self.changed:
+            for url in urls:
+                domain = urlparse(url).netloc
+                if url in self.seen or domain in self.skipped:
+                    continue
+                self.seen.add(url)
+                self._append(domain, url)
+            self.changed.notify_all()
+
+    # Wait for a URL that can be visited now. Returns None when the crawl is over.
+    # The worker holds the domain until it calls release(), and must call done() at the end.
+    def take(self):
+        with self.changed:
+            while not self.stopped:
+                now = time.monotonic()
+                while self.waiting and self.waiting[0][0] <= now:
+                    self._schedule(heappop(self.waiting)[1])
+
+                if self.ready:
+                    domain = heappop(self.ready)[1]
+                    # The domain may have been paused or skipped after it was scheduled
+                    if not self.urls[domain] or self.next_request.get(domain, 0) > now:
+                        self._schedule(domain)
+                        continue
+                    self.working += 1
+                    return self.urls[domain].popleft()[1]
+
+                # Nothing is left, and no worker can add more links
+                if not self.waiting and self.working == 0:
+                    break
+                self.changed.wait(self.waiting[0][0] - now if self.waiting else None)
+            return None
+
+    # Let other workers visit the domain again after the delay
+    def release(self, domain, delay=0):
+        with self.changed:
+            self._delay(domain, delay)
+            self._schedule(domain)
+            self.changed.notify_all()
+
+    # The domain asked for fewer requests: leave it alone for a while, then try the url again
+    def pause(self, domain, url, wait):
+        with self.changed:
+            if domain in self.skipped:
+                return
+            # Requests that were already on their way count as one refusal
+            if self.next_request.get(domain, 0) <= time.monotonic() + DOMAIN_DELAY:
+                self.slow_downs[domain] = self.slow_downs.get(domain, 0) + 1
+                if self.slow_downs[domain] >= MAX_SLOW_DOWNS or wait > MAX_PAUSE:
+                    print(f"Leaving {domain} for the next run")
+                    self.skipped.add(domain)
+                    self.urls[domain].clear()
+                    return
+                self._delay(domain, max(wait, SLOW_DOWN_PAUSE * 2 ** (self.slow_downs[domain] - 1)))
+            self._append(domain, url)
+            self.changed.notify_all()
+
+    # The domain sent a page, so it is no longer asking to slow down
+    def accepted(self, domain):
+        with self.changed:
+            self.slow_downs.pop(domain, None)
+
+    def done(self):
+        with self.changed:
+            self.working -= 1
+            self.changed.notify_all()
+
+    def stop(self):
+        with self.changed:
+            self.stopped = True
+            self.changed.notify_all()
+
+    # The methods below must be called while holding self.changed
+    def _append(self, domain, url):
+        self.urls.setdefault(domain, deque()).append((next(self.numbers), url))
+        if domain not in self.active:
+            self._schedule(domain)
+
+    def _delay(self, domain, seconds):
+        self.next_request[domain] = max(self.next_request.get(domain, 0), time.monotonic() + seconds)
+
+    def _schedule(self, domain):
+        if not self.urls[domain]:
+            self.active.discard(domain)
+            return
+        self.active.add(domain)
+        start = self.next_request.get(domain, 0)
+        if start > time.monotonic():
+            heappush(self.waiting, (start, domain))
+        else:
+            heappush(self.ready, (self.urls[domain][0][0], domain))
 
 # Connect to db and create tables if they do not exist yet
 def db_connect():
@@ -73,9 +214,36 @@ def db_connect():
 
     return connection, cursor
 
+# Get the paths that a site's robots.txt disallows for every crawler. Each site is asked only once
+def get_disallowed(args, site):
+    robots = args["robots"]
+    if site in robots:
+        return robots[site]
+
+    response = requests.get(f"{site}/robots.txt", headers=ROBOTS_HEADERS, timeout=10)
+    if response.status_code in SLOW_DOWN_CODES:
+        raise SlowDown(response)
+
+    disallowed = []
+    current_agent = None
+    # An error page has no rules in it
+    lines = response.text.splitlines() if response.ok else []
+    for line in lines:
+        line = line.split("#", 1)[0].strip()
+        if line.lower().startswith("user-agent:"):
+            current_agent = line.split(":", 1)[1].strip()
+        if line.lower().startswith("disallow:"):
+            path = line.split(":", 1)[1].strip()
+            if current_agent == "*" and path:
+                disallowed.append(path)
+
+    # A server error may be temporary, so ask again for the next page
+    if response.status_code < 500:
+        robots[site] = disallowed
+    return disallowed
+
 # Check robots.txt on each site to prevent going to unauthorized site and getting blocked
 def can_parse(args, url):
-    lock = args["lock"]
     parsed_url = urlparse(url)
 
     if not parsed_url.scheme or not parsed_url.netloc:
@@ -87,25 +255,16 @@ def can_parse(args, url):
         print(f"Skipping non-HTTP URL: {url}")
         return False
 
-    robots_url = f"{parsed_url.scheme}://{parsed_url.netloc}/robots.txt"
+    site = f"{parsed_url.scheme}://{parsed_url.netloc}"
+    robots_url = f"{site}/robots.txt"
     try:
-        response = requests.get(robots_url, timeout=10)
-        disallowed = []
-
-        for line in response.text.splitlines():
-            line = line.split("#", 1)[0].strip()
-            if line.lower().startswith("user-agent:"):
-                current_agent = line.split(":", 1)[1].strip()
-            if line.lower().startswith("disallow"):
-                path = line.split(":", 1)[1].strip()
-                if current_agent == "*" and path:
-                    disallowed.append(path)
-        
-        for path in disallowed:
-            if urlparse(url).path.startswith(path):
+        for path in get_disallowed(args, site):
+            if parsed_url.path.startswith(path):
                 print(f"DISALLOWED: {robots_url}")
                 return False
         return True
+    except SlowDown:
+        raise
     except requests.RequestException as e:
         print(f"Failed to access robots.txt: {robots_url}")
         print(f"Error: {e}")
@@ -115,7 +274,7 @@ def can_parse(args, url):
         return False
 
 def parse_links(args, current_url, hyperlinks):
-    queue = args["queue"]
+    frontier = args["frontier"]
     lock = args["lock"]
     connection = args["connection"]
     cursor = args["cursor"]
@@ -166,8 +325,7 @@ def parse_links(args, current_url, hyperlinks):
                     cursor.executemany("INSERT INTO CONNECTIONS (source_id, target_id) VALUES (?, ?)", connection_data)
                     connection.commit()
 
-                    for url in buffer:
-                        queue.put(url[0])
+                    frontier.add(urls)
                     buffer = []
             connections.add(url)
             
@@ -190,29 +348,23 @@ def parse_links(args, current_url, hyperlinks):
             cursor.executemany("INSERT OR IGNORE INTO CONNECTIONS (source_id, target_id) VALUES (?, ?)", connection_data)
             connection.commit()
 
-            for url in buffer:
-                queue.put(url[0])
+            frontier.add(urls)
     return connections
     
 def crawl(args):
-    queue = args["queue"]
+    frontier = args["frontier"]
     lock = args["lock"]
     count = args["count"]
-    stop_crawl = args["stop_crawl"]
     connection = args["connection"]
     cursor = args["cursor"]
     errors = args["errors"]
-    domain_delay = 2.0
     
-    while not stop_crawl.is_set():
-        try:
-            url = queue.get(timeout=1.0)
-        except Empty:
-            # Make sure that there are no urls that need to be crawled
-            if queue.unfinished_tasks == 0:
-                stop_crawl.set()
-                break
-            continue
+    while True:
+        url = frontier.take()
+        if url is None:
+            break
+        domain = urlparse(url).netloc
+        holding_domain = True
 
         try:
             with lock:
@@ -233,19 +385,14 @@ def crawl(args):
                     connection.commit()
                 continue
 
-            parsed = urlparse(current_url)
-            domain = parsed.netloc
-
-            # Delay to prevent issues in browser
-            next_request = args["next_request"]
-            with lock:
-                now = time.time()
-                start = max(now, next_request.get(domain, 0))
-                next_request[domain] = start + domain_delay
-            time.sleep(max(0, start - now))
+            # Other workers can visit this domain again after the delay
+            frontier.release(domain, DOMAIN_DELAY)
+            holding_domain = False
 
             try:
                 response = requests.get(current_url, headers={'User-Agent': random.choice(HEADERS)}, timeout=20)
+                if response.status_code in SLOW_DOWN_CODES:
+                    raise SlowDown(response)
                 response.raise_for_status() 
             except requests.RequestException as e:
                 print(f"Failed to retrieve {current_url}: {e}")
@@ -255,6 +402,8 @@ def crawl(args):
                     connection.commit()
                 continue
             
+            frontier.accepted(domain)
+
             # Make sure that the content of url is in HTML
             content_type = response.headers.get('Content-Type', '').lower()
             # Else insert into urls as Non-HTML and continue
@@ -284,11 +433,9 @@ def crawl(args):
                     continue
                 count[0] += 1
                 if count[0] > args["max_urls"]:
-                    # Clear remaining urls to stop processing them
-                    queue.queue.clear()
                     print(f"Errors: {errors[0]}")
                     print("Crawl limit reached. Exiting...")
-                    stop_crawl.set()
+                    frontier.stop()
                     break
                 
             # Get information on each page
@@ -318,10 +465,15 @@ def crawl(args):
                     cursor.execute("INSERT INTO INVERTED_INDEX (word_id, page_id, frequency) VALUES (?, ?, ?) ON CONFLICT DO UPDATE SET frequency = excluded.frequency", (word_id, url_id, indexed_page["filtered_words"][word]))
 
                 connection.commit()
+        except SlowDown as e:
+            print(f"Asked to slow down: {e}")
+            frontier.pause(domain, url, e.wait)
         except Exception as e:
             print(f"Error: {e}")
         finally:
-            queue.task_done()
+            if holding_domain:
+                frontier.release(domain)
+            frontier.done()
 
 def spider_bot(connection, cursor):
     cursor.execute("SELECT url FROM URLs WHERE crawled = 0")
@@ -334,12 +486,11 @@ def spider_bot(connection, cursor):
         ]
     for url in starting_urls:
         cursor.execute("INSERT OR IGNORE INTO URLs (url) VALUES (?)", (url, ))
-        connection.commit()
+    connection.commit()
 
     cursor.execute("SELECT url FROM URLs WHERE crawled = 0")
-    urls_to_crawl = Queue()
-    for url in cursor.fetchall():
-        urls_to_crawl.put(url[0])
+    frontier = Frontier()
+    frontier.add(url for (url,) in cursor.fetchall())
     crawl_count = [0]
     page_id = [0]
     errors = [0]
@@ -349,24 +500,21 @@ def spider_bot(connection, cursor):
     # Number of URLs to crawl
     # Feel free to change for your preference
     # Change number of crawlers to help crawl faster
-    MAX_URLS = 10000
     NUM_WORKERS = 20
     lock = threading.Lock()
-    stop_crawl = threading.Event()
 
     args = {
         "count": crawl_count,
         "max_urls": MAX_URLS,
         "lock": lock,
-        "queue": urls_to_crawl,
+        "frontier": frontier,
         "word_index": word_index,
         "page_index": page_index,
         "page_id": page_id,
-        "stop_crawl": stop_crawl,
         "connection": connection,
         "cursor": cursor,
         "errors": errors,
-        "next_request": {},
+        "robots": {},
     }
 
     download_nltk()
@@ -380,17 +528,6 @@ def spider_bot(connection, cursor):
     ranking(connection, cursor)
     tf_idf(connection, cursor)
     combine_scores(connection, cursor)
-
-    # Store urls that did not get crawled in the session into batch
-    batch = []
-    while not urls_to_crawl.empty():
-        url = urls_to_crawl.get()
-        batch.append((url, ))
-
-    # Store urls that were not yet added to db into the db
-    if batch:
-        cursor.executemany("INSERT OR IGNORE INTO URLs (url) VALUES (?)", batch)
-        connection.commit()
 
 def main():
     connection, cursor = db_connect()

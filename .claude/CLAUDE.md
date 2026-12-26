@@ -26,7 +26,7 @@ npx vitest run src/routes/search.test.ts   # one test file, from inside server/ 
 
 - `main.py` writes `search.db` to the current directory, but the API always reads it from the repo root (or from `SEARCH_DB`). Running the crawler from elsewhere creates a database the website never sees.
 - `search.db` is not in the repo. Until `main.py` has created it, the API answers 503 with a message that the website shows.
-- `main.py` crawls the live web, up to `MAX_URLS = 10000` pages with 20 threads (both set in `spider_bot`). Lower `MAX_URLS` for development. Later runs resume from rows with `crawled = 0`.
+- `main.py` crawls the live web, up to 10000 pages with 20 threads (`NUM_WORKERS` in `spider_bot`). Set a lower `URLS_TO_PARSE` in `.env` for development. Later runs resume from rows with `crawled = 0`.
 - Ranking runs only after the crawl ends, so an interrupted crawl leaves new pages without scores. For long crawls, run several smaller batches.
 - NLTK data (`punkt_tab`, `stopwords`) downloads automatically on first use.
 - `.npmrc` turns off npm install scripts, because `better-sqlite3` would otherwise try to compile and fail. A new package that needs an install script will not work until that is handled.
@@ -49,13 +49,14 @@ Things that are not obvious from a single file:
 - **Image search skips the index.** It is a `LIKE` on `IMAGES.context`, the paragraph preceding the image.
 - `IMAGES.source_url` holds the page URL as text, although it is declared as an integer foreign key to `URLs(id)`.
 - `URLs.word_count` is the number of *distinct* stems, not total words.
-- Pages that fail to download or are disallowed by robots.txt are deleted from `URLs` and added to `BLOCKED_URLs`, so they are never retried.
+- Pages that fail to download or are disallowed by robots.txt are deleted from `URLs` and added to `BLOCKED_URLs`, so they are never retried. The exceptions are 419 and 429 responses: the domain is paused and the page is tried again, and after four refusals in a row the domain is left for the next run.
 
 ### Crawler threading
 
 - All workers share one SQLite connection and cursor, so **every** database call in a worker must be inside `with args["lock"]`. Missing it once crashed the whole Python process with an access violation, not a normal exception.
 - Keep network requests and sleeps outside the lock. It is not reentrant, and `index()` and `parse_links()` take it themselves, so never call them while holding it.
-- `args["next_request"]` is the shared per-domain schedule: a worker reserves its slot under the lock, then sleeps outside it. This caps each domain at 30 pages per minute, so crawl speed depends mostly on how many different domains are queued.
+- `Frontier` in `main.py` holds the URLs left to crawl, one queue per domain, and `take()` gives out the oldest URL whose domain can be visited now. This caps each domain at 30 pages per minute (`DOMAIN_DELAY`), so crawl speed depends mostly on how many different domains are queued. It has its own lock, so it may be called while holding `args["lock"]`, but it must never take `args["lock"]` itself.
+- A worker holds the domain from `take()` until `release()`, so two workers never fetch the same robots.txt at once. Rules are kept in `args["robots"]` for the run.
 - `download_nltk()` must run before the thread pool starts. NLTK's lazy corpus loader is not thread-safe, and loading it from several workers loses pages.
 - The thread pool's futures are never checked, so an exception that escapes `crawl` kills that worker silently.
 
@@ -91,4 +92,3 @@ Performance:
 
 - `tf_idf` runs one `COUNT(*)` query per word per page. A single `GROUP BY word_id` would replace them.
 - `parse_links` checks `BLOCKED_URLs` one link at a time.
-- `can_parse` downloads robots.txt again for every page instead of caching it per domain.

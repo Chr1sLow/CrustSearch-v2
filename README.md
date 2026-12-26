@@ -39,7 +39,7 @@ Run these commands from the main project folder.
 python main.py
 ```
 
-This crawls the web and saves the results to `search.db`. It can take hours at the default limit, so lower `MAX_URLS` in `main.py` (for example, to 50) for a first try. Let it finish, because pages are ranked at the end. Running it again continues from the pages it has not visited yet.
+This crawls the web and saves the results to `search.db`. It can take hours at the default limit, so for a first try, create a `.env` file in this folder with a lower limit, such as `URLS_TO_PARSE=50`. Let it finish, because pages are ranked at the end. Running it again continues from the pages it has not visited yet.
 
 2. Run website locally with Docker
 
